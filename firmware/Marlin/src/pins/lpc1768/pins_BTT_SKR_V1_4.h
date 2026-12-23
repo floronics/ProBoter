@@ -78,7 +78,7 @@
   #else
     #define X_MIN_PIN                      P1_26  // E0DET
   #endif
-#elif ENABLED(X_DUAL_ENDSTOPS)
+#elif EITHER(X_DUAL_ENDSTOPS, PROBOTER)            // PROBoter: X min and X max switches on every board
   #ifndef X_MIN_PIN
     #define X_MIN_PIN                      P1_29  // X-STOP
   #endif

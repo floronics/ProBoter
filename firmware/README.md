@@ -1,15 +1,31 @@
 # PROBoter firmware
 
-This folder contains the firmware running on the four [BIGTREETECH SKR V1.3](https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3) controller boards driving the PROBoter hardware platform. The code is basically a fork of the popular 3D printer firmware [Marlin](https://marlinfw.org/) with some additional PROBoter-specific configurations and G-Code extensions.
+This folder contains the firmware running on the four [BIGTREETECH SKR V1.4 Turbo](https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3/tree/master/BTT%20SKR%20V1.4) controller boards driving the PROBoter hardware platform. The code is basically a fork of the popular 3D printer firmware [Marlin](https://marlinfw.org/) with some additional PROBoter-specific configurations and G-Code extensions.
 
 ## PROBoter-specifc modifications
 The code is a fork of Marlin's [bugfix-2.1.x branch](https://github.com/MarlinFirmware/Marlin/tree/bugfix-2.1.x) with some PROBoter-specific modifications described below.
 
 ### Hardware configuration
 The firmware is configured for the following hardware installed in the hardware prototype of the PROBoter:
-- Board: [BIGTREETECH SKR V1.3](https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3) 
+- Board: [BIGTREETECH SKR V1.4 Turbo](https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3/tree/master/BTT%20SKR%20V1.4) (LPC1769). The original PROBoter uses the SKR V1.3.
 - Stepper driver: [Trinamics TMC2130](https://www.trinamic.com/products/integrated-circuits/details/tmc2130/)
 - Mechanical transmission: Tooth belt (GT2 profile), 16 teeth pulley in all axes
+- Motors: StepperOnline 14HS13-0804S (0.8 A), run current 560 mA RMS, supply 24 V
+
+Connections on the SKR V1.4 Turbo:
+
+| Function | Connector | Pin |
+|---|---|---|
+| X min endstop | X-STOP | P1_29 |
+| X max endstop | E0DET | P1_26 |
+| Y max endstop | Y-STOP | P1_28 |
+| Z min endstop | Z-STOP | P1_27 |
+| Probe centering | EXP2 pin 1 | P0_17 |
+| Light (`PROBE_2` only) | BED | P2_05 |
+| X, Y, Z motor | XM, YM, ZMA | driver sockets X, Y, Z |
+| X2 motor | E1M | driver socket E1, socket E0 stays empty |
+
+Set the four SPI jumpers under each driver. Remove or bend the DIAG pin of the drivers in the sockets X, Y and Z. The board connects these pins to the endstop inputs.
 
 Additional settings like homing directions, motor / drive and endstop configuration is done on a per-probe basis. Therefore, the firmware must be built individually **for each controller board**!
 
