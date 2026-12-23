@@ -15,10 +15,11 @@ Status: `offen` · `gefragt` (wartet auf Antwort) · `erledigt`
 
 | # | Frage | Kontext | Status | Datum |
 |---|-------|---------|--------|-------|
-| W3 | Ist Silberstahl Ø4 mm für 8 Stäbe mit 70 mm vorrätig? | Distanzstäbe des Y-Schlittens. Ersatz: RS 682-810. | offen | 2026-12-23 |
+| W3 | Ist Silberstahl Ø4 mm für 4 Stäbe mit 70 mm vorrätig, und kann die Werkstatt an 1 Ende ein Gewinde M3 schneiden (12 mm lang)? | ABWEICHUNG: Das CAD zeigt 8 Stäbe mit M4. Die 4 Stäbe lösen die Y-Endschalter aus. Ersatz: RS 682-810. | offen | 2026-12-23 |
 | W4 | Sind Lötzinn, Schrumpfschlauch, Kabelbinder und Schraubensicherung vorrätig? | Verbrauchsmaterial für den Aufbau. | offen | 2026-12-23 |
 | W6 | Passt die Zeichnung für die 12 Messing-Zylinder der Kalibrierplatte, und bis wann sind die Zylinder fertig? | Zeichnung: `CAD_Messingzylinder_Kalibrierplatte_Entwurf_2026-12-23.pdf`. Die Werkstatt besorgt das Messing. | offen | 2026-12-23 |
 | W7 | Kann die Werkstatt die Kontaktscheibe aus Messing 0,8 mm fertigen? | ABWEICHUNG. Sie erdet den Netzschalter. Zeichnung: `CAD_Kontaktscheibe_PE_Entwurf_2026-12-23.pdf`. Erst nach der Messung der Schaltermutter fertigen. | offen | 2026-12-23 |
+| W8 | Kann die Werkstatt die Gewinde in den Profilenden schneiden? | 28 × M6 im Rahmen, 16 × M6 in den Trägern der X-Schlitten. Bei den 4 Profilen 80x16S den Kern zuerst von Ø4,2 auf Ø5,0 mm aufbohren. Liste: Blatt „zu fertigen“. | offen | 2026-12-23 |
 
 ## Sonstige
 
