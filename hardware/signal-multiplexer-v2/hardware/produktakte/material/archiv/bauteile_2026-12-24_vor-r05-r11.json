@@ -1,0 +1,2206 @@
+{
+ "stand": "2026-12-24",
+ "verfahren": "Treffer zählen nur bei gleicher Teilenummer und gleichem Hersteller",
+ "quellen": [
+  "digikey",
+  "mouser",
+  "Datenblatt des Herstellers"
+ ],
+ "zahlen": {
+  "unbekannt": 14,
+  "laut Datenblatt": 15,
+  "konform (Ausnahme)": 27,
+  "konform": 40
+ },
+ "positionen": [
+  {
+   "mpn": "0603B103K500NT",
+   "hersteller": "FH Guangdong Fenghua Advanced Tech",
+   "lcsc": "C57112",
+   "refs": [
+    "C1008",
+    "C1009",
+    "C102",
+    "C1204",
+    "C1212",
+    "C202",
+    "C302",
+    "C402"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603B682K500NT",
+   "hersteller": "FH Guangdong Fenghua Advanced Tech",
+   "lcsc": "C1631",
+   "refs": [
+    "C1213",
+    "C1214"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "1206B102K202NT",
+   "hersteller": "FH Guangdong Fenghua Advanced Tech",
+   "lcsc": "C9196",
+   "refs": [
+    "C1215"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "1206B222K202NT",
+   "hersteller": "FH Guangdong Fenghua Advanced Tech",
+   "lcsc": "C41018",
+   "refs": [
+    "C905"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "1N4148W",
+   "hersteller": "ST Semtech",
+   "lcsc": "C81598",
+   "refs": [
+    "D609",
+    "D610",
+    "D611",
+    "D613",
+    "D709",
+    "D710",
+    "D711",
+    "D713",
+    "D803"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "B0512S-1WR3",
+   "hersteller": "EVISUN",
+   "lcsc": "C7465188",
+   "refs": [
+    "U602",
+    "U702"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "HR911105A",
+   "hersteller": "HANRUN Zhongshan HanRun Elec",
+   "lcsc": "C12074",
+   "refs": [
+    "J1201"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "RVT50V100M6X8",
+   "hersteller": "jieerrui",
+   "lcsc": "C47023117",
+   "refs": [
+    "C902"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "TS-1187A-B-A-B",
+   "hersteller": "XKB Connection",
+   "lcsc": "C318884",
+   "refs": [
+    "SW1001"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "WJ500V-5.08-04P-14-00A",
+   "hersteller": "Ningbo Kangnex Elec",
+   "lcsc": "C42377749",
+   "refs": [
+    "J501"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "WJ500V-5.08-2P",
+   "hersteller": "Ningbo Kangnex Elec",
+   "lcsc": "C8465",
+   "refs": [
+    "J502",
+    "J602",
+    "J702",
+    "J901",
+    "J902"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "XH-4A",
+   "hersteller": "BOOMELE Boom Precision Elec",
+   "lcsc": "C37815",
+   "refs": [
+    "J103",
+    "J203",
+    "J303",
+    "J403"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "XT30UPB-F30.G.Y",
+   "hersteller": "Changzhou Amass Elec",
+   "lcsc": "C108769",
+   "refs": [
+    "J603",
+    "J703",
+    "J802"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "ZX-PM2.54-1-20PY",
+   "hersteller": "Megastar",
+   "lcsc": "C7499336",
+   "refs": [
+    "J1001",
+    "J1002"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "24E1630A",
+   "hersteller": "Shenzhen lanson Elec",
+   "lcsc": "C182978",
+   "refs": [
+    "F601"
+   ],
+   "distributor": {},
+   "datenblatt": "24E RoHS Compliant",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "BWSMA-KWE-Z001",
+   "hersteller": "BAT WIRELESS",
+   "lcsc": "C496551",
+   "refs": [
+    "J101",
+    "J102",
+    "J201",
+    "J202",
+    "J301",
+    "J302",
+    "J401",
+    "J402",
+    "J503"
+   ],
+   "distributor": {},
+   "datenblatt": "RoHS & REACH",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "BZT52C15",
+   "hersteller": "MDD Microdiode Semiconductor",
+   "lcsc": "C173427",
+   "refs": [
+    "D605",
+    "D606",
+    "D612",
+    "D705",
+    "D706",
+    "D712"
+   ],
+   "distributor": {},
+   "datenblatt": "RoHS-Zeichen",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "ERG50V1000M13X25",
+   "hersteller": "jieerrui",
+   "lcsc": "C47344169",
+   "refs": [
+    "C601",
+    "C701"
+   ],
+   "distributor": {},
+   "datenblatt": "Compliant with RoHS standards",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "ES1JW",
+   "hersteller": "hongjiacheng",
+   "lcsc": "C18199137",
+   "refs": [
+    "D501",
+    "D502",
+    "D503",
+    "D504"
+   ],
+   "distributor": {},
+   "datenblatt": "RoHS-compliant",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "FXL0630-100-M",
+   "hersteller": "cjiang Changjiang Microelectronics Tech",
+   "lcsc": "C167223",
+   "refs": [
+    "L901"
+   ],
+   "distributor": {},
+   "datenblatt": "RoHS compliance",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "JFC2410-1200TS",
+   "hersteller": "Shenzhen JDT Fuse",
+   "lcsc": "C136382",
+   "refs": [
+    "F901"
+   ],
+   "distributor": {},
+   "datenblatt": "RoHS compliant, Ausnahme für Blei",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "JK-nSMD050-30",
+   "hersteller": "Jinrui Electronic Materials Co",
+   "lcsc": "C720075",
+   "refs": [
+    "F902"
+   ],
+   "distributor": {},
+   "datenblatt": "RoHS-Zeichen",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "KT-0603R",
+   "hersteller": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "refs": [
+    "D1002",
+    "D607",
+    "D608",
+    "D707",
+    "D708",
+    "D802",
+    "D905"
+   ],
+   "distributor": {},
+   "datenblatt": "Meet ROHS",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "RE2512F3R010",
+   "hersteller": "jieerrui",
+   "lcsc": "C46961753",
+   "refs": [
+    "R603",
+    "R703"
+   ],
+   "distributor": {},
+   "datenblatt": "RoHS REACH certification",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "RVT1A471M0607",
+   "hersteller": "ROQANG",
+   "lcsc": "C335982",
+   "refs": [
+    "C906"
+   ],
+   "distributor": {},
+   "datenblatt": "erfüllt RoHS (chinesisch)",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "SMCJ12A",
+   "hersteller": "hongjiacheng",
+   "lcsc": "C42371539",
+   "refs": [
+    "D505"
+   ],
+   "distributor": {},
+   "datenblatt": "Halogen free and RoHS compliant",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "SMCJ33A",
+   "hersteller": "Shandong Jingdao Microelectronics",
+   "lcsc": "C438109",
+   "refs": [
+    "D601",
+    "D602",
+    "D701",
+    "D702",
+    "D801"
+   ],
+   "distributor": {},
+   "datenblatt": "Halogen free and RoHS compliant",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "URB2405YMD-20WR3",
+   "hersteller": "DEXU Electronics",
+   "lcsc": "C7461411",
+   "refs": [
+    "U901"
+   ],
+   "distributor": {},
+   "datenblatt": "RoHS-Zeichen",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "X322525MOB4SI",
+   "hersteller": "YXC Crystal Oscillators",
+   "lcsc": "C9006",
+   "refs": [
+    "Y1201"
+   ],
+   "distributor": {},
+   "datenblatt": "RoHS-Zeichen",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "045202.5MRL",
+   "hersteller": "Littelfuse",
+   "lcsc": "C178986",
+   "refs": [
+    "F701"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Littelfuse Inc.",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Littelfuse",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "0603WAF1000T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C22775",
+   "refs": [
+    "R104",
+    "R105",
+    "R204",
+    "R205",
+    "R304",
+    "R305",
+    "R404",
+    "R405"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1001T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C21190",
+   "refs": [
+    "R1001",
+    "R1014",
+    "R1015",
+    "R107",
+    "R207",
+    "R307",
+    "R407",
+    "R501",
+    "R512",
+    "R513",
+    "R609",
+    "R610",
+    "R617",
+    "R618",
+    "R709",
+    "R710",
+    "R717",
+    "R718",
+    "R801",
+    "R901"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1002T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C25804",
+   "refs": [
+    "R1009",
+    "R1010",
+    "R1012",
+    "R1016",
+    "R1017",
+    "R1020",
+    "R1021",
+    "R1022",
+    "R108",
+    "R1210",
+    "R208",
+    "R308",
+    "R408",
+    "R509",
+    "R510",
+    "R613",
+    "R713",
+    "R802"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1003T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C25803",
+   "refs": [
+    "R502",
+    "R508",
+    "R619",
+    "R719"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1004T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C22935",
+   "refs": [
+    "R1201"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF100JT5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C22859",
+   "refs": [
+    "R1207",
+    "R515"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1200T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C22787",
+   "refs": [
+    "R102",
+    "R202",
+    "R302",
+    "R402"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1202T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C22790",
+   "refs": [
+    "R511"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1242T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C22865",
+   "refs": [
+    "R1202"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1802T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C25810",
+   "refs": [
+    "R1011",
+    "R614",
+    "R714"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF2000T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C8218",
+   "refs": [
+    "R1013"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF2201T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C4190",
+   "refs": [
+    "R616",
+    "R716"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF2701T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C13167",
+   "refs": [
+    "R503",
+    "R505"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF3000T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C23025",
+   "refs": [
+    "R504",
+    "R506"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF3300T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C23138",
+   "refs": [
+    "R1208",
+    "R1209"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF3301T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C22978",
+   "refs": [
+    "R902"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF330JT5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C23140",
+   "refs": [
+    "R1006",
+    "R1007",
+    "R1008"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF4701T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C23162",
+   "refs": [
+    "R1002",
+    "R1003",
+    "R1004",
+    "R1005",
+    "R1019",
+    "R106",
+    "R206",
+    "R306",
+    "R406",
+    "R514",
+    "R903"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF499JT5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C23185",
+   "refs": [
+    "R101",
+    "R1203",
+    "R1204",
+    "R1205",
+    "R1206",
+    "R201",
+    "R301",
+    "R401",
+    "R507",
+    "R604",
+    "R704"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF5601T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C23189",
+   "refs": [
+    "R615",
+    "R715"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF6800T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C23228",
+   "refs": [
+    "R612",
+    "R712"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "1206W4F1201T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C17891",
+   "refs": [
+    "R611",
+    "R711"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "1206W4F2401T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C17949",
+   "refs": [
+    "R601",
+    "R602",
+    "R701",
+    "R702"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "IRFS7537TRLPBF",
+   "hersteller": "Infineon Technologies",
+   "lcsc": "C538034",
+   "refs": [
+    "Q601",
+    "Q701"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Infineon Technologies",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Infineon Technologies",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "RC1206FR-0722KL",
+   "hersteller": "YAGEO",
+   "lcsc": "C114942",
+   "refs": [
+    "R103",
+    "R203",
+    "R303",
+    "R403"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "YAGEO",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "YAGEO",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "RT1206BRD0710RL",
+   "hersteller": "YAGEO",
+   "lcsc": "C309661",
+   "refs": [
+    "R605",
+    "R606",
+    "R607",
+    "R608",
+    "R705",
+    "R706",
+    "R707",
+    "R708"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "YAGEO",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "YAGEO",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0452012.MRL",
+   "hersteller": "Littelfuse",
+   "lcsc": "C151123",
+   "refs": [
+    "F801"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Littelfuse Inc.",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Littelfuse",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "74AHCT125S14-13",
+   "hersteller": "Diodes Incorporated",
+   "lcsc": "C842299",
+   "refs": [
+    "U1002"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Diodes Incorporated",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Diodes Incorporated",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "74HC74D,653",
+   "hersteller": "Nexperia",
+   "lcsc": "C27597",
+   "refs": [
+    "U1005",
+    "U1006"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Nexperia USA Inc.",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Nexperia",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "AO3400A",
+   "hersteller": "Alpha Omega Semicon",
+   "lcsc": "C20917",
+   "refs": [
+    "Q1001",
+    "Q1002",
+    "Q602",
+    "Q702"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Alpha & Omega Semiconductor Inc.",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "BAT54S",
+   "hersteller": "MDD Microdiode Semiconductor",
+   "lcsc": "C408389",
+   "refs": [
+    "D101",
+    "D201",
+    "D301",
+    "D401"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "MDD",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "BAV199LT1G",
+   "hersteller": "onsemi",
+   "lcsc": "C145516",
+   "refs": [
+    "D102",
+    "D202",
+    "D302",
+    "D402"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "onsemi",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "onsemi",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "BAV99,215",
+   "hersteller": "Nexperia",
+   "lcsc": "C2500",
+   "refs": [
+    "D506"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Nexperia USA Inc.",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Nexperia",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "BSP149H6327",
+   "hersteller": "Infineon Technologies",
+   "lcsc": "C534558",
+   "refs": [
+    "Q101",
+    "Q102",
+    "Q201",
+    "Q202",
+    "Q301",
+    "Q302",
+    "Q401",
+    "Q402"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Infineon Technologies",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "CC0603KRX7R9BB104",
+   "hersteller": "YAGEO",
+   "lcsc": "C14663",
+   "refs": [
+    "C1002",
+    "C1003",
+    "C1004",
+    "C1005",
+    "C1006",
+    "C1007",
+    "C101",
+    "C1012",
+    "C103",
+    "C1101",
+    "C1102",
+    "C1103",
+    "C1104",
+    "C1105",
+    "C1106",
+    "C1205",
+    "C1206",
+    "C1207",
+    "C1208",
+    "C1209",
+    "C1216",
+    "C201",
+    "C203",
+    "C301",
+    "C303",
+    "C401",
+    "C403",
+    "C508",
+    "C510",
+    "C511",
+    "C512",
+    "C513",
+    "C515",
+    "C603",
+    "C703",
+    "C908",
+    "C910",
+    "C911"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "YAGEO",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "YAGEO",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "CL10A105KB8NNNC",
+   "hersteller": "Samsung Electro Mechanics",
+   "lcsc": "C15849",
+   "refs": [
+    "C1010",
+    "C1011",
+    "C506"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "CL10A106MA8NRNC",
+   "hersteller": "Samsung Electro Mechanics",
+   "lcsc": "C96446",
+   "refs": [
+    "C1210",
+    "C1217",
+    "C507",
+    "C509",
+    "C514"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "CL10A475KO8NNNC",
+   "hersteller": "Samsung Electro Mechanics",
+   "lcsc": "C19666",
+   "refs": [
+    "C1203",
+    "C604",
+    "C704"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "CL10B223KB8NNNC",
+   "hersteller": "Samsung Electro Mechanics",
+   "lcsc": "C21122",
+   "refs": [
+    "C1211"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "CL10C180JB8NNNC",
+   "hersteller": "Samsung Electro Mechanics",
+   "lcsc": "C1647",
+   "refs": [
+    "C1201",
+    "C1202"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "CL10C220JB8NNNC",
+   "hersteller": "Samsung Electro Mechanics",
+   "lcsc": "C1653",
+   "refs": [
+    "C502",
+    "C504"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "CL21A226MAQNNNE",
+   "hersteller": "Samsung Electro Mechanics",
+   "lcsc": "C45783",
+   "refs": [
+    "C1001",
+    "C1107",
+    "C503",
+    "C505",
+    "C907",
+    "C909"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "CL21B104KCFNNNE",
+   "hersteller": "Samsung Electro Mechanics",
+   "lcsc": "C28233",
+   "refs": [
+    "C501",
+    "C602",
+    "C702"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "CL21B225KAFNNNE",
+   "hersteller": "Samsung Electro Mechanics",
+   "lcsc": "C19110",
+   "refs": [
+    "C605",
+    "C705"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "CL31A106KBHNNNE",
+   "hersteller": "Samsung Electro Mechanics",
+   "lcsc": "C13585",
+   "refs": [
+    "C901",
+    "C903"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "EEEFT1H331AP",
+   "hersteller": "PANASONIC",
+   "lcsc": "C178596",
+   "refs": [
+    "C904"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Panasonic Industry",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Panasonic Industry",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "G5LE-14 DC5",
+   "hersteller": "Omron Electronics",
+   "lcsc": "C116963",
+   "refs": [
+    "K601",
+    "K602",
+    "K701",
+    "K702",
+    "K801"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Aratas (Formerly Omron Components)",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Aratas",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "G6K-2F-Y-TR DC5",
+   "hersteller": "Omron Electronics",
+   "lcsc": "C47190",
+   "refs": [
+    "K101",
+    "K102",
+    "K103",
+    "K104",
+    "K105",
+    "K201",
+    "K202",
+    "K203",
+    "K204",
+    "K205",
+    "K301",
+    "K302",
+    "K303",
+    "K304",
+    "K305",
+    "K306",
+    "K401",
+    "K402",
+    "K403",
+    "K404",
+    "K405",
+    "K406",
+    "K501",
+    "K502",
+    "K503",
+    "K504",
+    "K505",
+    "K506"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Aratas (Formerly Omron Components)",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Aratas",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "GZ1608D601TF",
+   "hersteller": "Sunlord",
+   "lcsc": "C1002",
+   "refs": [
+    "FB1201",
+    "FB501"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Shenzhen Sunlord Electronics Co., Ltd.",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unknown"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unknown",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "INA240A1PWR",
+   "hersteller": "Texas Instruments",
+   "lcsc": "C93965",
+   "refs": [
+    "U601",
+    "U701"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Texas Instruments",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Texas Instruments",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "LM393DR2G",
+   "hersteller": "onsemi",
+   "lcsc": "C7955",
+   "refs": [
+    "U1004"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "onsemi",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "onsemi",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "LTV-817S-TA1-C",
+   "hersteller": "Lite On",
+   "lcsc": "C109227",
+   "refs": [
+    "U603",
+    "U703"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Lite-On Inc.",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unknown"
+    },
+    "mouser": {
+     "hersteller": "LITEON",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unknown",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "MCP3208T-CI/SL",
+   "hersteller": "Microchip Tech",
+   "lcsc": "C626764",
+   "refs": [
+    "U1003"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Microchip Technology",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Microchip Technology",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "MMBT3906LT1G",
+   "hersteller": "onsemi",
+   "lcsc": "C53444",
+   "refs": [
+    "Q603",
+    "Q703"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "onsemi",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "onsemi",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "OPA2365AIDR",
+   "hersteller": "Texas Instruments",
+   "lcsc": "C130011",
+   "refs": [
+    "U501"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Texas Instruments",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Texas Instruments",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "RF1334-000",
+   "hersteller": "Littelfuse",
+   "lcsc": "C207187",
+   "refs": [
+    "F501",
+    "F502"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Littelfuse",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "S10MC",
+   "hersteller": "MDD Microdiode Semiconductor",
+   "lcsc": "C64933",
+   "refs": [
+    "D603",
+    "D604",
+    "D703",
+    "D704"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "MDD",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "SMAJ5.0A",
+   "hersteller": "MDD Microdiode Semiconductor",
+   "lcsc": "C113952",
+   "refs": [
+    "D903"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "MDD",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "SMBJ28A",
+   "hersteller": "MDD Microdiode Semiconductor",
+   "lcsc": "C113997",
+   "refs": [
+    "D902"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "MDD",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "SN74LVC1G3157DBVR",
+   "hersteller": "Texas Instruments",
+   "lcsc": "C10426",
+   "refs": [
+    "U101",
+    "U201",
+    "U301",
+    "U401",
+    "U503"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Texas Instruments",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Texas Instruments",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "SS34",
+   "hersteller": "MDD Microdiode Semiconductor",
+   "lcsc": "C8678",
+   "refs": [
+    "D1001",
+    "D904"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "MDD",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "SS54",
+   "hersteller": "MDD Microdiode Semiconductor",
+   "lcsc": "C22452",
+   "refs": [
+    "D901"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "MDD",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "TLV9062IDR",
+   "hersteller": "Texas Instruments",
+   "lcsc": "C398355",
+   "refs": [
+    "U502"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Texas Instruments",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Texas Instruments",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "TPIC6B595DWR",
+   "hersteller": "Texas Instruments",
+   "lcsc": "C7094",
+   "refs": [
+    "U1101",
+    "U1102",
+    "U1103",
+    "U1104",
+    "U1105",
+    "U1106"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Texas Instruments",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "Texas Instruments",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "W5500",
+   "hersteller": "WIZNET",
+   "lcsc": "C32843",
+   "refs": [
+    "U1201"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "WIZnet",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected"
+    },
+    "mouser": {
+     "hersteller": "WIZnet",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "XT30PW-M30.G.Y",
+   "hersteller": "Changzhou Amass Elec",
+   "lcsc": "C431092",
+   "refs": [
+    "J601",
+    "J701",
+    "J801"
+   ],
+   "distributor": {
+    "digikey (Basis-MPN XT30PW-M30)": {
+     "hersteller": "Amass",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unknown"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unknown",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  }
+ ]
+}

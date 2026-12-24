@@ -1,0 +1,1572 @@
+{
+ "source_sha256": "a647fafbca490d41fd8f8d7eed70837c854b78a813022a2d240c3dc0a2f5edf3",
+ "step": "last-lan",
+ "nets": [
+  "+3V3_LAN",
+  "+5V",
+  "/DRV_K506",
+  "/DRV_K801",
+  "/LAN/LAN_RCT",
+  "/LAN/LAN_RXC_N",
+  "/LAN/LAN_RXC_P",
+  "/LAN/LAN_RX_N",
+  "/LAN/LAN_RX_P",
+  "/LAN/LAN_TX_N",
+  "/LAN/LAN_TX_P",
+  "/Lastpfad/LD_F",
+  "/Lastpfad/LD_IN",
+  "/Lastpfad/LD_OUT",
+  "/Leistungspfad A/PA_12V",
+  "/Leistungspfad A/PA_S",
+  "/Leistungspfad B/PB_12V",
+  "/Leistungspfad B/PB_S",
+  "/Steuerung/VSYS",
+  "GND",
+  "Net-(D802-A)",
+  "Net-(D802-K)",
+  "Net-(U1201-EXRES1)",
+  "PGND",
+  "VCOIL"
+ ],
+ "pose_changes": [
+  {
+   "ref": "K801",
+   "reason": "R-05: HF2150-1A-5DE (20 A bei 30 V DC) statt G5LE-14, neue Lage"
+  },
+  {
+   "ref": "J801",
+   "reason": "R-07: XT60 statt XT30 (Freigabe Luis 24.12.2026, Abweichung A10)"
+  },
+  {
+   "ref": "J802",
+   "reason": "R-07: XT60 statt XT30 (Freigabe Luis 24.12.2026, Abweichung A10)"
+  },
+  {
+   "ref": "F801",
+   "reason": "R-05: Platz fuer K801"
+  },
+  {
+   "ref": "D801",
+   "reason": "R-05: Platz fuer K801"
+  },
+  {
+   "ref": "JP801",
+   "reason": "R-05: 1 mm Abstand zum Relaiskoerper (REVIEW-SCH-02 Nr. 8)"
+  },
+  {
+   "ref": "R802",
+   "reason": "R-05: Platz fuer JP801"
+  },
+  {
+   "ref": "D802",
+   "reason": "R-05: Platz fuer K801"
+  },
+  {
+   "ref": "D803",
+   "reason": "R-05: Platz fuer K801"
+  },
+  {
+   "ref": "R801",
+   "reason": "R-05: Platz fuer K801"
+  },
+  {
+   "ref": "R611",
+   "reason": "R-06: Gehaeuse 1210, 0,5 W"
+  },
+  {
+   "ref": "R711",
+   "reason": "R-06: Gehaeuse 1210, 0,5 W"
+  },
+  {
+   "ref": "C1001",
+   "reason": "R-10: 5 mm vom Rand"
+  },
+  {
+   "ref": "C910",
+   "reason": "R-10: 5 mm vom Rand"
+  },
+  {
+   "ref": "D1201",
+   "reason": "R-08: ESD-Schutz an der LAN-Buchse"
+  },
+  {
+   "ref": "D1202",
+   "reason": "R-08: ESD-Schutz an der LAN-Buchse"
+  },
+  {
+   "ref": "D1203",
+   "reason": "R-08: ESD-Schutz an der LAN-Buchse"
+  },
+  {
+   "ref": "D1204",
+   "reason": "R-08: ESD-Schutz an der LAN-Buchse"
+  },
+  {
+   "ref": "C1213",
+   "reason": "R-08: Platz fuer D1201 bis D1204"
+  },
+  {
+   "ref": "C1214",
+   "reason": "R-08: Platz fuer D1201 bis D1204"
+  },
+  {
+   "ref": "R1205",
+   "reason": "R-08: Platz fuer D1201 bis D1204"
+  },
+  {
+   "ref": "C1206",
+   "reason": "R-08: Platz fuer D1201 bis D1204"
+  },
+  {
+   "ref": "R1202",
+   "reason": "R-08: Platz fuer D1201 bis D1204"
+  },
+  {
+   "ref": "R1204",
+   "reason": "R-08: Platz fuer D1201 bis D1204"
+  }
+ ],
+ "adjustments": [
+  {
+   "net": "+3V3_LAN",
+   "reason": "siehe note"
+  },
+  {
+   "net": "+3V3_LAN",
+   "reason": "siehe note"
+  },
+  {
+   "net": "+3V3_LAN",
+   "reason": "siehe note"
+  },
+  {
+   "net": "+3V3_LAN",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/DRV_K506",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/DRV_K506",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/DRV_K506",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/DRV_K506",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/DRV_K506",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/DRV_K801",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/DRV_K801",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/DRV_K801",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/DRV_K801",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/DRV_K801",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_RCT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_RCT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_RCT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_RCT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_RXC_N",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_RXC_N",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_RXC_P",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_RXC_P",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_RXC_P",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_RXC_P",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_RXC_P",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_RXC_P",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_RX_N",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_RX_P",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_RX_P",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_TX_N",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_TX_P",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_TX_P",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_TX_P",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_TX_P",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad A/PA_12V",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad A/PA_12V",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad A/PA_12V",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad A/PA_12V",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad A/PA_S",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad A/PA_S",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad A/PA_S",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad A/PA_S",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad A/PA_S",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad A/PA_S",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad B/PB_12V",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad B/PB_12V",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad B/PB_12V",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad B/PB_12V",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad B/PB_S",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad B/PB_S",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad B/PB_S",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad B/PB_S",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad B/PB_S",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad B/PB_S",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Steuerung/VSYS",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Steuerung/VSYS",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "Net-(D802-A)",
+   "reason": "siehe note"
+  },
+  {
+   "net": "Net-(D802-A)",
+   "reason": "siehe note"
+  },
+  {
+   "net": "Net-(D802-A)",
+   "reason": "siehe note"
+  },
+  {
+   "net": "Net-(D802-K)",
+   "reason": "siehe note"
+  },
+  {
+   "net": "Net-(U1201-EXRES1)",
+   "reason": "siehe note"
+  },
+  {
+   "net": "Net-(U1201-EXRES1)",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "VCOIL",
+   "reason": "siehe note"
+  },
+  {
+   "net": "VCOIL",
+   "reason": "siehe note"
+  },
+  {
+   "net": "VCOIL",
+   "reason": "siehe note"
+  },
+  {
+   "net": "VCOIL",
+   "reason": "siehe note"
+  },
+  {
+   "net": "VCOIL",
+   "reason": "siehe note"
+  },
+  {
+   "net": "VCOIL",
+   "reason": "siehe note"
+  },
+  {
+   "net": "VCOIL",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/DRV_K506",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/DRV_K506",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/DRV_K801",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_RCT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_RCT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_TX_P",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_IN",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_IN",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_IN",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_IN",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_IN",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_IN",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_IN",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_IN",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_IN",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_IN",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_IN",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad A/PA_S",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad B/PB_S",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "VCOIL",
+   "reason": "siehe note"
+  },
+  {
+   "net": "VCOIL",
+   "reason": "siehe note"
+  },
+  {
+   "net": "VCOIL",
+   "reason": "siehe note"
+  }
+ ],
+ "zones": [
+  {
+   "net": "+5V",
+   "name": "+5V_3"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "name": "LD_F_B0"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "name": "LD_F_F0"
+  },
+  {
+   "net": "/Lastpfad/LD_IN",
+   "name": "LD_IN_B0"
+  },
+  {
+   "net": "/Lastpfad/LD_IN",
+   "name": "LD_IN_F0"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "name": "LD_OUT_B0"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "name": "LD_OUT_F0"
+  },
+  {
+   "net": "/Leistungspfad A/PA_S",
+   "name": "PA_S_B2"
+  },
+  {
+   "net": "/Leistungspfad A/PA_S",
+   "name": "PA_S_F1"
+  },
+  {
+   "net": "/Leistungspfad B/PB_S",
+   "name": "PB_S_B2"
+  },
+  {
+   "net": "GND",
+   "name": "GND_1"
+  },
+  {
+   "net": "GND",
+   "name": "GND_3"
+  },
+  {
+   "net": "GND",
+   "name": "GND_B"
+  },
+  {
+   "net": "GND",
+   "name": "GND_F"
+  },
+  {
+   "net": "PGND",
+   "name": "PGND_1"
+  },
+  {
+   "net": "PGND",
+   "name": "PGND_3"
+  },
+  {
+   "net": "PGND",
+   "name": "PGND_B"
+  },
+  {
+   "net": "PGND",
+   "name": "PGND_F"
+  },
+  {
+   "net": "VCOIL",
+   "name": "VCOIL_3"
+  }
+ ],
+ "refilled_foreign_zones": [
+  {
+   "name": "+24V_F_F0",
+   "fill_diff_mm2": 0.007321209596761492
+  },
+  {
+   "name": "+24V_IN_F0",
+   "fill_diff_mm2": 0.00553116199513158
+  },
+  {
+   "name": "KUEHL_DMM_HI_P_B0",
+   "fill_diff_mm2": 21.288276377900388
+  },
+  {
+   "name": "KUEHL_DMM_LO_P_B0",
+   "fill_diff_mm2": 20.34267673429792
+  },
+  {
+   "name": "KUEHL_DMM_LO_P_B1",
+   "fill_diff_mm2": 5.339422107599289
+  },
+  {
+   "name": "PA_F_B0",
+   "fill_diff_mm2": 0.15775495762235664
+  },
+  {
+   "name": "PA_F_F0",
+   "fill_diff_mm2": 0.16438153041797887
+  },
+  {
+   "name": "PA_IN_B0",
+   "fill_diff_mm2": 0.006929114671255948
+  },
+  {
+   "name": "PA_IN_F0",
+   "fill_diff_mm2": 0.006929114671255948
+  },
+  {
+   "name": "PA_M_B0",
+   "fill_diff_mm2": 0.020290770036287174
+  },
+  {
+   "name": "PA_OUT_F2",
+   "fill_diff_mm2": 0.0075447677225520034
+  },
+  {
+   "name": "PB_F_B0",
+   "fill_diff_mm2": 0.12850388604969493
+  },
+  {
+   "name": "PB_M_B0",
+   "fill_diff_mm2": 0.02233271916217034
+  },
+  {
+   "name": "PB_M_F0",
+   "fill_diff_mm2": 0.02450113335543335
+  },
+  {
+   "name": "PB_OUT_B1",
+   "fill_diff_mm2": 0.00027120672020598824
+  },
+  {
+   "name": "PB_OUT_F0",
+   "fill_diff_mm2": 0.00027120672020598824
+  },
+  {
+   "name": "PB_OUT_F2",
+   "fill_diff_mm2": 0.007554962035989377
+  },
+  {
+   "name": "PB_SW_B0",
+   "fill_diff_mm2": 0.011200077135964095
+  },
+  {
+   "name": "KUEHL_DIG1_B",
+   "fill_diff_mm2": 0.04659983977209265
+  },
+  {
+   "name": "KUEHL_DIG1_L_B",
+   "fill_diff_mm2": 0.1594243403390367
+  },
+  {
+   "name": "KUEHL_DIG3_B",
+   "fill_diff_mm2": 0.03920597576766868
+  },
+  {
+   "name": "KUEHL_DIG3_L_B",
+   "fill_diff_mm2": 0.05743800859976629
+  },
+  {
+   "name": "KUEHL_DIG4_B",
+   "fill_diff_mm2": 0.04789204806409223
+  },
+  {
+   "name": "V24_D_F0",
+   "fill_diff_mm2": 0.008883469503564927
+  },
+  {
+   "name": "GND24_B",
+   "fill_diff_mm2": 0.2007994751391162
+  },
+  {
+   "name": "GND24_F",
+   "fill_diff_mm2": 0.050324188921520366
+  }
+ ],
+ "note": "Verbesserung der Befunde R-05 bis R-11 nach REVIEW-SCH-02: neues Lastrelais K801, XT60 fuer LAST, Lastpfad neu gefuehrt, ESD-Dioden an der LAN-Buchse, C1001 und C910 vom Rand weg, R611 und R711 in 1210, D903 jetzt SMAJ6.0A, +5V-Flaeche auf L3 unter LAN_SCK gekuerzt, DRC-Regel Lastpfad zu GND 3 mm. Flaeche +5V: R-09, auf L3 endet sie zwischen y 79 und 113 bei x = 148, darunter liegt GND fuer LAN_SCK."
+}

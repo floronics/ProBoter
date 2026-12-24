@@ -1,6 +1,6 @@
 # Teststrategie mux-v2
 
-Stand 23.12.2026. Grundlage sind die Abnahmetabelle und die Anforderungen in [../konzept.md](../konzept.md). Noch ist nichts gemessen.
+Stand 24.12.2026. Grundlage sind die Abnahmetabelle und die Anforderungen in [../konzept.md](../konzept.md). Noch ist nichts gemessen.
 
 ## Prüfziele
 
@@ -24,7 +24,10 @@ Stand 23.12.2026. Grundlage sind die Abnahmetabelle und die Anforderungen in [..
 | T16 | L2 | Pfad Prüfspitze zu Oszilloskop mit 50-Ω-Quelle | −3 dB nicht unter 70 MHz | Buchsen |
 | T17 | M10 | Vorverstärker, Verstärkung und Bandbreite | 40 dB ± 1 dB, mindestens 1 MHz | TP502, TP503, TP506 |
 | T18 | E8 | Generator ±10 V Leerlauf, 1 MHz | keine Begrenzung sichtbar | Buchse J503 |
-| T19 | S7, E11 | Isolation GND24, SHIELD_LAN und PGND gegen GND | GND24 und Schirm über 10 MΩ, PGND 10 kΩ | TP905, TP605, TP904 |
+| T19 | S7, E11 | Isolation GND24, SHIELD_LAN und PGND gegen GND. SHIELD_LAN zusätzlich mit gestecktem LAN-Kabel (anderes Ende offen) und leichtem seitlichem Druck: Die Rückwand von J1201 steht knapp über abgedeckten Vias (F-49) | GND24 und Schirm über 10 MΩ, PGND 10 kΩ | TP905, TP605, TP904 |
+| T21 | L5, R-05 | K801 warm wieder anziehen: 30 min bei 8 A eingeschaltet lassen, Last aus. Not-Halt-Schleife an J902 öffnen und VCOIL dort mit 4,8 V aus einem Labornetzteil speisen (0 V an TP904), K801 aus- und einschalten | zieht sofort an, Spannung an der Spule mindestens 4,6 V | TP902, TP903, Spule |
+| T22 | L5 | K801 mit kleiner Last: 3,3 V und 10 mA, 100 Schaltspiele. Das Datenblatt nennt keine Mindestlast | Kontaktabfall höchstens 50 mV, kein Aussetzer | J801, J802 |
+| T23 | S8 | Erwärmung des Wandlers U901: 30 min mit allen Relais, die gleichzeitig erlaubt sind, und LAN verbunden | Gehäuse höchstens 30 K über der Umgebung (gerechnet 22,5 K) | Wärmebildkamera, TP902 |
 | T20 | S7, S11 | LAN-Verbindung, siehe `test_strategy/high_speed_qualification.md` | 100 MBit/s, 1 h ohne Verbindungsabbruch | TP1201, TP1202 |
 
 ## Messseite
@@ -40,8 +43,9 @@ Multimeter 6½ Stellen, Oszilloskop DS1074Z, Generator 33220A, Netzteil DP831A, 
 - Erste Inbetriebnahme mit Strombegrenzung 200 mA am 24-V-Eingang.
 - Leistungspfade zuerst bei 1 A, dann 5 A, dann 8 A.
 - Sofort abschalten bei Rauch, bei mehr als 80 °C an einem Bauteil, bei Stromaufnahme über 150 % der Erwartung oder wenn ein Relais ohne Befehl anzieht.
+- Vor dem ersten Anschließen an LAST die Polung des XT60-Kabels mit dem Durchgangsprüfer gegen den Aufdruck prüfen.
 - Vor jedem Umstecken an PSU-A und PSU-B die 1000-µF-Kondensatoren entladen lassen (30 s) und an TP601/TP701 nachmessen.
 
 ## Freigabe
 
-Freigabe nur, wenn T01 bis T15 und T19 bestanden sind. Abweichungen nimmt Luis an und trägt sie in `test_results/` ein.
+Freigabe nur, wenn T01 bis T15, T19, T21 und T23 bestanden sind. Abweichungen nimmt Luis an und trägt sie in `test_results/` ein.

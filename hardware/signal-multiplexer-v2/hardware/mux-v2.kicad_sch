@@ -13,7 +13,7 @@
 	)
 	(lib_symbols
 	)
-	(text "SIGNAL-MULTIPLEXER v2 FÜR DEN PROBOTER\nVier Prüfspitzen auf Oszilloskop, Multimeter, Generator und Durchgangstest, zwei Leistungspfade und ein Lastpfad für den Prüfling.\nMassen: GND (Signal, Logik), PGND (Leistung, über 10 kOhm an GND), GND24 (24-V-Eingang, isoliert), SHIELD_LAN (Schirm der Netzwerkbuchse).\nAlle Eingänge und Ausgänge: höchstens 30 V. Anforderungen (E1 bis S10): konzept.md. Abweichungen (A1 bis A5): README.md.\nDieser Schaltplan wird aus generator/build.py erzeugt. Änderungen gehören in generator/, nicht in die Blätter."
+	(text "SIGNAL-MULTIPLEXER v2 FÜR DEN PROBOTER\nVier Prüfspitzen auf Oszilloskop, Multimeter, Generator und Durchgangstest, zwei Leistungspfade und ein Lastpfad für den Prüfling.\nMassen: GND (Signal, Logik), PGND (Leistung, über 10 kOhm an GND), GND24 (24-V-Eingang, isoliert), SHIELD_LAN (Schirm der Netzwerkbuchse).\nAlle Eingänge und Ausgänge: höchstens 30 V. Anforderungen (E1 bis S10): konzept.md. Abweichungen (A1 bis A10): README.md.\nDieser Schaltplan wird aus generator/build.py erzeugt. Änderungen gehören in generator/, nicht in die Blätter."
 		(exclude_from_sim no)
 		(at 83.82 387.35 0)
 		(effects
@@ -22,7 +22,7 @@
 			)
 			(justify left)
 		)
-		(uuid "0e321572-e06a-5046-bee5-44af8a9981af")
+		(uuid "82623639-2d22-5dc5-91c4-eb8b60bce8ac")
 	)
 	(wire
 		(pts

@@ -1,0 +1,3319 @@
+{
+ "stand": "2026-12-24",
+ "schematic": ".tools\\layout-output\\review2\\mux-v2\\analysis\\ce-2026-12-24_012826\\schematic.json",
+ "quellen": [
+  "digikey",
+  "mouser"
+ ],
+ "abgefragt": [
+  "digikey",
+  "lcsc",
+  "mouser"
+ ],
+ "abfragen": {
+  "digikey": {
+   "antworten": 56,
+   "kein_treffer": 40,
+   "fehler": 0,
+   "meldungen": [
+    "No results for 'X322525MOB4SI'",
+    "No results for '0603WAF499JT5E'",
+    "No results for '0603B682K500NT'",
+    "No results for '0603WAF1002T5E'",
+    "No results for '0603WAF3300T5E'"
+   ]
+  },
+  "mouser": {
+   "antworten": 70,
+   "kein_treffer": 26,
+   "fehler": 0,
+   "meldungen": []
+  },
+  "lcsc": {
+   "antworten": 0,
+   "kein_treffer": 0,
+   "fehler": 96,
+   "meldungen": [
+    "Fehler: error: LCSC Zeitueberschreitung",
+    "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt"
+   ]
+  }
+ },
+ "positionen": [
+  {
+   "mpn": "CC0603KRX7R9BB104",
+   "manufacturer": "",
+   "lcsc": "C14663",
+   "category": "capacitor",
+   "refs": [
+    "C1207",
+    "C1208",
+    "C1206",
+    "C1205",
+    "C1209",
+    "C1216",
+    "C911",
+    "C910",
+    "C908",
+    "C510",
+    "C513",
+    "C512",
+    "C515",
+    "C508",
+    "C511",
+    "C1105",
+    "C1103",
+    "C1106",
+    "C1104",
+    "C1101",
+    "C1102",
+    "C703",
+    "C1004",
+    "C1012",
+    "C1003",
+    "C1006",
+    "C1007",
+    "C1005",
+    "C1002",
+    "C103",
+    "C101",
+    "C401",
+    "C403",
+    "C301",
+    "C303",
+    "C203",
+    "C201",
+    "C603"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "CC0603KRX7R9BB104",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "CC0603KRX7R9BB104",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC Zeitueberschreitung",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "CL10C180JB8NNNC",
+   "manufacturer": "",
+   "lcsc": "C1647",
+   "category": "capacitor",
+   "refs": [
+    "C1202",
+    "C1201"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "CL10C180JB8NNNC",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "CL10C180JB8NNNC",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC Zeitueberschreitung",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "X322525MOB4SI",
+   "manufacturer": "",
+   "lcsc": "C9006",
+   "category": "crystal",
+   "refs": [
+    "Y1201"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC Zeitueberschreitung",
+     "match": null
+    }
+   },
+   "RoHS": "unbekannt",
+   "RoHS_Quelle": "",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF499JT5E",
+   "manufacturer": "",
+   "lcsc": "C23185",
+   "category": "resistor",
+   "refs": [
+    "R1205",
+    "R1203",
+    "R1206",
+    "R1204",
+    "R507",
+    "R704",
+    "R101",
+    "R401",
+    "R301",
+    "R201",
+    "R604"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "0603WAF499JT5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC Zeitueberschreitung",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "CL10A106MA8NRNC",
+   "manufacturer": "",
+   "lcsc": "C96446",
+   "category": "capacitor",
+   "refs": [
+    "C1210",
+    "C1217",
+    "C514",
+    "C509",
+    "C507"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "CL10A106MA8NRNC",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "CL10A106MA8NRNC",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC Zeitueberschreitung",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "CL10A475KO8NNNC",
+   "manufacturer": "",
+   "lcsc": "C19666",
+   "category": "capacitor",
+   "refs": [
+    "C1203",
+    "C704",
+    "C604"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "CL10A475KO8NNNC",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "CL10A475KO8NNNC",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC Zeitueberschreitung",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603B682K500NT",
+   "manufacturer": "",
+   "lcsc": "C1631",
+   "category": "capacitor",
+   "refs": [
+    "C1213",
+    "C1214"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC Zeitueberschreitung",
+     "match": null
+    }
+   },
+   "RoHS": "unbekannt",
+   "RoHS_Quelle": "",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1002T5E",
+   "manufacturer": "",
+   "lcsc": "C25804",
+   "category": "resistor",
+   "refs": [
+    "R1210",
+    "R510",
+    "R509",
+    "R713",
+    "R1022",
+    "R1021",
+    "R1020",
+    "R1010",
+    "R1017",
+    "R1009",
+    "R1016",
+    "R1012",
+    "R108",
+    "R408",
+    "R308",
+    "R802",
+    "R208",
+    "R613"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "0603WAF1002T5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC Zeitueberschreitung",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "1206B102K202NT",
+   "manufacturer": "",
+   "lcsc": "C9196",
+   "category": "capacitor",
+   "refs": [
+    "C1215"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "1206B102K202NT",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "1206B102K202NT",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC Zeitueberschreitung",
+     "match": null
+    }
+   },
+   "RoHS": "widersprüchlich",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "CL10B223KB8NNNC",
+   "manufacturer": "",
+   "lcsc": "C21122",
+   "category": "capacitor",
+   "refs": [
+    "C1211"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "CL10B223KB8NNNC",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "CL10B223KB8NNNC",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "W5500",
+   "manufacturer": "",
+   "lcsc": "C32843",
+   "category": "ic",
+   "refs": [
+    "U1201"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "ROHS3 Compliant",
+     "match": "C4AQLBW5500A3JK",
+     "match_quality": "abweichend"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "W5500",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "HR911105A",
+   "manufacturer": "",
+   "lcsc": "C12074",
+   "category": "connector",
+   "refs": [
+    "J1201"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "ROHS3 Compliant",
+     "match": "DFR0125",
+     "match_quality": "abweichend"
+    },
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "unbekannt",
+   "RoHS_Quelle": "",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "0603WAF3300T5E",
+   "manufacturer": "",
+   "lcsc": "C23138",
+   "category": "resistor",
+   "refs": [
+    "R1209",
+    "R1208"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "0603WAF3300T5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF100JT5E",
+   "manufacturer": "",
+   "lcsc": "C22859",
+   "category": "resistor",
+   "refs": [
+    "R1207",
+    "R515"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "0603WAF100JT5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1242T5E",
+   "manufacturer": "",
+   "lcsc": "C22865",
+   "category": "resistor",
+   "refs": [
+    "R1202"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "0603WAF1242T5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "GZ1608D601TF",
+   "manufacturer": "",
+   "lcsc": "C1002",
+   "category": "ferrite_bead",
+   "refs": [
+    "FB1201",
+    "FB501"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unknown",
+     "raw": "ROHS3 Compliant",
+     "match": "GZ1608D601TF",
+     "match_quality": "exakt"
+    },
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey",
+   "REACH": "REACH Unknown",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "0603B103K500NT",
+   "manufacturer": "",
+   "lcsc": "C57112",
+   "category": "capacitor",
+   "refs": [
+    "C1204",
+    "C1212",
+    "C1008",
+    "C1009",
+    "C102",
+    "C402",
+    "C302",
+    "C202"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "0603B103K500NT",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "nicht konform",
+     "reach": null,
+     "raw": "No",
+     "match": "0603B103K500NT",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "widersprüchlich",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1004T5E",
+   "manufacturer": "",
+   "lcsc": "C22935",
+   "category": "resistor",
+   "refs": [
+    "R1201"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "0603WAF1004T5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "1206B222K202NT",
+   "manufacturer": "",
+   "lcsc": "C41018",
+   "category": "capacitor",
+   "refs": [
+    "C905"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "unbekannt",
+   "RoHS_Quelle": "",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "CL31A106KBHNNNE",
+   "manufacturer": "",
+   "lcsc": "C13585",
+   "category": "capacitor",
+   "refs": [
+    "C901",
+    "C903"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "CL31A106KBHNNNE",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "CL31A106KBHNNNE",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF4701T5E",
+   "manufacturer": "",
+   "lcsc": "C23162",
+   "category": "resistor",
+   "refs": [
+    "R903",
+    "R514",
+    "R1019",
+    "R1005",
+    "R1003",
+    "R1002",
+    "R1004",
+    "R106",
+    "R406",
+    "R306",
+    "R206"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "0603WAF4701T5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "JK-nSMD050-30",
+   "manufacturer": "",
+   "lcsc": "C720075",
+   "category": "fuse",
+   "refs": [
+    "F902"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "unbekannt",
+   "RoHS_Quelle": "",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "WJ500V-5.08-2P",
+   "manufacturer": "",
+   "lcsc": "C8465",
+   "category": "connector",
+   "refs": [
+    "J901",
+    "J902",
+    "J502",
+    "J702",
+    "J602"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "unbekannt",
+   "RoHS_Quelle": "",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "EEEFT1H331AP",
+   "manufacturer": "",
+   "lcsc": "C178596",
+   "category": "capacitor",
+   "refs": [
+    "C904"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "EEE-FT1H331AP",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "EEE-FT1H331AP",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF3301T5E",
+   "manufacturer": "",
+   "lcsc": "C22978",
+   "category": "resistor",
+   "refs": [
+    "R902"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "0603WAF3301T5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "CL21A226MAQNNNE",
+   "manufacturer": "",
+   "lcsc": "C45783",
+   "category": "capacitor",
+   "refs": [
+    "C909",
+    "C907",
+    "C503",
+    "C505",
+    "C1107",
+    "C1001"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "CL21A226MAQNNNE",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "CL21A226MAQNNNE",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1001T5E",
+   "manufacturer": "",
+   "lcsc": "C21190",
+   "category": "resistor",
+   "refs": [
+    "R901",
+    "R512",
+    "R501",
+    "R513",
+    "R718",
+    "R710",
+    "R717",
+    "R709",
+    "R1001",
+    "R1014",
+    "R1015",
+    "R107",
+    "R407",
+    "R307",
+    "R801",
+    "R207",
+    "R609",
+    "R618",
+    "R610",
+    "R617"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "0603WAF1001T5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "SS54",
+   "manufacturer": "",
+   "lcsc": "C22452",
+   "category": "diode",
+   "refs": [
+    "D901"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "ROHS3 Compliant",
+     "match": "SS541AT",
+     "match_quality": "abweichend"
+    },
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "unbekannt",
+   "RoHS_Quelle": "",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "SS34",
+   "manufacturer": "",
+   "lcsc": "C8678",
+   "category": "diode",
+   "refs": [
+    "D904",
+    "D1001"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "ROHS3 Compliant",
+     "match": "SS34LW",
+     "match_quality": "abweichend"
+    },
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "SS34",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "SMBJ28A",
+   "manufacturer": "",
+   "lcsc": "C113997",
+   "category": "diode",
+   "refs": [
+    "D902"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "ROHS3 Compliant",
+     "match": "SMBJ28A-13-F",
+     "match_quality": "abweichend"
+    },
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "SMBJ28A",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "FXL0630-100-M",
+   "manufacturer": "",
+   "lcsc": "C167223",
+   "category": "inductor",
+   "refs": [
+    "L901"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "unbekannt",
+   "RoHS_Quelle": "",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "RVT1A471M0607",
+   "manufacturer": "",
+   "lcsc": "C335982",
+   "category": "capacitor",
+   "refs": [
+    "C906"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "unbekannt",
+   "RoHS_Quelle": "",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "RVT50V100M6X8",
+   "manufacturer": "",
+   "lcsc": "C47023117",
+   "category": "capacitor",
+   "refs": [
+    "C902"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "unbekannt",
+   "RoHS_Quelle": "",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "JFC2410-1200TS",
+   "manufacturer": "",
+   "lcsc": "C136382",
+   "category": "fuse",
+   "refs": [
+    "F901"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "unbekannt",
+   "RoHS_Quelle": "",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "URB2405YMD-20WR3",
+   "manufacturer": "",
+   "lcsc": "C7461411",
+   "category": "ic",
+   "refs": [
+    "U901"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "RoHS Compliant",
+     "match": "URB2405YMD-20WR3",
+     "match_quality": "exakt"
+    },
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "SMAJ5.0A",
+   "manufacturer": "",
+   "lcsc": "C113952",
+   "category": "diode",
+   "refs": [
+    "D903"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "SMAJ5.0A",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "SMAJ5.0A",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "KT-0603R",
+   "manufacturer": "",
+   "lcsc": "C2286",
+   "category": "led",
+   "refs": [
+    "D905",
+    "D707",
+    "D708",
+    "D1002",
+    "D802",
+    "D607",
+    "D608"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "unbekannt",
+   "RoHS_Quelle": "",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1003T5E",
+   "manufacturer": "",
+   "lcsc": "C25803",
+   "category": "resistor",
+   "refs": [
+    "R502",
+    "R508",
+    "R719",
+    "R619"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "0603WAF1003T5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "BAV99,215",
+   "manufacturer": "",
+   "lcsc": "C2500",
+   "category": "diode",
+   "refs": [
+    "D506"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "ROHS3 Compliant",
+     "match": "BAV99",
+     "match_quality": "abweichend"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "BAV99,215",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "CL10A105KB8NNNC",
+   "manufacturer": "",
+   "lcsc": "C15849",
+   "category": "capacitor",
+   "refs": [
+    "C506",
+    "C1010",
+    "C1011"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "CL10A105KB8NNNC",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "CL10A105KB8NNNC",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "G6K-2F-Y-TR DC5",
+   "manufacturer": "",
+   "lcsc": "C47190",
+   "category": "relay",
+   "refs": [
+    "K505",
+    "K504",
+    "K503",
+    "K506",
+    "K502",
+    "K501",
+    "K105",
+    "K104",
+    "K102",
+    "K103",
+    "K101",
+    "K401",
+    "K405",
+    "K402",
+    "K404",
+    "K406",
+    "K403",
+    "K304",
+    "K302",
+    "K306",
+    "K301",
+    "K305",
+    "K303",
+    "K205",
+    "K204",
+    "K202",
+    "K201",
+    "K203"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "G6K-2F-Y-TR DC5",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "G6K-2F-Y-TR DC5",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "CL10C220JB8NNNC",
+   "manufacturer": "",
+   "lcsc": "C1653",
+   "category": "capacitor",
+   "refs": [
+    "C504",
+    "C502"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "CL10C220JB8NNNC",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "CL10C220JB8NNNC",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "OPA2365AIDR",
+   "manufacturer": "",
+   "lcsc": "C130011",
+   "category": "ic",
+   "refs": [
+    "U501",
+    "U501",
+    "U501"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "OPA2365AIDR",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "OPA2365AIDR",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "TLV9062IDR",
+   "manufacturer": "",
+   "lcsc": "C398355",
+   "category": "ic",
+   "refs": [
+    "U502",
+    "U502",
+    "U502"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "TLV9062IDR",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "TLV9062IDR",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "WJ500V-5.08-04P-14-00A",
+   "manufacturer": "",
+   "lcsc": "C42377749",
+   "category": "connector",
+   "refs": [
+    "J501"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "unbekannt",
+   "RoHS_Quelle": "",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "RF1334-000",
+   "manufacturer": "",
+   "lcsc": "C207187",
+   "category": "fuse",
+   "refs": [
+    "F501",
+    "F502"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "ROHS3 Compliant",
+     "match": "MINISMDC014F-2",
+     "match_quality": "abweichend"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "RF1334-000",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "SN74LVC1G3157DBVR",
+   "manufacturer": "",
+   "lcsc": "C10426",
+   "category": "ic",
+   "refs": [
+    "U503",
+    "U503",
+    "U101",
+    "U101",
+    "U401",
+    "U401",
+    "U301",
+    "U301",
+    "U201",
+    "U201"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "SN74LVC1G3157DBVR",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "SN74LVC1G3157DBVR",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1202T5E",
+   "manufacturer": "",
+   "lcsc": "C22790",
+   "category": "resistor",
+   "refs": [
+    "R511"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "0603WAF1202T5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "BWSMA-KWE-Z001",
+   "manufacturer": "",
+   "lcsc": "C496551",
+   "category": "connector",
+   "refs": [
+    "J503",
+    "J102",
+    "J101",
+    "J402",
+    "J401",
+    "J301",
+    "J302",
+    "J202",
+    "J201"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "unbekannt",
+   "RoHS_Quelle": "",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "0603WAF2701T5E",
+   "manufacturer": "",
+   "lcsc": "C13167",
+   "category": "resistor",
+   "refs": [
+    "R505",
+    "R503"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "0603WAF2701T5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "SMCJ12A",
+   "manufacturer": "",
+   "lcsc": "C42371539",
+   "category": "diode",
+   "refs": [
+    "D505"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Affected",
+     "raw": "ROHS3 Compliant",
+     "match": "SMCJ12A",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "SMCJ12A",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "widersprüchlich",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Affected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "ES1JW",
+   "manufacturer": "",
+   "lcsc": "C18199137",
+   "category": "diode",
+   "refs": [
+    "D502",
+    "D504",
+    "D503",
+    "D501"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unknown",
+     "raw": "ROHS3 Compliant",
+     "match": "ES1JW",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "ES1J-W",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unknown",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF3000T5E",
+   "manufacturer": "",
+   "lcsc": "C23025",
+   "category": "resistor",
+   "refs": [
+    "R506",
+    "R504"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "0603WAF3000T5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "CL21B104KCFNNNE",
+   "manufacturer": "",
+   "lcsc": "C28233",
+   "category": "capacitor",
+   "refs": [
+    "C501",
+    "C702",
+    "C602"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "CL21B104KCFNNNE",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "CL21B104KCFNNNE",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "TPIC6B595DWR",
+   "manufacturer": "",
+   "lcsc": "C7094",
+   "category": "ic",
+   "refs": [
+    "U1103",
+    "U1105",
+    "U1101",
+    "U1104",
+    "U1102",
+    "U1106"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "TPIC6B595DWR",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "TPIC6B595DWR",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "S10MC",
+   "manufacturer": "",
+   "lcsc": "C64933",
+   "category": "diode",
+   "refs": [
+    "D703",
+    "D704",
+    "D603",
+    "D604"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Affected",
+     "raw": "ROHS3 Compliant",
+     "match": "S10MC",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "S10MC",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "widersprüchlich",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Affected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "CL21B225KAFNNNE",
+   "manufacturer": "",
+   "lcsc": "C19110",
+   "category": "capacitor",
+   "refs": [
+    "C705",
+    "C605"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "CL21B225KAFNNNE",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "CL21B225KAFNNNE",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF2201T5E",
+   "manufacturer": "",
+   "lcsc": "C4190",
+   "category": "resistor",
+   "refs": [
+    "R716",
+    "R616"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "0603WAF2201T5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "IRFS7537TRLPBF",
+   "manufacturer": "",
+   "lcsc": "C538034",
+   "category": "transistor",
+   "refs": [
+    "Q701",
+    "Q601"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "IRFS7537TRLPBF",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "IRFS7537TRLPBF",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "widersprüchlich",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "1N4148W",
+   "manufacturer": "",
+   "lcsc": "C81598",
+   "category": "diode",
+   "refs": [
+    "D710",
+    "D713",
+    "D711",
+    "D709",
+    "D803",
+    "D609",
+    "D613",
+    "D610",
+    "D611"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "ROHS3 Compliant",
+     "match": "1N4148W-TP",
+     "match_quality": "abweichend"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "1N4148W",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "SMCJ33A",
+   "manufacturer": "",
+   "lcsc": "C438109",
+   "category": "diode",
+   "refs": [
+    "D701",
+    "D702",
+    "D801",
+    "D602",
+    "D601"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Affected",
+     "raw": "ROHS3 Compliant",
+     "match": "SMCJ33A",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "SMCJ33A",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "widersprüchlich",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Affected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "G5LE-14 DC5",
+   "manufacturer": "",
+   "lcsc": "C116963",
+   "category": "relay",
+   "refs": [
+    "K701",
+    "K702",
+    "K801",
+    "K602",
+    "K601"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "G5LE-14 DC5",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "G5LE-14-DC5",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "1206W4F2401T5E",
+   "manufacturer": "",
+   "lcsc": "C17949",
+   "category": "resistor",
+   "refs": [
+    "R702",
+    "R701",
+    "R601",
+    "R602"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "1206W4F2401T5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "XT30PW-M30.G.Y",
+   "manufacturer": "",
+   "lcsc": "C431092",
+   "category": "connector",
+   "refs": [
+    "J701",
+    "J801",
+    "J601"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unknown",
+     "raw": "ROHS3 Compliant",
+     "match": "XT30PW-M30",
+     "match_quality": "Basis-MPN"
+    },
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey (Basis-MPN)",
+   "REACH": "REACH Unknown",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "BZT52C15",
+   "manufacturer": "",
+   "lcsc": "C173427",
+   "category": "diode",
+   "refs": [
+    "D706",
+    "D712",
+    "D705",
+    "D612",
+    "D605",
+    "D606"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "ROHS3 Compliant",
+     "match": "BZT52C15-7-F",
+     "match_quality": "abweichend"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "BZT52C15",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "AO3400A",
+   "manufacturer": "",
+   "lcsc": "C20917",
+   "category": "transistor",
+   "refs": [
+    "Q702",
+    "Q1002",
+    "Q1001",
+    "Q602"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "AO3400A",
+     "match_quality": "exakt"
+    },
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF5601T5E",
+   "manufacturer": "",
+   "lcsc": "C23189",
+   "category": "resistor",
+   "refs": [
+    "R715",
+    "R615"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "0603WAF5601T5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "RE2512F3R010",
+   "manufacturer": "",
+   "lcsc": "C46961753",
+   "category": "resistor",
+   "refs": [
+    "R703",
+    "R603"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "unbekannt",
+   "RoHS_Quelle": "",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "LTV-817S-TA1-C",
+   "manufacturer": "",
+   "lcsc": "C109227",
+   "category": "ic",
+   "refs": [
+    "U703",
+    "U603"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unknown",
+     "raw": "ROHS3 Compliant",
+     "match": "LTV-817S-TA1-C",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "LTV-817S-TA1-C",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unknown",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "045202.5MRL",
+   "manufacturer": "",
+   "lcsc": "C178986",
+   "category": "fuse",
+   "refs": [
+    "F701"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "045202.5MRL",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "045202.5MRL",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "widersprüchlich",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "ERG50V1000M13X25",
+   "manufacturer": "",
+   "lcsc": "C47344169",
+   "category": "capacitor",
+   "refs": [
+    "C701",
+    "C601"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "unbekannt",
+   "RoHS_Quelle": "",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "RT1206BRD0710RL",
+   "manufacturer": "",
+   "lcsc": "C309661",
+   "category": "resistor",
+   "refs": [
+    "R705",
+    "R707",
+    "R708",
+    "R706",
+    "R605",
+    "R608",
+    "R606",
+    "R607"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "RT1206BRD0710RL",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "RT1206BRD0710RL",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "widersprüchlich",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "1206W4F1201T5E",
+   "manufacturer": "",
+   "lcsc": "C17891",
+   "category": "resistor",
+   "refs": [
+    "R711",
+    "R611"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "1206W4F1201T5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "XT30UPB-F30.G.Y",
+   "manufacturer": "",
+   "lcsc": "C108769",
+   "category": "connector",
+   "refs": [
+    "J703",
+    "J802",
+    "J603"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "ROHS3 Compliant",
+     "match": "DFT-XT30UPB-F30.G.Y",
+     "match_quality": "abweichend"
+    },
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "unbekannt",
+   "RoHS_Quelle": "",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "B0512S-1WR3",
+   "manufacturer": "",
+   "lcsc": "C7465188",
+   "category": "ic",
+   "refs": [
+    "U702",
+    "U602"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "RoHS Compliant",
+     "match": "B0512S-1WR3",
+     "match_quality": "exakt"
+    },
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF6800T5E",
+   "manufacturer": "",
+   "lcsc": "C23228",
+   "category": "resistor",
+   "refs": [
+    "R712",
+    "R612"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "0603WAF6800T5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1802T5E",
+   "manufacturer": "",
+   "lcsc": "C25810",
+   "category": "resistor",
+   "refs": [
+    "R714",
+    "R1011",
+    "R614"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "0603WAF1802T5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "INA240A1PWR",
+   "manufacturer": "",
+   "lcsc": "C93965",
+   "category": "ic",
+   "refs": [
+    "U701",
+    "U601"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "INA240A1PWR",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "INA240A1PWR",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "MMBT3906LT1G",
+   "manufacturer": "",
+   "lcsc": "C53444",
+   "category": "transistor",
+   "refs": [
+    "Q703",
+    "Q603"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "MMBT3906LT1G",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "MMBT3906LT1G",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "74AHCT125S14-13",
+   "manufacturer": "",
+   "lcsc": "C842299",
+   "category": "ic",
+   "refs": [
+    "U1002",
+    "U1002",
+    "U1002",
+    "U1002",
+    "U1002"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "74AHCT125S14-13",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "74AHCT125S14-13",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "74HC74D,653",
+   "manufacturer": "",
+   "lcsc": "C27597",
+   "category": "ic",
+   "refs": [
+    "U1005",
+    "U1006",
+    "U1005",
+    "U1005",
+    "U1006",
+    "U1006"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "74HC74D,653",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "74HC74D,653",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF330JT5E",
+   "manufacturer": "",
+   "lcsc": "C23140",
+   "category": "resistor",
+   "refs": [
+    "R1008",
+    "R1007",
+    "R1006"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "0603WAF330JT5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "MCP3208T-CI/SL",
+   "manufacturer": "",
+   "lcsc": "C626764",
+   "category": "ic",
+   "refs": [
+    "U1003"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "MCP3208T-CI/SL",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "MCP3208T-CI/SL",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "LM393DR2G",
+   "manufacturer": "",
+   "lcsc": "C7955",
+   "category": "ic",
+   "refs": [
+    "U1004",
+    "U1004",
+    "U1004"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "LM393DR2G",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "LM393DR2G",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "TS-1187A-B-A-B",
+   "manufacturer": "",
+   "lcsc": "C318884",
+   "category": "switch",
+   "refs": [
+    "SW1001"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "unbekannt",
+   "RoHS_Quelle": "",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "ZX-PM2.54-1-20PY",
+   "manufacturer": "",
+   "lcsc": "C7499336",
+   "category": "connector",
+   "refs": [
+    "J1002",
+    "J1001"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "unbekannt",
+   "RoHS_Quelle": "",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "0603WAF2000T5E",
+   "manufacturer": "",
+   "lcsc": "C8218",
+   "category": "resistor",
+   "refs": [
+    "R1013"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "0603WAF2000T5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "BAT54S",
+   "manufacturer": "",
+   "lcsc": "C408389",
+   "category": "diode",
+   "refs": [
+    "D101",
+    "D401",
+    "D301",
+    "D201"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "ROHS3 Compliant",
+     "match": "BAT54SLT1G",
+     "match_quality": "abweichend"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "BAT54S",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "BSP149H6327",
+   "manufacturer": "",
+   "lcsc": "C534558",
+   "category": "transistor",
+   "refs": [
+    "Q102",
+    "Q101",
+    "Q401",
+    "Q402",
+    "Q302",
+    "Q301",
+    "Q202",
+    "Q201"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "ROHS3 Compliant",
+     "match": "BSP149H6327XTSA1",
+     "match_quality": "abweichend"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "BSP149 H6327",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1000T5E",
+   "manufacturer": "",
+   "lcsc": "C22775",
+   "category": "resistor",
+   "refs": [
+    "R104",
+    "R105",
+    "R404",
+    "R405",
+    "R305",
+    "R304",
+    "R205",
+    "R204"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "0603WAF1000T5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "BAV199LT1G",
+   "manufacturer": "",
+   "lcsc": "C145516",
+   "category": "diode",
+   "refs": [
+    "D102",
+    "D402",
+    "D302",
+    "D202"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "BAV199LT1G",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "BAV199LT1G",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "XH-4A",
+   "manufacturer": "",
+   "lcsc": "C37815",
+   "category": "connector",
+   "refs": [
+    "J103",
+    "J403",
+    "J303",
+    "J203"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "XH4A-4031-1A",
+     "match_quality": "abweichend"
+    },
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "unbekannt",
+   "RoHS_Quelle": "",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "RC1206FR-0722KL",
+   "manufacturer": "",
+   "lcsc": "C114942",
+   "category": "resistor",
+   "refs": [
+    "R103",
+    "R403",
+    "R303",
+    "R203"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "RC1206FR-0722KL",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "RC1206FR-0722KL",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "widersprüchlich",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1200T5E",
+   "manufacturer": "",
+   "lcsc": "C22787",
+   "category": "resistor",
+   "refs": [
+    "R102",
+    "R402",
+    "R302",
+    "R202"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": {
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "raw": "RoHS Compliant By Exemption",
+     "match": "0603WAF1200T5E",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform (Ausnahme)",
+   "RoHS_Quelle": "mouser",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0452012.MRL",
+   "manufacturer": "",
+   "lcsc": "C151123",
+   "category": "fuse",
+   "refs": [
+    "F801"
+   ],
+   "sources": {
+    "digikey": {
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "raw": "ROHS3 Compliant",
+     "match": "0452012.MRL",
+     "match_quality": "exakt"
+    },
+    "mouser": {
+     "rohs": "konform",
+     "reach": null,
+     "raw": "RoHS Compliant",
+     "match": "0452012.MRL",
+     "match_quality": "exakt"
+    },
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "konform",
+   "RoHS_Quelle": "digikey, mouser",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "24E1630A",
+   "manufacturer": "",
+   "lcsc": "C182978",
+   "category": "fuse",
+   "refs": [
+    "F601"
+   ],
+   "sources": {
+    "digikey": null,
+    "mouser": null,
+    "lcsc": {
+     "rohs": "unbekannt",
+     "reach": null,
+     "raw": "Fehler: error: LCSC nach drei Zeitueberschreitungen nicht weiter abgefragt",
+     "match": null
+    }
+   },
+   "RoHS": "unbekannt",
+   "RoHS_Quelle": "",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  }
+ ],
+ "ohne_mpn": [],
+ "einordnung": {
+  "konform_ohne_oder_mit_ausnahme": 74,
+  "echter_widerspruch": [
+   "0603B103K500NT"
+  ],
+  "nur_ausnahme_strittig": [
+   "1206B102K202NT",
+   "SMCJ12A",
+   "S10MC",
+   "IRFS7537TRLPBF",
+   "SMCJ33A",
+   "045202.5MRL",
+   "RT1206BRD0710RL",
+   "RC1206FR-0722KL"
+  ],
+  "unbekannt": 21
+ }
+}

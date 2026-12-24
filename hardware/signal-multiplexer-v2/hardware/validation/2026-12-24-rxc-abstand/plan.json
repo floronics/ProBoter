@@ -1,0 +1,48 @@
+{
+ "source_sha256": "825e9067e008911bf97fe6c8df20701b325f2ce4f7d3685a3e3fad533cd28f36",
+ "step": "rxc-abstand",
+ "nets": [
+  "+3V3_LAN",
+  "/LAN/LAN_RXC_P",
+  "GND"
+ ],
+ "pose_changes": [
+  {
+   "ref": "C1206",
+   "reason": "check_pair_geometry.py: Platz, damit LAN_RXC_P weiter weg von LAN_RXC_N laeuft (0,06 mm nach links)"
+  }
+ ],
+ "adjustments": [
+  {
+   "net": "+3V3_LAN",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_RXC_P",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_RXC_P",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_RXC_P",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_RXC_P",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  }
+ ],
+ "zones": [],
+ "refilled_foreign_zones": [],
+ "note": "RXC-Paar: Abstand im Auffaecherbereich groesser als die Kopplungsgrenze, GND_F neu gefuellt."
+}

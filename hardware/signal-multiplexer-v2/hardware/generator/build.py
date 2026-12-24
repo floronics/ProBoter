@@ -34,7 +34,7 @@ def build(out):
     root.note("SIGNAL-MULTIPLEXER v2 FÜR DEN PROBOTER\n"
               "Vier Prüfspitzen auf Oszilloskop, Multimeter, Generator und Durchgangstest, zwei Leistungspfade und ein Lastpfad für den Prüfling.\n"
               "Massen: GND (Signal, Logik), PGND (Leistung, über 10 kOhm an GND), GND24 (24-V-Eingang, isoliert), SHIELD_LAN (Schirm der Netzwerkbuchse).\n"
-              "Alle Eingänge und Ausgänge: höchstens 30 V. Anforderungen (E1 bis S10): konzept.md. Abweichungen (A1 bis A5): README.md.\n"
+              "Alle Eingänge und Ausgänge: höchstens 30 V. Anforderungen (E1 bis S10): konzept.md. Abweichungen (A1 bis A10): README.md.\n"
               "Dieser Schaltplan wird aus generator/build.py erzeugt. Änderungen gehören in generator/, nicht in die Blätter.", X0 - 25.4, max(ytop.values()) + 10.16, 1.27)
     return d
 if __name__ == "__main__":

@@ -45,7 +45,8 @@ def main(B, Z):
         q = pcbnew.VECTOR2I((min(e_[0] for e_ in ec) + max(e_[2] for e_ in ec)) // 2, (min(e_[1] for e_ in ec) + max(e_[3] for e_ in ec)) // 2); treffer = [z for z in KT if re.search(z["footprint_muster"], e["fp"])]
         if len(treffer) > 1: raise SystemExit(f"{r}: mehrere Drehkorrekturen passen")
         z = treffer[0] if treffer else None; w0 = f.GetOrientationDegrees() % 360; w1 = (w0 + (float(z["korrektur_grad"]) if z else 0)) % 360
-        P.append((r, f"{T(q.x - o.x):.4f}mm", f"{-T(q.y - o.y):.4f}mm", "Bottom" if f.IsFlipped() else "Top", f"{w1:g}", e["fp"])); p1 = f.FindPadByNumber("1"); tht = any(p.GetAttribute() == pcbnew.PAD_ATTRIB_PTH for p in f.Pads())
+        P.append((r, f"{T(q.x - o.x):.4f}mm", f"{-T(q.y - o.y):.4f}mm", "Bottom" if f.IsFlipped() else "Top", f"{w1:g}", e["fp"])); p1 = f.FindPadByNumber("1"); tht = any(p.GetAttribute() == pcbnew.PAD_ATTRIB_PTH for p in f.Pads()); ers = ""
+        if not p1: p1 = f.FindPadByNumber(min(p.GetNumber() for p in f.Pads() if re.match("[A-Z]", p.GetNumber()))); ers = f"Pin {p1.GetNumber()} (kein Pin 1)"   # K801: A1, A2, 13, 14
         if p1 and (tht or z or not re.match(r"[RC]_\d|L_|Fuse|Ferrite", e["fp"]) and r[0] not in "RF"):
             c = p1.GetPosition(); dx, dy = T(c.x - q.x), T(c.y - q.y); richtung = lambda dx, dy: " ".join(x for x in ("oben" if dy < -.35 * max(abs(dx), abs(dy)) else "unten" if dy > .35 * max(abs(dx), abs(dy)) else "", "links" if dx < -.35 * max(abs(dx), abs(dy)) else "rechts" if dx > .35 * max(abs(dx), abs(dy)) else "") if x); ort = richtung(dx, dy) if math.hypot(dx, dy) > .2 else ""
             X_ = [(T(p.GetPosition().x - q.x), T(p.GetPosition().y - q.y), T(p.GetBoundingBox().GetWidth()), T(p.GetBoundingBox().GetHeight())) for p in f.Pads()]   # alle Pads und Zapfen
@@ -58,7 +59,7 @@ def main(B, Z):
                 vx, vy = T((min(a[0] for a in kx) + max(a[2] for a in kx)) / 2 - q.x), T((min(a[1] for a in kx) + max(a[3] for a in kx)) / 2 - q.y)
                 if math.hypot(vx, vy) > .7: koerper = f"Koerper ragt nach {richtung(vx, vy)} ({math.hypot(vx, vy):.1f} mm)"
             if not ort and not koerper: raise SystemExit(f"{r}: kein Merkmal fuer die Drehlage")
-            fn = "Kathode" if len(ec) == 2 and e["fp"].startswith(("D_", "LED_")) else "Plus" if e["fp"].startswith("CP_") else ""; D.append((r, e["fp"], t["LCSC"], ort or "in der Mitte", koerper, "/".join(passt), fn, p1.GetNetname().split("/")[-1], f"{w0:g}", z["korrektur_grad"] if z else "", f"{w1:g}", ("belegt" if t["LCSC"] in z["belegt_fuer"].split(";") else "vermutet") if z else "keine Angabe", f"{math.hypot(T(q.x - k.x), T(q.y - k.y)):.2f}", "ja" if tht else "nein"))
+            fn = ers or "ohne Polung" if ers or t["LCSC"] == "C45961" else "Kathode" if len(ec) == 2 and e["fp"].startswith(("D_", "LED_")) else "Plus" if e["fp"].startswith("CP_") else ""; D.append((r, e["fp"], t["LCSC"], ort or "in der Mitte", koerper, "/".join(passt), fn, p1.GetNetname().split("/")[-1], f"{w0:g}", z["korrektur_grad"] if z else "", f"{w1:g}", ("belegt" if t["LCSC"] in z["belegt_fuer"].split(";") else "vermutet") if z else "keine Angabe", f"{math.hypot(T(q.x - k.x), T(q.y - k.y)):.2f}", "ja" if tht else "nein"))
     with open(os.path.join(Z, N + "_bom.csv"), "w", newline="", encoding="utf-8-sig") as h:
         w = csv.writer(h); w.writerow(["Comment", "Designator", "Footprint", "LCSC Part #", "MPN", "Library", "Quantity"]); [w.writerow([e["mpn"] or e["wert"], ",".join(e["refs"]), e["fp"], c, e["mpn"], e["jlc"], len(e["refs"])]) for c, e in L.items()]
     with open(os.path.join(Z, N + "_cpl.csv"), "w", newline="", encoding="utf-8-sig") as h:

@@ -1,10 +1,10 @@
 # Einordnung der Platine (Entwurf)
 
-Stand 23.12.2026. **Annahme, von Luis zu bestätigen:** Die Platine ist ein Teil des ProBoter-Aufbaus für das eigene Labor. Sie wird nicht verkauft und nicht an andere abgegeben.
+Stand 24.12.2026. **Von Luis bestätigt am 24.12.2026:** nur eigenes Labor, EMV-Klasse A, Umgebung bis 40 °C. Die Platine ist ein Teil des ProBoter-Aufbaus für das eigene Labor. Sie wird nicht verkauft und nicht an andere abgegeben.
 
 | Thema | Einordnung | Folge für den Entwurf |
 |---|---|---|
-| Inverkehrbringen | Nein (Annahme). Kein eigenes Produkt, sondern Laborausrüstung für den eigenen Gebrauch. | Keine CE-Kennzeichnung auf der Platine. Eine spätere Abgabe an andere öffnet diese Einordnung neu. |
+| Inverkehrbringen | Nein. Kein eigenes Produkt, sondern Laborausrüstung für den eigenen Gebrauch. | Keine CE-Kennzeichnung auf der Platine. Eine spätere Abgabe an andere öffnet diese Einordnung neu. |
 | Niederspannungsrichtlinie | Höchstens 30 V DC im Betrieb, unter 75 V DC | nicht anwendbar |
 | EMV | Kein Nachweis geplant | Eingangsfilter, Schirmanbindung, durchgehende GND-Lage und Schutz an den Anschlüssen als Entwurfsziel |
 | Funk | Der Pico 2 H hat kein Funkmodul | nicht anwendbar |

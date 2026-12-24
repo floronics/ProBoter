@@ -1,0 +1,1381 @@
+{
+  "pcb": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review6b\\mux-v2\\mux-v2.kicad_pcb",
+  "copper_layers": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "B.Cu"
+  ],
+  "zones_filled": true,
+  "reference_plane": {
+    "/LAN/LAN_RX_N": {
+      "F.Cu→In1.Cu": {
+        "GND": 2.82,
+        "LÜCKE": 0.42
+      }
+    },
+    "/LAN/LAN_TX_N": {
+      "F.Cu→In1.Cu": {
+        "GND": 9.88,
+        "LÜCKE": 0.41
+      }
+    },
+    "/LAN/LAN_RXC_N": {
+      "F.Cu→In1.Cu": {
+        "GND": 3.01
+      }
+    },
+    "/LAN/LAN_TX_P": {
+      "F.Cu→In1.Cu": {
+        "LÜCKE": 1.15,
+        "GND": 11.12
+      },
+      "B.Cu→In2.Cu": {
+        "GND": 1.81,
+        "LÜCKE": 0.2
+      }
+    },
+    "/LAN/LAN_RX_P": {
+      "F.Cu→In1.Cu": {
+        "LÜCKE": 3.81,
+        "GND": 5.85
+      }
+    },
+    "/LAN/LAN_RXC_P": {
+      "F.Cu→In1.Cu": {
+        "GND": 6.59
+      }
+    }
+  },
+  "reference_gaps": [
+    {
+      "net": "/LAN/LAN_RX_N",
+      "lagen": "F.Cu→In1.Cu",
+      "ebene": "LÜCKE",
+      "mm": 0.42,
+      "von": [
+        219.98,
+        122.34
+      ],
+      "bis": [
+        220.21,
+        122.11
+      ]
+    },
+    {
+      "net": "/LAN/LAN_TX_N",
+      "lagen": "F.Cu→In1.Cu",
+      "ebene": "LÜCKE",
+      "mm": 0.41,
+      "von": [
+        220.0,
+        126.08
+      ],
+      "bis": [
+        220.22,
+        126.3
+      ]
+    },
+    {
+      "net": "/LAN/LAN_TX_P",
+      "lagen": "F.Cu→In1.Cu",
+      "ebene": "LÜCKE",
+      "mm": 0.31,
+      "von": [
+        218.95,
+        125.43
+      ],
+      "bis": [
+        219.15,
+        125.43
+      ]
+    },
+    {
+      "net": "/LAN/LAN_TX_P",
+      "lagen": "F.Cu→In1.Cu",
+      "ebene": "LÜCKE",
+      "mm": 0.21,
+      "von": [
+        218.74,
+        125.43
+      ],
+      "bis": [
+        218.84,
+        125.43
+      ]
+    },
+    {
+      "net": "/LAN/LAN_TX_P",
+      "lagen": "F.Cu→In1.Cu",
+      "ebene": "LÜCKE",
+      "mm": 0.63,
+      "von": [
+        222.38,
+        127.18
+      ],
+      "bis": [
+        222.75,
+        127.55
+      ]
+    },
+    {
+      "net": "/LAN/LAN_TX_P",
+      "lagen": "B.Cu→In2.Cu",
+      "ebene": "LÜCKE",
+      "mm": 0.2,
+      "von": [
+        217.24,
+        126.66
+      ],
+      "bis": [
+        217.17,
+        126.73
+      ]
+    },
+    {
+      "net": "/LAN/LAN_RX_P",
+      "lagen": "F.Cu→In1.Cu",
+      "ebene": "LÜCKE",
+      "mm": 0.76,
+      "von": [
+        221.39,
+        120.39
+      ],
+      "bis": [
+        221.85,
+        120.85
+      ]
+    },
+    {
+      "net": "/LAN/LAN_RX_P",
+      "lagen": "F.Cu→In1.Cu",
+      "ebene": "LÜCKE",
+      "mm": 0.1,
+      "von": [
+        221.93,
+        120.93
+      ],
+      "bis": [
+        221.93,
+        120.93
+      ]
+    },
+    {
+      "net": "/LAN/LAN_RX_P",
+      "lagen": "F.Cu→In1.Cu",
+      "ebene": "LÜCKE",
+      "mm": 2.52,
+      "von": [
+        218.87,
+        120.39
+      ],
+      "bis": [
+        221.29,
+        120.39
+      ]
+    },
+    {
+      "net": "/LAN/LAN_RX_P",
+      "lagen": "F.Cu→In1.Cu",
+      "ebene": "LÜCKE",
+      "mm": 0.42,
+      "von": [
+        222.53,
+        124.79
+      ],
+      "bis": [
+        222.75,
+        125.01
+      ]
+    }
+  ],
+  "return_vias": [
+    {
+      "net": "/LAN/LAN_TX_P",
+      "x": 217.1,
+      "y": 127.15,
+      "gnd_via_mm": 0.86,
+      "ok": true
+    },
+    {
+      "net": "/LAN/LAN_TX_P",
+      "x": 218.95,
+      "y": 124.95,
+      "gnd_via_mm": 0.79,
+      "ok": true
+    }
+  ],
+  "edge_distance": {
+    "PGND": {
+      "mm": 5.0,
+      "layer": "F.Cu"
+    },
+    "+5V": {
+      "mm": 3.5,
+      "layer": "F.Cu"
+    },
+    "GND": {
+      "mm": -0.5,
+      "layer": "In2.Cu"
+    },
+    "VCOIL": {
+      "mm": 5.0,
+      "layer": "In2.Cu"
+    },
+    "/Prüfspitze 3/P3_C": {
+      "mm": 29.23,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 3/DIG3": {
+      "mm": 32.05,
+      "layer": "F.Cu"
+    },
+    "/DRV_K305": {
+      "mm": 24.42,
+      "layer": "F.Cu"
+    },
+    "/Messgeräte/PRE_BYP": {
+      "mm": 17.2,
+      "layer": "F.Cu"
+    },
+    "/SC1_K": {
+      "mm": 10.09,
+      "layer": "F.Cu"
+    },
+    "/Messgeräte/PRE_IN": {
+      "mm": 12.8,
+      "layer": "F.Cu"
+    },
+    "/Messgeräte/PRE_OUT": {
+      "mm": 12.0,
+      "layer": "F.Cu"
+    },
+    "/SC1": {
+      "mm": 4.04,
+      "layer": "F.Cu"
+    },
+    "/DRV_K501": {
+      "mm": 20.38,
+      "layer": "F.Cu"
+    },
+    "/Leistungspfad A/PA_S": {
+      "mm": 7.67,
+      "layer": "F.Cu"
+    },
+    "/Leistungspfad A/PA_M": {
+      "mm": 29.2,
+      "layer": "F.Cu"
+    },
+    "Net-(Q401-G)": {
+      "mm": 21.85,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 4/DIG4": {
+      "mm": 12.96,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 4/DIG4_S1": {
+      "mm": 21.85,
+      "layer": "F.Cu"
+    },
+    "/HEAD3_ADC": {
+      "mm": 10.67,
+      "layer": "F.Cu"
+    },
+    "+3V3": {
+      "mm": 4.28,
+      "layer": "B.Cu"
+    },
+    "/Steuerung/OC_A_N": {
+      "mm": 58.87,
+      "layer": "F.Cu"
+    },
+    "/Leistungspfad A/PA_D": {
+      "mm": 18.03,
+      "layer": "F.Cu"
+    },
+    "Net-(JP602-B)": {
+      "mm": 26.95,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 4/P4_C": {
+      "mm": 18.68,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 4/P4_B": {
+      "mm": 20.84,
+      "layer": "F.Cu"
+    },
+    "/GEN_BUS": {
+      "mm": 5.75,
+      "layer": "F.Cu"
+    },
+    "/DRV_K404": {
+      "mm": 15.18,
+      "layer": "F.Cu"
+    },
+    "/Steuerung/LED_ST": {
+      "mm": 2.3,
+      "layer": "B.Cu"
+    },
+    "/Steuerung/SER": {
+      "mm": 9.28,
+      "layer": "F.Cu"
+    },
+    "/Steuerung/SRCK": {
+      "mm": 12.46,
+      "layer": "F.Cu"
+    },
+    "/Steuerung/RCK": {
+      "mm": 14.3,
+      "layer": "F.Cu"
+    },
+    "/Steuerung/OUT_EN": {
+      "mm": 17.54,
+      "layer": "F.Cu"
+    },
+    "/Steuerung/SER_RB": {
+      "mm": 22.58,
+      "layer": "F.Cu"
+    },
+    "/DIG1_SEL": {
+      "mm": 25.16,
+      "layer": "B.Cu"
+    },
+    "/DIG2_SEL": {
+      "mm": 19.8,
+      "layer": "F.Cu"
+    },
+    "/DIG3_SEL": {
+      "mm": 30.24,
+      "layer": "B.Cu"
+    },
+    "/Steuerung/ADC_SCK": {
+      "mm": 34.86,
+      "layer": "F.Cu"
+    },
+    "/Steuerung/ADC_MOSI": {
+      "mm": 36.59,
+      "layer": "F.Cu"
+    },
+    "/Steuerung/ADC_MISO": {
+      "mm": 37.87,
+      "layer": "F.Cu"
+    },
+    "/Steuerung/ADC_CS_N": {
+      "mm": 37.87,
+      "layer": "F.Cu"
+    },
+    "/DIG4_SEL": {
+      "mm": 41.35,
+      "layer": "F.Cu"
+    },
+    "/VTEST_SEL": {
+      "mm": 49.55,
+      "layer": "F.Cu"
+    },
+    "Net-(U501B--)": {
+      "mm": 12.82,
+      "layer": "F.Cu"
+    },
+    "Net-(C504-Pad2)": {
+      "mm": 10.78,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 3/DIG3_S1": {
+      "mm": 42.0,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 3/DIG3_S2": {
+      "mm": 46.07,
+      "layer": "F.Cu"
+    },
+    "Net-(D802-K)": {
+      "mm": 47.56,
+      "layer": "F.Cu"
+    },
+    "Net-(D802-A)": {
+      "mm": 45.98,
+      "layer": "F.Cu"
+    },
+    "/IQA_HI": {
+      "mm": 17.35,
+      "layer": "F.Cu"
+    },
+    "/Messgeräte/IQ_HI": {
+      "mm": 13.18,
+      "layer": "F.Cu"
+    },
+    "/IQB_HI": {
+      "mm": 12.95,
+      "layer": "F.Cu"
+    },
+    "/IQB_LO": {
+      "mm": 12.95,
+      "layer": "F.Cu"
+    },
+    "/Messgeräte/IQ_LO": {
+      "mm": 13.8,
+      "layer": "F.Cu"
+    },
+    "/IQA_LO": {
+      "mm": 17.35,
+      "layer": "F.Cu"
+    },
+    "/DRV_K505": {
+      "mm": 20.58,
+      "layer": "F.Cu"
+    },
+    "/Relaistreiber/SER_3": {
+      "mm": 15.2,
+      "layer": "F.Cu"
+    },
+    "/DRV_K401": {
+      "mm": 15.18,
+      "layer": "F.Cu"
+    },
+    "/DRV_K402": {
+      "mm": 15.18,
+      "layer": "F.Cu"
+    },
+    "/DRV_K403": {
+      "mm": 15.18,
+      "layer": "F.Cu"
+    },
+    "/G_N": {
+      "mm": 15.2,
+      "layer": "F.Cu"
+    },
+    "/RCK5": {
+      "mm": 5.9,
+      "layer": "F.Cu"
+    },
+    "/SRCK5": {
+      "mm": 5.9,
+      "layer": "F.Cu"
+    },
+    "/DRV_K405": {
+      "mm": 5.88,
+      "layer": "F.Cu"
+    },
+    "/DRV_K406": {
+      "mm": 5.88,
+      "layer": "F.Cu"
+    },
+    "/DRV_K502": {
+      "mm": 5.88,
+      "layer": "F.Cu"
+    },
+    "/HEAD4_SW": {
+      "mm": 4.08,
+      "layer": "F.Cu"
+    },
+    "/Relaistreiber/SER_4": {
+      "mm": 5.9,
+      "layer": "F.Cu"
+    },
+    "/Leistungspfad B/PB_G": {
+      "mm": 60.65,
+      "layer": "F.Cu"
+    },
+    "/Leistungspfad B/PB_S": {
+      "mm": 54.67,
+      "layer": "F.Cu"
+    },
+    "Net-(R513-Pad2)": {
+      "mm": 49.21,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 2/P2_A": {
+      "mm": 10.09,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 2/PROBE2": {
+      "mm": 4.04,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 2/SC2_K": {
+      "mm": 4.04,
+      "layer": "F.Cu"
+    },
+    "Net-(K201-Pad7)": {
+      "mm": 17.09,
+      "layer": "F.Cu"
+    },
+    "/DRV_K201": {
+      "mm": 17.12,
+      "layer": "F.Cu"
+    },
+    "/DMM_HI_P": {
+      "mm": 17.85,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 3/P3_E": {
+      "mm": 40.9,
+      "layer": "F.Cu"
+    },
+    "/DMM_LO_P": {
+      "mm": 17.85,
+      "layer": "F.Cu"
+    },
+    "/DRV_K303": {
+      "mm": 36.76,
+      "layer": "F.Cu"
+    },
+    "Net-(C506-Pad2)": {
+      "mm": 10.6,
+      "layer": "F.Cu"
+    },
+    "+3V3_LAN": {
+      "mm": 22.78,
+      "layer": "F.Cu"
+    },
+    "/LAN/LAN_RX_N": {
+      "mm": 19.24,
+      "layer": "F.Cu"
+    },
+    "Net-(R1006-Pad1)": {
+      "mm": 6.83,
+      "layer": "F.Cu"
+    },
+    "Net-(R1007-Pad1)": {
+      "mm": 14.94,
+      "layer": "F.Cu"
+    },
+    "Net-(R1008-Pad1)": {
+      "mm": 16.21,
+      "layer": "F.Cu"
+    },
+    "+3V3A": {
+      "mm": 37.85,
+      "layer": "F.Cu"
+    },
+    "/LAN/LAN_TCT": {
+      "mm": 19.24,
+      "layer": "In2.Cu"
+    },
+    "/Prüfspitze 3/HEAD3_RSV": {
+      "mm": 4.1,
+      "layer": "F.Cu"
+    },
+    "/ISA_RAW": {
+      "mm": 29.93,
+      "layer": "In2.Cu"
+    },
+    "/ISENSE_A": {
+      "mm": 9.9,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 4/DIG4_F": {
+      "mm": 7.84,
+      "layer": "F.Cu"
+    },
+    "/Leistungspfad B/PB_M": {
+      "mm": 53.71,
+      "layer": "F.Cu"
+    },
+    "/ISB_RAW": {
+      "mm": 59.09,
+      "layer": "F.Cu"
+    },
+    "/Leistungspfad B/PB_D": {
+      "mm": 60.28,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 1/DIG1_S2": {
+      "mm": 45.9,
+      "layer": "F.Cu"
+    },
+    "Net-(Q101-G)": {
+      "mm": 43.45,
+      "layer": "F.Cu"
+    },
+    "Net-(D711-K)": {
+      "mm": 65.15,
+      "layer": "F.Cu"
+    },
+    "Net-(R705-Pad2)": {
+      "mm": 67.05,
+      "layer": "F.Cu"
+    },
+    "+24V_F": {
+      "mm": 22.9,
+      "layer": "B.Cu"
+    },
+    "/LAN/LAN_TX_N": {
+      "mm": 19.24,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 1/DIG1": {
+      "mm": 34.56,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 1/DIG1_F": {
+      "mm": 31.07,
+      "layer": "F.Cu"
+    },
+    "Net-(U1004B--)": {
+      "mm": 63.8,
+      "layer": "F.Cu"
+    },
+    "Net-(D608-A)": {
+      "mm": 44.66,
+      "layer": "F.Cu"
+    },
+    "Net-(U501A--)": {
+      "mm": 20.07,
+      "layer": "F.Cu"
+    },
+    "/Messgeräte/PRE_O1": {
+      "mm": 15.13,
+      "layer": "F.Cu"
+    },
+    "Net-(Q302-G)": {
+      "mm": 46.07,
+      "layer": "F.Cu"
+    },
+    "Net-(D607-A)": {
+      "mm": 24.12,
+      "layer": "F.Cu"
+    },
+    "/HEAD1_ADC": {
+      "mm": 32.85,
+      "layer": "F.Cu"
+    },
+    "Net-(R605-Pad2)": {
+      "mm": 40.21,
+      "layer": "F.Cu"
+    },
+    "Net-(D710-K)": {
+      "mm": 58.83,
+      "layer": "F.Cu"
+    },
+    "Net-(D611-K)": {
+      "mm": 18.15,
+      "layer": "F.Cu"
+    },
+    "/Leistungspfad A/PA_G": {
+      "mm": 18.15,
+      "layer": "F.Cu"
+    },
+    "/LAN/LAN_RXC_N": {
+      "mm": 24.83,
+      "layer": "F.Cu"
+    },
+    "/LAN/LAN_RCT": {
+      "mm": 16.7,
+      "layer": "B.Cu"
+    },
+    "/Prüfspitze 1/DIG1_L": {
+      "mm": 48.45,
+      "layer": "F.Cu"
+    },
+    "/LAN/LAN_TX_P": {
+      "mm": 16.7,
+      "layer": "F.Cu"
+    },
+    "/LAN/LAN_RX_P": {
+      "mm": 16.7,
+      "layer": "F.Cu"
+    },
+    "SHIELD_LAN": {
+      "mm": 13.09,
+      "layer": "F.Cu"
+    },
+    "Net-(J1201-Pad10)": {
+      "mm": 5.44,
+      "layer": "In2.Cu"
+    },
+    "Net-(J1201-Pad11)": {
+      "mm": 5.44,
+      "layer": "In2.Cu"
+    },
+    "/Messgeräte/GEN_IN": {
+      "mm": 3.95,
+      "layer": "F.Cu"
+    },
+    "Net-(K301-Pad7)": {
+      "mm": 17.09,
+      "layer": "F.Cu"
+    },
+    "+5V_HEAD": {
+      "mm": 2.09,
+      "layer": "B.Cu"
+    },
+    "/HEAD1_SW": {
+      "mm": 4.08,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 1/HEAD1_RSV": {
+      "mm": 4.1,
+      "layer": "B.Cu"
+    },
+    "/Prüfspitze 3/P3_B": {
+      "mm": 20.13,
+      "layer": "F.Cu"
+    },
+    "/DRV_K304": {
+      "mm": 37.67,
+      "layer": "F.Cu"
+    },
+    "Net-(R701-Pad2)": {
+      "mm": 30.46,
+      "layer": "F.Cu"
+    },
+    "/LAN/LAN_RXC_P": {
+      "mm": 23.82,
+      "layer": "F.Cu"
+    },
+    "/Leistungspfad A/PA_12V": {
+      "mm": 11.0,
+      "layer": "F.Cu"
+    },
+    "+5VA": {
+      "mm": 12.72,
+      "layer": "F.Cu"
+    },
+    "/LAN/LAN_XI": {
+      "mm": 36.61,
+      "layer": "F.Cu"
+    },
+    "/LAN/LAN_XO": {
+      "mm": 36.64,
+      "layer": "F.Cu"
+    },
+    "/ISENSE_B": {
+      "mm": 10.15,
+      "layer": "F.Cu"
+    },
+    "/DRV_K601": {
+      "mm": 5.88,
+      "layer": "In2.Cu"
+    },
+    "Net-(D607-K)": {
+      "mm": 21.88,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 1/DIG1_S1": {
+      "mm": 43.45,
+      "layer": "F.Cu"
+    },
+    "/Leistungspfad A/PA_BK": {
+      "mm": 34.47,
+      "layer": "F.Cu"
+    },
+    "Net-(D608-K)": {
+      "mm": 44.97,
+      "layer": "F.Cu"
+    },
+    "Net-(D610-K)": {
+      "mm": 26.47,
+      "layer": "F.Cu"
+    },
+    "Net-(JP702-B)": {
+      "mm": 63.98,
+      "layer": "F.Cu"
+    },
+    "/Messgeräte/GEN_CP": {
+      "mm": 11.75,
+      "layer": "F.Cu"
+    },
+    "/SER5": {
+      "mm": 5.18,
+      "layer": "F.Cu"
+    },
+    "/Messgeräte/PRE_A": {
+      "mm": 20.07,
+      "layer": "F.Cu"
+    },
+    "/DIG4_ADC": {
+      "mm": 11.58,
+      "layer": "F.Cu"
+    },
+    "/BYP_EN_A": {
+      "mm": 40.6,
+      "layer": "F.Cu"
+    },
+    "/Leistungspfad B/PB_BK": {
+      "mm": 58.38,
+      "layer": "In2.Cu"
+    },
+    "/Messgeräte/GEN_CN": {
+      "mm": 9.25,
+      "layer": "F.Cu"
+    },
+    "Net-(D708-K)": {
+      "mm": 64.56,
+      "layer": "F.Cu"
+    },
+    "/DIG1_ADC": {
+      "mm": 30.5,
+      "layer": "F.Cu"
+    },
+    "/VCOIL_OK": {
+      "mm": 15.72,
+      "layer": "F.Cu"
+    },
+    "/DRV_K602": {
+      "mm": 40.59,
+      "layer": "In2.Cu"
+    },
+    "/DRV_K701": {
+      "mm": 37.28,
+      "layer": "F.Cu"
+    },
+    "/DRV_K702": {
+      "mm": 65.11,
+      "layer": "F.Cu"
+    },
+    "/Relaistreiber/SER_5": {
+      "mm": 67.68,
+      "layer": "F.Cu"
+    },
+    "Net-(D707-K)": {
+      "mm": 42.12,
+      "layer": "F.Cu"
+    },
+    "Net-(JP601-B)": {
+      "mm": 25.95,
+      "layer": "F.Cu"
+    },
+    "/DRV_K101": {
+      "mm": 17.12,
+      "layer": "F.Cu"
+    },
+    "/DRV_K102": {
+      "mm": 29.88,
+      "layer": "F.Cu"
+    },
+    "/DRV_K103": {
+      "mm": 27.77,
+      "layer": "F.Cu"
+    },
+    "/DRV_K104": {
+      "mm": 32.08,
+      "layer": "F.Cu"
+    },
+    "/DRV_K105": {
+      "mm": 42.88,
+      "layer": "F.Cu"
+    },
+    "/Relaistreiber/SER_1": {
+      "mm": 38.57,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 2/DIG2_S1": {
+      "mm": 38.27,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 2/DIG2_S2": {
+      "mm": 34.2,
+      "layer": "F.Cu"
+    },
+    "Net-(Q102-G)": {
+      "mm": 45.95,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 2/P2_C": {
+      "mm": 39.43,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 2/DIG2": {
+      "mm": 40.7,
+      "layer": "F.Cu"
+    },
+    "/DRV_K205": {
+      "mm": 43.63,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 3/DIG3_F": {
+      "mm": 21.24,
+      "layer": "F.Cu"
+    },
+    "Net-(D1002-A)": {
+      "mm": 45.77,
+      "layer": "F.Cu"
+    },
+    "/Messgeräte/VT_REF": {
+      "mm": 42.58,
+      "layer": "F.Cu"
+    },
+    "/Messgeräte/PRE_VM": {
+      "mm": 24.2,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 2/P2_B": {
+      "mm": 21.94,
+      "layer": "F.Cu"
+    },
+    "/DRV_K204": {
+      "mm": 32.48,
+      "layer": "F.Cu"
+    },
+    "Net-(C501-Pad2)": {
+      "mm": 20.15,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 1/P1_A": {
+      "mm": 10.09,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 1/PROBE1": {
+      "mm": 4.04,
+      "layer": "F.Cu"
+    },
+    "Net-(K101-Pad7)": {
+      "mm": 17.09,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 4/P4_A": {
+      "mm": 10.09,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 4/P4_D": {
+      "mm": 21.7,
+      "layer": "F.Cu"
+    },
+    "Net-(R601-Pad2)": {
+      "mm": 19.2,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 1/P1_D": {
+      "mm": 21.1,
+      "layer": "F.Cu"
+    },
+    "/Steuerung/BYP_RD_A": {
+      "mm": 25.16,
+      "layer": "B.Cu"
+    },
+    "/HEAD2_ADC": {
+      "mm": 10.73,
+      "layer": "F.Cu"
+    },
+    "/DRV_K801": {
+      "mm": 49.67,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 3/PROBE3": {
+      "mm": 4.04,
+      "layer": "F.Cu"
+    },
+    "Net-(D905-A)": {
+      "mm": 5.65,
+      "layer": "F.Cu"
+    },
+    "Net-(Q201-G)": {
+      "mm": 38.27,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 4/DIG4_S2": {
+      "mm": 24.35,
+      "layer": "F.Cu"
+    },
+    "/Messgeräte/LOGND": {
+      "mm": 20.84,
+      "layer": "F.Cu"
+    },
+    "/DRV_K506": {
+      "mm": 32.33,
+      "layer": "F.Cu"
+    },
+    "Net-(U1201-EXRES1)": {
+      "mm": 26.37,
+      "layer": "F.Cu"
+    },
+    "Net-(R607-Pad2)": {
+      "mm": 46.45,
+      "layer": "F.Cu"
+    },
+    "Net-(Q301-G)": {
+      "mm": 42.0,
+      "layer": "F.Cu"
+    },
+    "Net-(JP701-B)": {
+      "mm": 65.95,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 3/DIG3_L": {
+      "mm": 48.5,
+      "layer": "F.Cu"
+    },
+    "/Steuerung/BYP_RST": {
+      "mm": 17.54,
+      "layer": "B.Cu"
+    },
+    "/Leistungspfad B/PB_12V": {
+      "mm": 58.0,
+      "layer": "B.Cu"
+    },
+    "/SC3": {
+      "mm": 4.04,
+      "layer": "F.Cu"
+    },
+    "/Steuerung/VSYS": {
+      "mm": 4.74,
+      "layer": "F.Cu"
+    },
+    "/LAN_MISO": {
+      "mm": 36.61,
+      "layer": "F.Cu"
+    },
+    "/LAN_CS_N": {
+      "mm": 35.4,
+      "layer": "F.Cu"
+    },
+    "/LAN_SCK": {
+      "mm": 36.61,
+      "layer": "F.Cu"
+    },
+    "/LAN_MOSI": {
+      "mm": 36.61,
+      "layer": "F.Cu"
+    },
+    "/LAN_RST_N": {
+      "mm": 35.2,
+      "layer": "F.Cu"
+    },
+    "/LAN_INT_N": {
+      "mm": 34.7,
+      "layer": "F.Cu"
+    },
+    "/Steuerung/RUN": {
+      "mm": 27.7,
+      "layer": "F.Cu"
+    },
+    "/Steuerung/BYP_RD_B": {
+      "mm": 22.62,
+      "layer": "F.Cu"
+    },
+    "Net-(C503-Pad1)": {
+      "mm": 22.0,
+      "layer": "F.Cu"
+    },
+    "/Steuerung/OC_B_N": {
+      "mm": 59.71,
+      "layer": "B.Cu"
+    },
+    "/Messgeräte/VT_BUF": {
+      "mm": 47.17,
+      "layer": "F.Cu"
+    },
+    "Net-(U502B--)": {
+      "mm": 42.58,
+      "layer": "F.Cu"
+    },
+    "/SC4_K": {
+      "mm": 10.09,
+      "layer": "F.Cu"
+    },
+    "/SC4": {
+      "mm": 4.04,
+      "layer": "F.Cu"
+    },
+    "/BYP_EN_B": {
+      "mm": 26.85,
+      "layer": "F.Cu"
+    },
+    "/DRV_K202": {
+      "mm": 21.98,
+      "layer": "F.Cu"
+    },
+    "/DRV_K203": {
+      "mm": 28.98,
+      "layer": "F.Cu"
+    },
+    "/DRV_K504": {
+      "mm": 21.42,
+      "layer": "F.Cu"
+    },
+    "/HEAD2_SW": {
+      "mm": 4.08,
+      "layer": "F.Cu"
+    },
+    "/Relaistreiber/SER_2": {
+      "mm": 32.98,
+      "layer": "F.Cu"
+    },
+    "/Steuerung/COIL_LATCH": {
+      "mm": 22.24,
+      "layer": "F.Cu"
+    },
+    "/Steuerung/G_MID": {
+      "mm": 20.35,
+      "layer": "F.Cu"
+    },
+    "/HEAD3_SW": {
+      "mm": 4.08,
+      "layer": "F.Cu"
+    },
+    "/VTEST": {
+      "mm": 23.45,
+      "layer": "B.Cu"
+    },
+    "/Prüfspitze 2/DIG2_L": {
+      "mm": 24.4,
+      "layer": "F.Cu"
+    },
+    "/LAN/LAN_LINK_N": {
+      "mm": 34.62,
+      "layer": "F.Cu"
+    },
+    "Net-(Q402-G)": {
+      "mm": 24.35,
+      "layer": "F.Cu"
+    },
+    "/DRV_SWA": {
+      "mm": 27.54,
+      "layer": "F.Cu"
+    },
+    "/DRV_SWB": {
+      "mm": 60.25,
+      "layer": "F.Cu"
+    },
+    "/SER_OUT": {
+      "mm": 25.87,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 3/P3_A": {
+      "mm": 10.09,
+      "layer": "F.Cu"
+    },
+    "/SC3_K": {
+      "mm": 10.09,
+      "layer": "F.Cu"
+    },
+    "/DRV_K301": {
+      "mm": 17.12,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 4/P4_E": {
+      "mm": 21.7,
+      "layer": "F.Cu"
+    },
+    "Net-(Q202-G)": {
+      "mm": 34.2,
+      "layer": "F.Cu"
+    },
+    "/LAN/LAN_1V2": {
+      "mm": 34.18,
+      "layer": "B.Cu"
+    },
+    "/Prüfspitze 3/P3_D": {
+      "mm": 19.8,
+      "layer": "F.Cu"
+    },
+    "/SENSE_HI": {
+      "mm": 5.05,
+      "layer": "B.Cu"
+    },
+    "/DRV_K306": {
+      "mm": 36.76,
+      "layer": "F.Cu"
+    },
+    "Net-(C505-Pad1)": {
+      "mm": 14.85,
+      "layer": "F.Cu"
+    },
+    "Net-(U1201-TOCAP)": {
+      "mm": 33.2,
+      "layer": "F.Cu"
+    },
+    "/LAN/LAN_ACT_N": {
+      "mm": 36.61,
+      "layer": "F.Cu"
+    },
+    "Net-(R612-Pad2)": {
+      "mm": 27.56,
+      "layer": "F.Cu"
+    },
+    "Net-(D708-A)": {
+      "mm": 61.22,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 4/DIG4_L": {
+      "mm": 26.85,
+      "layer": "F.Cu"
+    },
+    "Net-(U1004A--)": {
+      "mm": 64.6,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 4/HEAD4_RSV": {
+      "mm": 4.1,
+      "layer": "F.Cu"
+    },
+    "/HEAD4_ADC": {
+      "mm": 8.92,
+      "layer": "F.Cu"
+    },
+    "/DIG2_ADC": {
+      "mm": 32.93,
+      "layer": "F.Cu"
+    },
+    "/DIG3_ADC": {
+      "mm": 18.23,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 4/PROBE4": {
+      "mm": 4.04,
+      "layer": "F.Cu"
+    },
+    "Net-(D707-A)": {
+      "mm": 43.85,
+      "layer": "F.Cu"
+    },
+    "/SENSE_LO": {
+      "mm": 5.05,
+      "layer": "B.Cu"
+    },
+    "/Prüfspitze 2/DIG2_F": {
+      "mm": 49.9,
+      "layer": "F.Cu"
+    },
+    "/DRV_K302": {
+      "mm": 20.17,
+      "layer": "F.Cu"
+    },
+    "/DRV_K503": {
+      "mm": 17.12,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 1/P1_C": {
+      "mm": 28.84,
+      "layer": "F.Cu"
+    },
+    "Net-(R707-Pad2)": {
+      "mm": 49.16,
+      "layer": "F.Cu"
+    },
+    "/Steuerung/OC_REF": {
+      "mm": 65.78,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 2/HEAD2_RSV": {
+      "mm": 4.1,
+      "layer": "F.Cu"
+    },
+    "/Messgeräte/DMM_HI": {
+      "mm": 4.7,
+      "layer": "F.Cu"
+    },
+    "/Messgeräte/DMM_LO": {
+      "mm": 4.7,
+      "layer": "F.Cu"
+    },
+    "Net-(K401-Pad7)": {
+      "mm": 17.09,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 2/P2_D": {
+      "mm": 21.6,
+      "layer": "F.Cu"
+    },
+    "Net-(R712-Pad2)": {
+      "mm": 62.8,
+      "layer": "F.Cu"
+    },
+    "/Prüfspitze 1/P1_B": {
+      "mm": 26.63,
+      "layer": "F.Cu"
+    }
+  },
+  "mlcc_edge_zone": [],
+  "silkscreen": {
+    "texts": [
+      "HEAD 1",
+      "1 5V",
+      "4 GND",
+      "2 SW",
+      "3 RSV",
+      "3V3",
+      "HEAD 2",
+      "1 5V",
+      "4 GND",
+      "2 SW",
+      "3 RSV",
+      "3V3",
+      "HEAD 3",
+      "1 5V",
+      "4 GND",
+      "2 SW",
+      "3 RSV",
+      "3V3",
+      "1 5V",
+      "4 GND",
+      "2 SW",
+      "3 RSV",
+      "3V3",
+      "HEAD 4",
+      "SCHALTER A: offen = langsam\\nJP601 (oben) schnell\\nJP602 (unten) sehr schnell",
+      "SCHALTER B: offen = langsam\\nJP701 (oben) schnell\\nJP702 (unten) sehr schnell",
+      "DUT-GND",
+      "DMM\\n30 V",
+      "PSU-A IN\\n8 V 5 A",
+      "EIN A",
+      "GEN IN\\nmax. 12 V",
+      "ZUSATZ-C A\\nmax. 30 V",
+      "JP602",
+      "10R EIN",
+      "DUT A\\n8 V 5 A",
+      "PSU-B IN\\n30 V 2 A",
+      "EIN B",
+      "ZUSATZ-C B\\nmax. 30 V",
+      "JP702",
+      "10R EIN",
+      "DUT B\\n30 V 2 A",
+      "LAST",
+      "PGND-GND",
+      "LAST\\n30 V 8 A",
+      "NOT-HALT\\nÖffner",
+      "5V",
+      "STATUS",
+      "RESET",
+      "PICO 2 H: USB zur Kante",
+      "24 V IN\\n+  GND",
+      "LAN",
+      "SHI",
+      "SLO",
+      "HI",
+      "LO",
+      "DUT OUT\\n30 V 8 A",
+      "Alle Signale\\nmax. 30 V SELV",
+      "SCOPE 1",
+      "PROBE 1",
+      "SCOPE 2",
+      "PROBE 2",
+      "SCOPE 3",
+      "PROBE 3",
+      "SCOPE 4",
+      "PROBE 4",
+      "+",
+      "-",
+      "+",
+      "-",
+      "ProBoter Signal-Multiplexer v2\\nmux-v2 Rev. A  2026-12",
+      "PA_12V",
+      "PGND",
+      "GND",
+      "+5VA",
+      "PB_12V",
+      "PGND",
+      "PGND",
+      "+5V",
+      "VCOIL",
+      "GND",
+      "GND",
+      "+3V3",
+      "+3V3A",
+      "LAN_1V2",
+      "+24V_F",
+      "+3V3_LAN",
+      "GND24"
+    ],
+    "references_visible": 355
+  },
+  "parameters": {
+    "fast": "(?i)usb|pcie|hdmi|eth|mipi|csi|dsi|lvds|sata|ddr|clk|_tx|_rx|txp|txn|rxp|rxn|sky_",
+    "via_max_mm": 1.0,
+    "edge_zone_mm": 5.0,
+    "terminal_mm": 0.6
+  }
+}

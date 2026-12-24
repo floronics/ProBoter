@@ -39,7 +39,11 @@
     "R1208",
     "R1209",
     "R1210",
-    "FB1201"
+    "FB1201",
+    "D1201",
+    "D1202",
+    "D1203",
+    "D1204"
    ],
    "members": [],
    "nets": [],
@@ -75,7 +79,8 @@
      "Abblockkondensatoren direkt an jedem AVDD-Pin",
      "Quarz und Lastkondensatoren direkt an XI/XO",
      "Abschlusswiderstände der Leitungspaare am W5500",
-     "EXRES1-Widerstand direkt am Pin 10"
+     "EXRES1-Widerstand direkt am Pin 10",
+     "ESD-Dioden D1201 bis D1204 zwischen Buchse und Abschluss, GND-Via direkt am Pad"
     ],
     "routing_rules": [
      "TX und RX als Paare 100 Ohm auf L1 über durchgehender GND-Fläche",
@@ -975,9 +980,9 @@
    ],
    "layout": {
     "reference": {
-     "doc": "datasheets/IRFS7537.pdf",
+     "doc": "datasheets/HF2150-1A-5DE.pdf",
      "revision": "",
-     "note": "keine Vorgabe"
+     "note": "Anschlussbild und Kontaktdaten"
     },
     "placement_rules": [
      "Strompfad J801, F801, K801, J802 ohne Umweg"
@@ -1029,8 +1034,8 @@
     "ADC_MISO",
     "ADC_MOSI",
     "ADC_SCK",
-    "BYP_EN_A",
-    "BYP_EN_B",
+    "BYP_RD_A",
+    "BYP_RD_B",
     "BYP_RST",
     "DIG1_SEL",
     "DIG2_SEL",
@@ -1260,6 +1265,8 @@
     "+5V",
     "BYP_EN_A",
     "BYP_EN_B",
+    "BYP_RD_A",
+    "BYP_RD_B",
     "BYP_RST",
     "GND",
     "ISA_RAW",

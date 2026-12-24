@@ -10483,7 +10483,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1,2k 1206"
+		(property "Value" "1,2k 1210"
 			(at 156.466 259.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10494,7 +10494,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_1210_3225Metric"
 			(at 153.67 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -10527,7 +10527,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17891"
+		(property "LCSC" "C474217"
 			(at 153.67 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -10538,7 +10538,7 @@
 				)
 			)
 		)
-		(property "MPN" "1206W4F1201T5E"
+		(property "MPN" "1210W2F1201T5E"
 			(at 153.67 257.81 0)
 			(hide yes)
 			(show_name no)

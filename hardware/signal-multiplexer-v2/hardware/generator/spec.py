@@ -7,9 +7,12 @@ FU = "Fuse:Fuse_Littelfuse-NANO2-451_453"; S23 = "Package_TO_SOT_SMD:SOT-23"; TB
 PN = {
  "G6K": ("G6K-2F-Y DC5", "Relay:G6K-2", "Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y", "C47190", "G6K-2F-Y-TR DC5", 0),
  "G5LE": ("G5LE-14 DC5", "Relay:G5LE-1", "mux:Relay_SPDT_Omron-G5LE-1_D1.4", "C116963", "G5LE-14 DC5", 0),
+ "HF2150": ("HF2150-1A-5DE", "Relay:Relay_SPST-NO", "mux:Relay_SPST_Hongfa-HF2150-1A", "C87365", "HF2150-1A-5DE", 0),
  "SMA": ("SMA", "Connector:Conn_Coaxial", "Connector_Coaxial:SMA_BAT_Wireless_BWSMA-KWE-Z001", "C496551", "BWSMA-KWE-Z001", 0),
  "XTM": ("XT30PW-M", "Connector_Generic:Conn_01x02", "mux:AMASS_XT30PW-M_Kante", "C431092", "XT30PW-M30.G.Y", 0),
  "XTF": ("XT30UPB-F", "Connector_Generic:Conn_01x02", "mux:AMASS_XT30UPB-F_Schmal", "C108769", "XT30UPB-F30.G.Y", 0),
+ "XT60M": ("XT60PW-M", "Connector_Generic:Conn_01x02", "mux:AMASS_XT60PW-M_Kante", "C98732", "XT60PW-M", 0),
+ "XT60F": ("XT60PB-F", "Connector_Generic:Conn_01x02", "mux:AMASS_XT60PB-F_Vertical", "C19268038", "XT60PB-F.G.Y", 0),
  "TB2": ("WJ500V-5.08-2P", "Connector:Screw_Terminal_01x02", TB % (2, 2), "C8465", "WJ500V-5.08-2P", 0),
  "TB4": ("WJ500V-5.08-4P", "Connector:Screw_Terminal_01x04", TB % (4, 4), "C42377749", "WJ500V-5.08-04P-14-00A", 0),
  "XH4": ("XH-4A", "Connector_Generic:Conn_01x04", "mux:XH-4A_1x04_P2.50mm_Vertical", "C37815", "XH-4A", 0),
@@ -29,7 +32,8 @@ PN = {
  "SMCJ33": ("SMCJ33A", "Device:D_Zener", "Diode_SMD:D_SMC", "C438109", "SMCJ33A", 0),
  "SMBJ28": ("SMBJ28A", "Device:D_Zener", "Diode_SMD:D_SMB", "C113997", "SMBJ28A", 0),
  "SMCJ12": ("SMCJ12A", "Device:D_Zener", "Diode_SMD:D_SMC", "C42371539", "SMCJ12A", 0),
- "SMAJ5": ("SMAJ5.0A", "Device:D_Zener", "Diode_SMD:D_SMA", "C113952", "SMAJ5.0A", 0),
+ "SMAJ6": ("SMAJ6.0A", "Device:D_Zener", "Diode_SMD:D_SMA", "C364284", "SMAJ6.0A", 0),
+ "ESDL": ("PESD5V0F1BL", "Device:D_TVS", "Diode_SMD:D_SOD-882", "C45961", "PESD5V0F1BL,315", 0),
  "Z15": ("BZT52C15", "Device:D_Zener", "Diode_SMD:D_SOD-123", "C173427", "BZT52C15", 0),
  "LED": ("rot", "Device:LED", "LED_SMD:LED_0603_1608Metric", "C2286", "KT-0603R", 1),
  "TPIC": ("TPIC6B595DWR", "mux:TPIC6B595DWR", "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm", "C7094", "TPIC6B595DWR", 0),
@@ -58,7 +62,7 @@ PN = {
  "R10P": ("10R 0,1%", "Device:R", R12, "C309661", "RT1206BRD0710RL", 0),
  "R2K4P": ("2,4k 1206", "Device:R", R12, "C17949", "1206W4F2401T5E", 0),
  "R22K12": ("22k 1206", "Device:R", R12, "C114942", "RC1206FR-0722KL", 0),
- "R1K2P": ("1,2k 1206", "Device:R", "Resistor_SMD:R_1206_3216Metric", "C17891", "1206W4F1201T5E", 0), "C2U225": ("2u2/25V", "Device:C", C8, "C19110", "CL21B225KAFNNNE", 0),
+ "R1K2P": ("1,2k 1210", "Device:R", "Resistor_SMD:R_1210_3225Metric", "C474217", "1210W2F1201T5E", 0), "C2U225": ("2u2/25V", "Device:C", C8, "C19110", "CL21B225KAFNNNE", 0),
  "C330U": ("330u/50V", "Device:C_Polarized", "Capacitor_SMD:CP_Elec_10x10.5", "C178596", "EEEFT1H331AP", 0), "F12A": ("12 A T", "Device:Fuse", FU, "C151123", "0452012.MRL", 0),
  "R12K4": ("12,4k 1%", "Device:R", R6, "C22865", "0603WAF1242T5E", 0),
  "C1000U": ("1000u/50V", "Device:C_Polarized", "Capacitor_THT:CP_Radial_D13.0mm_P5.00mm", "C47344169", "ERG50V1000M13X25", 0),
@@ -165,13 +169,13 @@ for h, A, fuse, vin in ((6, "A", "F6A3", "8 V / 5 A"), (7, "B", "F2A5", "30 V / 
     n(f"DRV_{r('K01')}", "K01.5 D09.1"); n(p + "L1", "R17.2 D07.2"); n(p + "L2", "D07.1 D09.2"); n(p + "BK", "K02.5 Q02.3 D10.2 D13.1"); n(p + "L4", "D08.1 D13.2"); n(p + "L3", "R18.2 D08.2"); n(f"DRV_{r('K02')}", "Q02.2"); n(f"BYP_EN_{A}", "Q02.1 R19.1")
 
 # ---------------------------------------------------------------- Lastpfad und Massebruecke
-P("J801", "XTM", "DUT OUT 30 V / 8 A"); P("J802", "XTF", "LAST"); P("F801", "F12A"); P("D801", "SMCJ33"); P("K801", "G5LE", Funktion="K_LOAD"); P("D802", "LED"); P("D803", "1N4148"); P("R801", "1k"); P("R802", "10k"); P("JP801", "SJ"); P("TP801 TP802", "TP")
-N("LD_IN", "J801.2 F801.1"); N("LD_F", "F801.2 D801.1 K801.1 TP801.1"); N("LD_OUT", "K801.3 J802.2"); X("K801.4"); N("PGND", "J801.1 J802.1 D801.2 R802.1 JP801.1 TP802.1"); N("GND", "R802.2 JP801.2")
-N("VCOIL", "K801.2 R801.1"); N("DRV_K801", "K801.5 D803.1"); N("LD_L1", "R801.2 D802.2"); N("LD_L2", "D802.1 D803.2")
+P("J801", "XT60M", "DUT OUT 30 V / 8 A"); P("J802", "XT60F", "LAST"); P("F801", "F12A"); P("D801", "SMCJ33"); P("K801", "HF2150", Funktion="K_LOAD"); P("D802", "LED"); P("D803", "1N4148"); P("R801", "1k"); P("R802", "10k"); P("JP801", "SJ"); P("TP801 TP802", "TP")
+N("LD_IN", "J801.2 F801.1"); N("LD_F", "F801.2 D801.1 K801.14 TP801.1"); N("LD_OUT", "K801.13 J802.2"); N("PGND", "J801.1 J802.1 D801.2 R802.1 JP801.1 TP802.1"); N("GND", "R802.2 JP801.2")
+N("VCOIL", "K801.A1 R801.1"); N("DRV_K801", "K801.A2 D803.1"); N("LD_L1", "R801.2 D802.2"); N("LD_L2", "D802.1 D803.2")
 
 # ---------------------------------------------------------------- Versorgung
 P("J901", "TB2", "24 V IN"); P("J902", "TB2", "NOT-HALT (Oeffner)"); P("F901", "F2A"); P("F902", "PTCH"); P("D901", "SS54"); P("D902", "SMBJ28"); P("C901 C903", "C10U50"); P("L901", "L10U"); P("C902", "C100U"); P("C904", "C330U"); P("U901", "DEXU"); P("C905", "C2N2Y")
-P("C906", "C470U"); P("C907 C909", "C22U"); P("C908 C910", "100n"); P("D903", "SMAJ5"); P("D904", "SS34"); P("D905", "LED"); P("R901", "1k"); P("R902", "3k3"); P("R903", "4k7"); P("C911", "100n"); P("TP901 TP902 TP903 TP904 TP905", "TP")
+P("C906", "C470U"); P("C907 C909", "C22U"); P("C908 C910", "100n"); P("D903", "SMAJ6"); P("D904", "SS34"); P("D905", "LED"); P("R901", "1k"); P("R902", "3k3"); P("R903", "4k7"); P("C911", "100n"); P("TP901 TP902 TP903 TP904 TP905", "TP")
 N("+24V_IN", "J901.1 F901.1"); N("V24_FU", "F901.2 D901.2"); N("V24_D", "D901.1 D902.1 C901.1 C902.1 L901.1"); N("+24V_F", "L901.2 C903.1 C904.1 U901.1 TP901.1"); N("GND24", "J901.2 D902.2 C901.2 C902.2 C903.2 C904.2 U901.2 C905.1 TP905.1")
 X("U901.3 U901.5"); N("+5V", "U901.6 C906.1 C907.1 C908.1 D903.1 R901.1 J902.1 F902.1 TP902.1"); N("GND", "U901.4 C905.2 C906.2 C907.2 C908.2 D903.2 D905.1 D904.2 C909.2 C910.2 R903.2 C911.2 TP904.1")
 N("PWR_LED", "R901.2 D905.2"); N("VCOIL", "J902.2 D904.1 C909.1 C910.1 R902.1 TP903.1"); N("VCOIL_OK", "R902.2 R903.1 C911.1"); N("+5V_HEAD", "F902.2")
@@ -200,7 +204,7 @@ N("BYP_EN_A", "U1005.5 TP1007.1 R1021.1"); N("BYP_EN_B", "U1005.9 TP1008.1 R1022
 # ---------------------------------------------------------------- Treiber
 P("U1101 U1102 U1103 U1104 U1105 U1106", "TPIC"); P("C1101 C1102 C1103 C1104 C1105 C1106", "100n"); P("C1107", "C22U")
 OUT = {1101: ["K101", "K102", "K103", "K104", "K105", "K501", "HEAD1_SW", None], 1102: ["K201", "K202", "K203", "K204", "K205", "K504", "K505", "HEAD2_SW"], 1103: ["K301", "K302", "K303", "K304", "K305", "K306", "K503", "HEAD3_SW"],
-       1104: ["K401", "K402", "K403", "K404", "K405", "K406", "K502", "HEAD4_SW"], 1105: ["K601", "K601", "K602", "K602", "K701", "K701", "K702", "K702"], 1106: ["K801", "K801", "K506", "SWA", "SWB", None, None, None]}
+       1104: ["K401", "K402", "K403", "K404", "K405", "K406", "K502", "HEAD4_SW"], 1105: ["K601", "K601", "K602", "K602", "K701", "K701", "K702", "K702"], 1106: ["K801", "K801", "K801", "SWA", "SWB", "K506", "K801", "K801"]}
 DR = [4, 5, 6, 7, 14, 15, 16, 17]
 for i, (u, o) in enumerate(OUT.items()):
     for k, f in enumerate(o):
@@ -211,7 +215,7 @@ for i, (u, o) in enumerate(OUT.items()):
 N("+5V", "C1107.1"); N("GND", "C1107.2")
 
 # ---------------------------------------------------------------- LAN
-P("U1201", "W5500"); P("J1201", "RJ45", "LAN"); P("Y1201", "XTAL"); P("C1201 C1202", "18p"); P("R1201", "1M"); P("R1202", "R12K4"); P("C1203", "4u7"); P("C1204 C1212", "10n"); P("C1205 C1206 C1207 C1208 C1209", "100n"); P("C1210", "10u"); P("C1211", "22n"); P("C1213 C1214", "6n8")
+P("U1201", "W5500"); P("J1201", "RJ45", "LAN"); P("Y1201", "XTAL"); P("C1201 C1202", "18p"); P("R1201", "1M"); P("R1202", "R12K4"); P("C1203", "4u7"); P("C1204 C1212", "10n"); P("C1205 C1206 C1207 C1208 C1209", "100n"); P("C1210", "10u"); P("C1211", "22n"); P("C1213 C1214", "6n8"); P("D1201 D1202 D1203 D1204", "ESDL"); N("LAN_TX_P", "D1201.2"); N("LAN_TX_N", "D1202.1"); N("LAN_RX_P", "D1203.1"); N("LAN_RX_N", "D1204.1"); N("GND", "D1201.1 D1202.2 D1203.2 D1204.2")
 P("R1203 R1204 R1205 R1206", "49R9"); P("R1207", "10R"); P("R1208 R1209", "330R"); P("C1215", "C1NY"); P("FB1201", "FB"); P("C1216", "100n"); P("C1217", "10u"); P("R1210", "10k"); P("TP1201 TP1202", "TP")
 N("+3V3", "FB1201.1 U1201.28 C1216.1 C1217.1 J1201.9 J1201.12 R1210.1"); N("+3V3_LAN", "FB1201.2 " + " ".join(f"U1201.{i}" for i in (4, 8, 11, 15, 17, 21)) + " C1205.1 C1206.1 C1207.1 C1208.1 C1209.1 C1210.1 R1203.1 R1204.1 R1207.1 TP1201.1")
 N("GND", " ".join(f"U1201.{i}" for i in (3, 9, 14, 16, 19, 48, 29, 23)) + " C1201.2 C1202.2 Y1201.2 Y1201.4 R1202.2 C1203.2 C1204.2 C1205.2 C1206.2 C1207.2 C1208.2 C1209.2 C1210.2 C1211.2 C1212.2 C1215.1 C1216.2 C1217.2")

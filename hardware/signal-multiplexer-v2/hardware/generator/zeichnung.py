@@ -38,7 +38,7 @@ def main(quelle, Z, name="mux-v2"):
     TX = []; frei = lambda a: all(a[0] > o[2] + .05 or o[0] > a[2] + .05 or a[1] > o[3] + .05 or o[1] > a[3] + .05 for o in TX)
     def text(r, x, y, h, w, v=.9):
         t = pcbnew.PCB_TEXT(b); t.SetText(r); t.SetLayer(FAB); t.SetTextSize(pcbnew.VECTOR2I(F(h * v), F(h))); t.SetTextThickness(F(h * .13)); t.SetHorizJustify(pcbnew.GR_TEXT_H_ALIGN_CENTER); t.SetVertJustify(pcbnew.GR_TEXT_V_ALIGN_CENTER); t.SetTextAngleDegrees(w); t.SetPosition(pcbnew.VECTOR2I(F(x), F(y))); return t
-    schlecht = []; klein = 9; beruehrt = []
+    schlecht = []; klein = 9; beruehrt = []; winzig = []
     for r, (f, voll) in sorted(R.items(), key=lambda z: (z[1][1][2] - z[1][1][0]) * (z[1][1][3] - z[1][1][1])):
         k = (max(voll[0], E4[0] + .3), max(voll[1], E4[1] + .3), min(voll[2], E4[2] - .3), min(voll[3], E4[3] - .3))   # Text nur auf der Platine, nicht auf der Kante
         name_ = r + ("" if f.GetFieldsText().get("LCSC") and not f.IsDNP() else "*"); B, H = k[2] - k[0], k[3] - k[1]; w = 90 if H > B * 1.2 else 0; L, W = max(B, H), min(B, H); best = None; rahmen = bool([1 for q, g in linien if q == r])
@@ -58,8 +58,9 @@ def main(quelle, Z, name="mux-v2"):
         for rand in () if best else ((.24, .12, 0) if rahmen else (-9,)):   # Abstand zum Rahmen in Leserichtung, 0 nur im Notfall
             for h, v in ((1.2, .9), (1.0, .9), (.8, .9), (.7, .9), (.6, .9), (.6, .75), (.5, .9), (.5, .75), (.45, .75), (.45, .65), (.45, .55), (.45, .46), (.45, .4)):   # so gross wie moeglich
                 x = text(name_, (k[0] + k[2]) / 2, (k[1] + k[3]) / 2, h, w, v); a = q4(x.GetEffectiveTextShape().BBox()); la, wa = (a[3] - a[1], a[2] - a[0]) if w else (a[2] - a[0], a[3] - a[1])
-                if la <= L - rand and wa <= W - min(rand, .12) and frei(a) and (rand < .12 or not any(umriss(g) and kreuzt(g, a) for g in eigene)) and (rahmen or not any(kreuzt(g, a) for g in fremd)): best = (x, a, h); break
+                if la <= L - rand and wa <= W - min(rand, .12) and frei(a) and (rand < .12 or not any(umriss(g) and kreuzt(g, a) for g in eigene)) and (rahmen or not any(kreuzt(g, a) for g in fremd)): best = (x, a, h, v); break
             if best: break
+        if best and rahmen and best[2] < .5 and len(best) > 3 and best[3] < .5: winzig.append(r)   # Rahmen wie SOD-882: nur gestaucht lesbar (F-50), die Legende nennt die Reihenfolge
         if best and rahmen and best[2] < .8 and rand < .12: beruehrt.append(r)
         if not best: schlecht.append(r); continue
         b.Add(best[0]); TX.append(best[1]); klein = min(klein, best[2])
@@ -68,17 +69,20 @@ def main(quelle, Z, name="mux-v2"):
             g.SetLayer(pcbnew.Dwgs_User)
         p1 = f.FindPadByNumber("1") or f.FindPadByNumber("A") or f.FindPadByNumber("K")
         P_ = [q4(p.GetBoundingBox()) for p in f.Pads()]; mitte = p1 and math.hypot(T(p1.GetPosition().x) - (min(a[0] for a in P_) + max(a[2] for a in P_)) / 2, T(p1.GetPosition().y) - (min(a[1] for a in P_) + max(a[3] for a in P_)) / 2) < .2   # Pin 1 in der Mitte sagt nichts ueber die Lage
-        if p1 and not mitte and f.GetFieldsText().get("LCSC") and not str(f.GetFPID().GetLibItemName()).startswith(("R_", "C_0", "C_1", "L_", "Fuse", "Ferrite")):   # Punkt an Pin 1, nur bei Teilen mit Richtung
+        if p1 and not mitte and f.GetFieldsText().get("LCSC") and f.GetFieldsText().get("LCSC") != "C45961" and not str(f.GetFPID().GetLibItemName()).startswith(("R_", "C_0", "C_1", "L_", "Fuse", "Ferrite")):   # Punkt an Pin 1, nur bei Teilen mit Richtung. C45961 ist zweiseitig
             c = p1.GetPosition(); cx, cy = T(c.x), T(c.y); s = pcbnew.PCB_SHAPE(b, pcbnew.SHAPE_T_CIRCLE); s.SetLayer(FAB); s.SetFilled(True); d = .16; x, y = min(max(cx, k[0] - .3), k[2] + .3), min(max(cy, k[1] - .3), k[3] + .3)
             for _ in range(12):
                 if all(x + d < o[0] or o[2] < x - d or y + d < o[1] or o[3] < y - d for o in TX): break
                 m = ((k[0] + k[2]) / 2, (k[1] + k[3]) / 2); n = math.hypot(cx - m[0], cy - m[1]) or 1; x += (cx - m[0]) / n * .15; y += (cy - m[1]) / n * .15
             s.SetCenter(pcbnew.VECTOR2I(F(x), F(y))); s.SetEnd(pcbnew.VECTOR2I(F(x + d), F(y))); s.SetWidth(0); b.Add(s)
-    print(f"Bestueckungszeichnung: {len(TX)} Referenzen, kleinste Schrift {klein} mm, Text am Rahmen {beruehrt}, ohne Platz {schlecht}")
+    print(f"Bestueckungszeichnung: {len(TX)} Referenzen, kleinste Schrift {klein} mm, Text am Rahmen {beruehrt}, in der Legende {winzig}, ohne Platz {schlecht}")
     if schlecht: raise SystemExit("Teile ohne lesbare Referenz: " + ", ".join(schlecht))
     for l in (FAB, pcbnew.F_SilkS, pcbnew.B_SilkS):   # Legende und Massstabsbalken unter der Platine
         tb = b.GetTitleBlock(); s = f"{tb.GetTitle()}  Rev. {tb.GetRevision()}  " + ("Bestueckung oben.  Punkt = Pin 1 (Diode, LED: Kathode, Elko: Plus).  * = nicht bestueckt" if l == FAB else "Druck oben" if l == pcbnew.F_SilkS else "Druck unten, Ansicht von unten") + "      50 mm:"
         x = pcbnew.PCB_TEXT(b); x.SetText(s); x.SetLayer(l); x.SetTextSize(pcbnew.VECTOR2I(F(1.5), F(1.5))); x.SetTextThickness(F(.2)); x.SetMirrored(l == pcbnew.B_SilkS); x.SetHorizJustify(pcbnew.GR_TEXT_H_ALIGN_LEFT); u = l == pcbnew.B_SilkS; x.SetPosition(pcbnew.VECTOR2I(F(E4[2] - 1 if u else E4[0] + 1), F(E4[3] + 3.5))); b.Add(x); g4 = q4(x.GetEffectiveTextShape().BBox()); x0 = g4[0] - 2 if u else g4[2] + 2
+        if l == FAB and winzig:
+            assert {R[r][0].GetFieldsText().get("LCSC") for r in winzig} == {"C45961"}, winzig   # Ortsangabe gilt nur fuer die Schutzdioden an der LAN-Buchse
+            y = pcbnew.PCB_TEXT(x); y.SetText("Vier kleine Dioden links neben J1201, von oben nach unten: " + ", ".join(sorted(winzig, key=lambda r: R[r][1][1])) + " (gleich, ohne Polung)"); y.SetPosition(pcbnew.VECTOR2I(F(E4[0] + 1), F(E4[3] + 6.5))); b.Add(y)
         for a_, e_ in (((x0, 3.5), (x0 + (-50 if u else 50), 3.5)), ((x0, 2.7), (x0, 4.3)), ((x0 + (-50 if u else 50), 2.7), (x0 + (-50 if u else 50), 4.3))):
             g = pcbnew.PCB_SHAPE(b, pcbnew.SHAPE_T_SEGMENT); g.SetLayer(l); g.SetStart(pcbnew.VECTOR2I(F(a_[0]), F(E4[3] + a_[1]))); g.SetEnd(pcbnew.VECTOR2I(F(e_[0]), F(E4[3] + e_[1]))); g.SetWidth(F(.2)); b.Add(g)
     def flaeche(t):   # Text als gefuellte Flaeche: Betrachter wie poppler verschlucken sonst duenne Striche der Schrift, aus U602 wird J602

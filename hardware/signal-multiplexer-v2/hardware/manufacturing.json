@@ -996,14 +996,14 @@
  "serial_mark": {
   "size_mm": 8,
   "side": "front",
-  "evidence_file": "validation/2026-12-24-review4/serial_mark.json",
-  "sha256": "b695646111605dd4bdcb62a54be607979f6f876b485432d70e171a8697870607"
+  "evidence_file": "validation/2026-12-24-polzeichen/fertigungspruefung/serial_mark.json",
+  "sha256": "5a776a44a196301c6a5dfb06b0de92221fa4012eef6ef49c9229e2ad8f18c808"
  },
  "probe_access": {
   "matrix_file": "test_strategy/testpoint_matrix.csv",
   "accepted_flips": [],
-  "evidence_file": "validation/2026-12-24-review4/probe_access.json",
-  "sha256": "31b91a49696e7b05cb93da225126f60daeb0f173bb1b593187603a2793f206a6"
+  "evidence_file": "validation/2026-12-24-polzeichen/fertigungspruefung/probe_access.json",
+  "sha256": "5b57dc97ae46015d21a3080739e353ecbb91b3d7b9a603d0b0cd2cea1190fcd1"
  },
  "mounting_holes": {
   "screw": "ISO 7380-1",
@@ -1016,17 +1016,17 @@
   "other_holes": {
    "J1201": "Rastzapfen der RJ45-Buchse, keine Schraube"
   },
-  "evidence_file": "validation/2026-12-24-review4/mounting_holes.json",
-  "sha256": "a054d2df721aa6625835c366b92d8bcb4e877922a9179191175ac215778e6eb5"
+  "evidence_file": "validation/2026-12-24-polzeichen/fertigungspruefung/mounting_holes.json",
+  "sha256": "11f945e7ab3e14b8886a0d420deb88e25d973af87b3b258a562ecb48fe6f7c82"
  },
  "geometry_audit": {
   "passed": true,
-  "board_sha256": "a647fafbca490d41fd8f8d7eed70837c854b78a813022a2d240c3dc0a2f5edf3",
-  "evidence_file": "validation/2026-12-24-review4/geometry.json",
-  "sha256": "241e2fd826de6b4a7c555bd000e78c6196a208b250b5b265f00676d3e781d88e"
+  "board_sha256": "46fd42847ef996472133e02f482c9f92dd22e5337530b0fee9437d4c6ffbcc93",
+  "evidence_file": "validation/2026-12-24-polzeichen/fertigungspruefung/geometry.json",
+  "sha256": "918e5dde55f6d9dcd96cc049d6d8667df7498b7a16bc73256073a710cdea5d3e"
  },
  "pair_audit": {
-  "evidence_file": "validation/2026-12-24-review4/pair_geometry.json",
-  "sha256": "29f866278c0ea4a5269e349e2b778162a5183c218f9d3005e4601393a97c9738"
+  "evidence_file": "validation/2026-12-24-polzeichen/fertigungspruefung/pair_geometry.json",
+  "sha256": "a1aa4377e70da0b0fb3380d0142660160a6f631a823401d83d5b9e04d40ef33d"
  }
 }

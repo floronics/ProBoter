@@ -1,0 +1,523 @@
+{
+ "check": "pair_geometry",
+ "source": "manifest",
+ "board": "mux-v2.kicad_pcb",
+ "board_sha256": "825e9067e008911bf97fe6c8df20701b325f2ce4f7d3685a3e3fad533cd28f36",
+ "verdict": "fail",
+ "errors": [
+  "/LAN/LAN_RXC_N / /LAN/LAN_RXC_P on F.Cu: 0.79 mm coupled at gap 0.56 mm instead of 0.15 mm (a tuning bump may reach 2 x the gap)"
+ ],
+ "review": [
+  "/LAN/LAN_TX_N / /LAN/LAN_TX_P: 47 % of the routed length uncoupled (7.04 of 15.11 mm)",
+  "/LAN/LAN_RX_N / /LAN/LAN_RX_P: 100 % of the routed length uncoupled (7.62 of 7.62 mm)",
+  "/LAN/LAN_RXC_N / /LAN/LAN_RXC_P: 57 % of the routed length uncoupled (3.72 of 6.56 mm)",
+  "/LAN/LAN_RXC_N / /LAN/LAN_RXC_P: 12 % of the routed length coupled at the bump gap (0.79 of 6.56 mm)"
+ ],
+ "impedance_table": [
+  {
+   "group": "100 ohm differential",
+   "layer": "F.Cu",
+   "reference": "In1.Cu",
+   "width_mm": 0.21,
+   "gap_mm": 0.15,
+   "width_mil": 8.27,
+   "gap_mil": 5.91,
+   "nets": 6,
+   "nominal_mm": 8.55,
+   "bump_gap_mm": 0.29,
+   "bump_mm": 1.59
+  },
+  {
+   "group": "50 ohm single_ended",
+   "layer": "F.Cu",
+   "reference": "In1.Cu",
+   "width_mm": 0.33,
+   "gap_mm": null,
+   "width_mil": 12.99,
+   "gap_mil": null,
+   "nets": 27,
+   "nominal_mm": 287.53,
+   "bump_gap_mm": null,
+   "bump_mm": 0
+  }
+ ],
+ "pairs": [
+  {
+   "nets": [
+    "/Prüfspitze 1/PROBE1"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 6.05
+    }
+   },
+   "length_mm": 6.05,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/Prüfspitze 1/P1_A"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 21.375
+    }
+   },
+   "length_mm": 21.375,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/Prüfspitze 1/P1_B"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 10.5
+    }
+   },
+   "length_mm": 10.5,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/Prüfspitze 1/P1_C"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 8.118
+    }
+   },
+   "length_mm": 8.118,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/SC1_K"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 12.936
+    }
+   },
+   "length_mm": 12.936,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "Net-(K101-Pad7)"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 2.591
+    }
+   },
+   "length_mm": 2.591,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/SC1"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 12.06
+    }
+   },
+   "length_mm": 12.06,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/Prüfspitze 2/PROBE2"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 6.05
+    }
+   },
+   "length_mm": 6.05,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/Prüfspitze 2/P2_A"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 19.658
+    }
+   },
+   "length_mm": 19.658,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/Prüfspitze 2/P2_B"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 18.204
+    }
+   },
+   "length_mm": 18.204,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/Prüfspitze 2/P2_C"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 3.934
+    }
+   },
+   "length_mm": 3.934,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/Prüfspitze 2/SC2_K"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 21.717
+    }
+   },
+   "length_mm": 21.717,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "Net-(K201-Pad7)"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 2.591
+    }
+   },
+   "length_mm": 2.591,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/Prüfspitze 3/PROBE3"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 6.05
+    }
+   },
+   "length_mm": 6.05,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/Prüfspitze 3/P3_A"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 17.796
+    }
+   },
+   "length_mm": 17.796,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/Prüfspitze 3/P3_B"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 10.907
+    }
+   },
+   "length_mm": 10.907,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/Prüfspitze 3/P3_C"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 7.808
+    }
+   },
+   "length_mm": 7.808,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/SC3_K"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 17.38
+    }
+   },
+   "length_mm": 17.38,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "Net-(K301-Pad7)"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 6.808
+    }
+   },
+   "length_mm": 6.808,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/SC3"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 6.361
+    }
+   },
+   "length_mm": 6.361,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/Prüfspitze 4/PROBE4"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 6.05
+    }
+   },
+   "length_mm": 6.05,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/Prüfspitze 4/P4_A"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 19.696
+    }
+   },
+   "length_mm": 19.696,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/Prüfspitze 4/P4_B"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 14.389
+    }
+   },
+   "length_mm": 14.389,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/Prüfspitze 4/P4_C"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 3.811
+    }
+   },
+   "length_mm": 3.811,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/SC4_K"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 15.118
+    }
+   },
+   "length_mm": 15.118,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "Net-(K401-Pad7)"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 2.591
+    }
+   },
+   "length_mm": 2.591,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/SC4"
+   ],
+   "group": "50 ohm single_ended",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 6.982
+    }
+   },
+   "length_mm": 6.982,
+   "uncoupled_mm": 0.0,
+   "bump_mm": 0.0
+  },
+  {
+   "nets": [
+    "/LAN/LAN_TX_N",
+    "/LAN/LAN_TX_P"
+   ],
+   "group": "100 ohm differential",
+   "layers": {
+    "B.Cu": {
+     "length_mm": 1.483,
+     "nominal_mm": 0.0,
+     "skew_mm": 2.966,
+     "uncoupled_mm": 1.483,
+     "other_gaps": []
+    },
+    "F.Cu": {
+     "length_mm": 13.631,
+     "nominal_mm": 7.286,
+     "skew_mm": 2.734,
+     "uncoupled_mm": 5.552,
+     "other_gaps": [
+      {
+       "gap_mm": 0.29,
+       "length_mm": 0.793
+      }
+     ]
+    }
+   },
+   "length_mm": 15.115,
+   "uncoupled_mm": 7.035,
+   "bump_mm": 0.793,
+   "skew_mm": 5.7,
+   "uncoupled_percent": 46.5,
+   "bump_percent": 5.2
+  },
+  {
+   "nets": [
+    "/LAN/LAN_RX_N",
+    "/LAN/LAN_RX_P"
+   ],
+   "group": "100 ohm differential",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 7.619,
+     "nominal_mm": 0.0,
+     "skew_mm": 6.413,
+     "uncoupled_mm": 7.619,
+     "other_gaps": []
+    }
+   },
+   "length_mm": 7.619,
+   "uncoupled_mm": 7.619,
+   "bump_mm": 0.0,
+   "skew_mm": 6.413,
+   "uncoupled_percent": 100.0,
+   "bump_percent": 0.0
+  },
+  {
+   "nets": [
+    "/LAN/LAN_RXC_N",
+    "/LAN/LAN_RXC_P"
+   ],
+   "group": "100 ohm differential",
+   "layers": {
+    "F.Cu": {
+     "length_mm": 6.564,
+     "nominal_mm": 1.263,
+     "skew_mm": 2.485,
+     "uncoupled_mm": 3.716,
+     "other_gaps": [
+      {
+       "gap_mm": 0.29,
+       "length_mm": 0.793
+      },
+      {
+       "gap_mm": 0.56,
+       "length_mm": 0.792
+      }
+     ]
+    }
+   },
+   "length_mm": 6.564,
+   "uncoupled_mm": 3.716,
+   "bump_mm": 0.793,
+   "skew_mm": 2.485,
+   "uncoupled_percent": 56.6,
+   "bump_percent": 12.1
+  }
+ ],
+ "rules": {
+  "step_mm": 0.05,
+  "gap_tolerance_mm": 0.005,
+  "width_tolerance_mm": 0.0005,
+  "parallel_deg": 1.0,
+  "coupled_max_gaps": 4.0,
+  "bump_max_gaps": 2.0,
+  "min_stretch_widths": 3.0,
+  "uncoupled_max_percent": 15.0,
+  "bump_max_percent": 10.0
+ },
+ "limitation": "Measures track centre lines and widths of the board file. It does not solve impedance, does not know pad and via delays, and does not replace the review of reference planes and of JLCPCB's production file."
+}

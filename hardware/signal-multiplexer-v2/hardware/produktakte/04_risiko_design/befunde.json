@@ -87,13 +87,17 @@
    "art": "BP",
    "risiko": "mittel",
    "befund": "LAST schaltet bis 30 V/8 A, das ist die Nennlast des Relais K801 (100 %). Die Sicherung mit 12 A träge löst zwischen 8 und 12 A nicht aus.",
-   "massnahme": "K801 nur stromlos schalten (Pflicht der Firmware und der Prüfsoftware), Strombegrenzung an der Last einstellen",
+   "massnahme": "K801 ist jetzt ein Hongfa HF2150-1A-5DE mit 20 A bei 30 V DC (40 %). Die Sicherung mit 12 A träge liegt unter dem Nennstrom des Kontakts und schützt ihn. Fünf parallele Ausgänge von U1106 treiben die Spule.",
    "verantwortlich": "Luis",
    "bis": null,
    "datum": "2026-12-23",
    "betrifft": [],
-   "status": "offen",
-   "behoben": null,
+   "status": "behoben",
+   "behoben": {
+    "stand": "Arbeitsstand 24.12.2026, Platine 7b797cc1",
+    "datum": "2026-12-24",
+    "geprueft_durch": null
+   },
    "akzeptiert": null,
    "vorschlag": null
   },
@@ -103,15 +107,19 @@
    "art": "BP",
    "risiko": "niedrig",
    "befund": "R611/R711 mit 0,15 W auf 0,25 W Nennleistung (61 %, Richtwert 50 %)",
-   "massnahme": "keine. Unter der Nennleistung bis 70 °C, der Wandler braucht die Vorlast (REVIEW-SCH-01)",
-   "verantwortlich": null,
+   "massnahme": "Gehäuse 1210 mit 0,5 W (C474217), Auslastung 30 %.",
+   "verantwortlich": "Luis",
    "bis": null,
    "datum": "2026-12-23",
    "betrifft": [],
-   "status": "offen",
-   "behoben": null,
+   "status": "behoben",
+   "behoben": {
+    "stand": "Arbeitsstand 24.12.2026, Platine 7b797cc1",
+    "datum": "2026-12-24",
+    "geprueft_durch": null
+   },
    "akzeptiert": null,
-   "vorschlag": "akzeptieren"
+   "vorschlag": null
   },
   {
    "id": "R-07",
@@ -119,15 +127,19 @@
    "art": "BP",
    "risiko": "niedrig",
    "befund": "XT30 mit 8 A von 15 A (53 %, Richtwert 50 %)",
-   "massnahme": "keine",
-   "verantwortlich": null,
+   "massnahme": "LAST mit XT60 statt XT30: J801 35 A (23 %), J802 20 A (40 %). Abweichung A10 vom Konzept, von Luis freigegeben am 24.12.2026.",
+   "verantwortlich": "Luis",
    "bis": null,
    "datum": "2026-12-23",
    "betrifft": [],
-   "status": "offen",
-   "behoben": null,
+   "status": "behoben",
+   "behoben": {
+    "stand": "Arbeitsstand 24.12.2026, Platine 7b797cc1",
+    "datum": "2026-12-24",
+    "geprueft_durch": null
+   },
    "akzeptiert": null,
-   "vorschlag": "akzeptieren"
+   "vorschlag": null
   },
   {
    "id": "R-08",
@@ -135,31 +147,39 @@
    "art": "BP",
    "risiko": "niedrig",
    "befund": "LAN ohne eigenes ESD-Bauteil zwischen Buchse und W5500",
-   "massnahme": "keine. Entspricht der Referenzschaltung von WIZnet, der Übertrager trennt.",
-   "verantwortlich": null,
+   "massnahme": "Vier ESD-Dioden PESD5V0F1BL (0,4 pF, 5,5 V) direkt an den Stiften der Buchse, nach GND.",
+   "verantwortlich": "Luis",
    "bis": null,
    "datum": "2026-12-23",
    "betrifft": [],
-   "status": "offen",
-   "behoben": null,
+   "status": "behoben",
+   "behoben": {
+    "stand": "Arbeitsstand 24.12.2026, Platine 7b797cc1",
+    "datum": "2026-12-24",
+    "geprueft_durch": null
+   },
    "akzeptiert": null,
-   "vorschlag": "akzeptieren"
+   "vorschlag": null
   },
   {
    "id": "R-09",
    "dokument": "design-review-mux-v2.md",
    "art": "BP",
    "risiko": "niedrig",
-   "befund": "LAN_SCK läuft 18 mm auf L4 über der 5-V-Fläche. Die Bezugsfläche wechselt von GND auf +5V.",
-   "massnahme": "keine. Kurze Leitung, GND-Füllung auf L4 daneben, SPI-Takt per Firmware begrenzbar",
-   "verantwortlich": null,
+   "befund": "LAN_MISO (13,8 mm) und LAN_CS_N (7,0 mm) laufen auf L4 über der 5-V-Fläche, LAN_SCK rund 0,5 mm neben ihrer Kante. Die Bezugsfläche wechselt von GND auf +5V. Wortlaut berichtigt nach F-47.",
+   "massnahme": "Die +5V-Fläche auf L3 endet in diesem Bereich bei x = 148 mm. LAN_SCK, LAN_MISO, LAN_CS_N und LAN_MOSI liegen auf L4 jetzt mit 0 mm über +5V.",
+   "verantwortlich": "Luis",
    "bis": null,
    "datum": "2026-12-23",
    "betrifft": [],
-   "status": "offen",
-   "behoben": null,
+   "status": "behoben",
+   "behoben": {
+    "stand": "Arbeitsstand 24.12.2026, Platine 7b797cc1",
+    "datum": "2026-12-24",
+    "geprueft_durch": null
+   },
    "akzeptiert": null,
-   "vorschlag": "akzeptieren"
+   "vorschlag": null
   },
   {
    "id": "R-10",
@@ -167,15 +187,19 @@
    "art": "BP",
    "risiko": "niedrig",
    "befund": "C1001 (0805) 3,0 mm und C910 (0603) 3,6 mm vom Rand",
-   "massnahme": "Platinen einzeln fräsen, kein V-Ritz an diesen Kanten",
-   "verantwortlich": null,
+   "massnahme": "C1001 und C910 versetzt. Kein Keramikkondensator liegt mehr in der 5-mm-Randzone (geometry_check.json).",
+   "verantwortlich": "Luis",
    "bis": null,
    "datum": "2026-12-23",
    "betrifft": [],
-   "status": "offen",
-   "behoben": null,
+   "status": "behoben",
+   "behoben": {
+    "stand": "Arbeitsstand 24.12.2026, Platine 7b797cc1",
+    "datum": "2026-12-24",
+    "geprueft_durch": null
+   },
    "akzeptiert": null,
-   "vorschlag": "akzeptieren"
+   "vorschlag": null
   },
   {
    "id": "R-11",
@@ -183,23 +207,27 @@
    "art": "BP",
    "risiko": "niedrig",
    "befund": "D903 (SMAJ5.0A) sperrt bis 5,0 V, die Schiene erreicht 5,1 V",
-   "massnahme": "keine. Durchbruch erst ab 6,4 V, nur etwas mehr Sperrstrom",
-   "verantwortlich": null,
+   "massnahme": "SMAJ6.0A (C364284): sperrt bis 6,0 V, die Schiene erreicht 5,1 V.",
+   "verantwortlich": "Luis",
    "bis": null,
    "datum": "2026-12-23",
    "betrifft": [],
-   "status": "offen",
-   "behoben": null,
+   "status": "behoben",
+   "behoben": {
+    "stand": "Arbeitsstand 24.12.2026, Platine 7b797cc1",
+    "datum": "2026-12-24",
+    "geprueft_durch": null
+   },
    "akzeptiert": null,
-   "vorschlag": "akzeptieren"
+   "vorschlag": null
   },
   {
    "id": "R-12",
    "dokument": "design-review-mux-v2.md",
    "art": "BP",
    "risiko": "niedrig",
-   "befund": "RoHS-Status für 53 von 96 Teilenummern unbekannt, 43 laut DigiKey konform",
-   "massnahme": "Abfrage bei LCSC und Mouser wiederholen",
+   "befund": "RoHS-Status für 14 von 100 Teilenummern unbekannt, 68 laut DigiKey oder Mouser konform, bei 18 steht RoHS nur im Datenblatt des Herstellers. K801 hat Kontakte mit Cadmium (Ausnahme für elektrische Kontakte)",
+   "massnahme": "Unbekannte Teile bei Bedarf über Herstellerangaben belegen",
    "verantwortlich": null,
    "bis": null,
    "datum": "2026-12-23",

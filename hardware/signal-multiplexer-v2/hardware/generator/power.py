@@ -1,5 +1,5 @@
 """Leistungskupfer: Flaechen je Netz, Masseflaechen, Via-Felder. Koordinaten in mm ab linker oberer Ecke.
-Aufruf (KiCad-Python): power.py <board> <ziel> [zonen|vias|alles]"""
+Aufruf (KiCad-Python): power.py <board> <ziel> [zonen|vias|alles|fuellen:NAME,NAME]"""
 import sys, os, math
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 def rect(a, b, c, d): return [(a, b), (c, b), (c, d), (a, d)]
@@ -13,9 +13,9 @@ A = {
  "M": [("FB", [(30.4, 71.3), (39.6, 71.3), (39.6, 84.0), (39.2, 84.0), (39.2, 114.2), (33.2, 114.2), (33.2, 78.4), (30.4, 76.0)])],
  "OUT": [("F", OUTF), ("B", [(44.6, 78.4), (48.0, 78.4)] + OUTF[2:] + [(40.6, 91.2), (44.6, 91.2)]), ("F", [(41.7, 74.7), (45.6, 74.7), (45.6, 77.5), (47.6, 77.5), (47.6, 83.8), (44.4, 83.8), (44.4, 79.0), (41.7, 79.0)]), ("V", OUTF)]}   # Streifen von R606 zum Ausgang: beide Straenge des 10-Ohm-Shunts gleich niederohmig (F-12)
 P = {f"P{c}_{k}": [(l, [(x + dx, y) for x, y in p]) for l, p in v] for c, dx in (("A", 0), ("B", 47)) for k, v in A.items()}
-P["LD_IN"] = [("FB", rect(103.6, 120.8, 109.4, 130.4))]
-P["LD_F"] = [("FB", [(96.8, 101.2), (109.4, 101.2), (109.4, 119.2), (103.6, 119.2), (103.6, 117.6), (96.8, 117.6)])]
-P["LD_OUT"] = [("FB", [(111.0, 107.2), (123.4, 107.2), (123.4, 137.8), (117.6, 137.8), (117.6, 118.0), (111.0, 118.0)])]
+P["LD_IN"] = [("FB", [(96.2, 118.2), (102.2, 118.2), (102.2, 120.2), (104.4, 120.2), (104.4, 127.0), (96.2, 127.0)])]
+P["LD_F"] = [("FB", [(97.0, 100.2), (109.2, 100.2), (109.2, 119.4), (102.8, 119.4), (102.8, 116.6), (97.0, 116.6)])]
+P["LD_OUT"] = [("FB", rect(113.6, 98.2, 123.4, 131.0))]
 P["+24V_IN"] = [("F", rect(168.4, 133.0, 178.0, 136.4))]
 P["V24_FU"] = [("F", rect(168.4, 125.0, 172.0, 131.2))]
 P["V24_D"] = [("F", [(172.4, 118.6), (179.2, 118.6), (179.2, 122.2), (178.6, 123.4), (181.8, 125.0), (181.8, 127.8), (178.6, 127.8), (178.2, 126.0), (175.8, 126.0), (175.8, 128.0), (172.4, 128.0)])]
@@ -27,7 +27,7 @@ H3R = (5.0, 135.0, 5.0)                                                         
 G24 = [(160.4, 106.0), (188.0, 106.0), (188.0, 139.4), (160.4, 139.4)]               # 24-V-Seite
 GNDP = [(0.6, 0.6), (199.4, 0.6), (199.4, 139.4), (191.2, 139.4), (191.2, 103.0), (148.6, 103.0), (148.6, 128.8), (157.2, 128.8), (157.2, 139.4), (126.5, 139.4), (126.5, 84.0), (98.0, 84.0), (98.0, 67.5), (0.6, 67.5)]
 VC = [(9.0, 6.0), (199.2, 6.0), (199.2, 56.6), (138.6, 56.6), (138.6, 139.2), (127.2, 139.2), (127.2, 56.6), (9.0, 56.6)]
-P5 = [(139.2, 57.4), (199.2, 57.4), (199.2, 79.0), (156.4, 79.0), (156.4, 102.8), (148.0, 102.8), (148.0, 113.0), (139.2, 113.0)]
+P5 = [(139.2, 57.4), (199.2, 57.4), (199.2, 79.0), (148.0, 79.0), (148.0, 113.0), (139.2, 113.0)]   # R-09: rechts von x = 148 liegt GND unter LAN_SCK, LAN_MISO und LAN_CS_N
 GND = [("GND", l, GNDP) for l in "F1B"] + [("PGND", l, ISL) for l in "F1B"] + [("GND24", l, G24) for l in "F1B"] + [("VCOIL", "3", VC), ("+5V", "3", P5)]
 ISL3 = [(max(x, 4.9), y) for x, y in ISL]   # 3 mm Abstand zur GND-Leitung nach H3 am linken Rand
 FILL3 = [("GND", GNDP), ("PGND", ISL3), ("GND24", G24)]   # Restflaeche auf L3: Kupferausgleich, Rueckleiter und Kuehlung, niedrigste Prioritaet
@@ -38,7 +38,7 @@ COOL = {"DIG1": (rect(39, 32.6, 55, 42.4), rect(36.6, 31, 62.4, 50.2), (48.3, 37
         "DIG3": (rect(142.4, 23.4, 160.4, 42.2), rect(139.6, 22.4, 163, 43), (150.55, 35.8)), "DIG3_L": (rect(142.4, 50.4, 160, 60), rect(139.6, 43.4, 163, 63.6), (150.7, 54.9)),
         "DIG4": (rect(179.6, 42, 197, 57), rect(175.2, 40, 197, 59.6), (184.35, 47.3)), "DIG4_L": (rect(161, 42.6, 173, 58.8), rect(163.4, 40, 174.8, 60), (166.75, 50.0))}
 LANF = (179.4, 84.0, 199.7, 103.0)   # Koerper der RJ45-Buchse J1201
-NOVIA = [(100.9, 109.0, 110.6, 111.0)]   # Gassen ohne Via-Feld: Spulenanschluss von K801 auf In2
+NOVIA = []   # Gassen ohne Via-Feld
 def inside(x, y, p, m):
     c = False; d = 1e9; j = len(p) - 1
     for i in range(len(p)):
@@ -50,10 +50,12 @@ def main(src, dst, what):
     import pcbnew, spec, board
     B = pcbnew.LoadBoard(src); FMM, TMM = pcbnew.FromMM, pcbnew.ToMM; OX, OY = board.OX, board.OY; V = lambda x, y: pcbnew.VECTOR2I(FMM(x + OX), FMM(y + OY))
     LY = {"F": pcbnew.F_Cu, "1": pcbnew.In1_Cu, "3": pcbnew.In2_Cu, "B": pcbnew.B_Cu}; pads = {(f.GetReference(), p.GetNumber()): p for f in B.GetFootprints() for p in f.Pads()}; net = {n: pads[ps[0]].GetNet() for n, ps in spec.NETS.items()}
+    nur = what.split(":")[1].split(",") if ":" in what else None; what = what.split(":")[0]   # vias:LD_F,LD_IN setzt nur diese Felder
     if what in ("vias", "alles"):
         obs = [(p, p.GetEffectivePolygon(p.GetPrincipalLayer() if hasattr(p, "GetPrincipalLayer") else pcbnew.F_Cu, pcbnew.ERROR_OUTSIDE), TMM(p.GetPosition().x) - OX, TMM(p.GetPosition().y) - OY, TMM(p.GetBoundingRadius()), TMM(p.GetDrillSize().x) / 2) for f in B.GetFootprints() for p in f.Pads() if TMM(p.GetPosition().y) - OY < 142]
         cnt = {}; done = []
         for n, L in P.items():
+            if nur and n not in nur: continue
             for l, poly in L:
                 if l not in ("FB", "V"): continue
                 xs = [a for a, _ in poly]; ys = [b for _, b in poly]; y = min(ys) + .8; st, gap = (.2, 1.15) if l == "V" else (.4, 1.6); mine = []
@@ -72,7 +74,10 @@ def main(src, dst, what):
                         x += st
                     y += st
         print("Vias:", cnt)
+    if what.startswith("fuellen:"):   # vorhandene Flaechen nur neu fuellen, z. B. fuellen:GND_F. Alle anderen behalten ihr geprueftes Kupfer
+        w = set(what[8:].split(",")); L = [z for z in B.Zones() if z.GetZoneName() in w]; assert {z.GetZoneName() for z in L} == w, "Flaeche fehlt"; q = pcbnew.ZONES(); [q.append(z) for z in L]; pcbnew.ZONE_FILLER(B).Fill(q)
     if what in ("zonen", "alles"):
+        assert not list(B.Zones()), "Die Platine hat schon Flaechen: fuellen:<Namen> verwenden, sonst liegt jede doppelt"
         def zone(n, l, poly, prio, name, clr, solid):
             z = pcbnew.ZONE(B); z.SetLayer(LY[l]); o = z.Outline(); o.NewOutline()
             for x, y in poly: o.Append(V(x, y))
@@ -98,7 +103,7 @@ def main(src, dst, what):
         for i in range(48): o.Append(V(H3R[0] + H3R[2] * math.cos(i * math.pi / 24), H3R[1] + H3R[2] * math.sin(i * math.pi / 24)))
         k.SetDoNotAllowZoneFills(True) if hasattr(k, "SetDoNotAllowZoneFills") else k.SetDoNotAllowCopperPour(True); k.SetDoNotAllowTracks(False); k.SetDoNotAllowVias(False); k.SetDoNotAllowPads(False); k.SetDoNotAllowFootprints(False); B.Add(k)
         k = pcbnew.ZONE(B); k.SetIsRuleArea(True); s = pcbnew.LSET(); [s.AddLayer(LY[l]) for l in "FB"]; k.SetLayerSet(s); k.SetZoneName("PGND-Verbindung"); o = k.Outline(); o.NewOutline()   # Bezug fuer die DRC-Ausnahme an JP801 und R802, verbietet selbst nichts
-        for x, y in rect(98.5, 83.0, 105.0, 88.0): o.Append(V(x, y))
+        for x, y in rect(98.0, 83.0, 105.0, 88.0): o.Append(V(x, y))
         k.SetDoNotAllowZoneFills(False) if hasattr(k, "SetDoNotAllowZoneFills") else k.SetDoNotAllowCopperPour(False); k.SetDoNotAllowTracks(False); k.SetDoNotAllowVias(False); k.SetDoNotAllowPads(False); k.SetDoNotAllowFootprints(False); B.Add(k)
         k = pcbnew.ZONE(B); k.SetIsRuleArea(True); s = pcbnew.LSET(); [s.AddLayer(LY[l]) for l in "FB"]; k.SetLayerSet(s); k.SetZoneName("LAN-Buchse frei"); o = k.Outline(); o.NewOutline()   # kein Fuellkupfer und keine Vias unter der Buchse J1201 (F-04)
         for x, y in rect(*LANF): o.Append(V(x, y))

@@ -1,0 +1,355 @@
+{
+  "analyzer_type": "cross_analysis",
+  "schema_version": "1.4.0",
+  "inputs": {
+    "source_files": [
+      "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review6b\\mux-v2\\analysis\\ce-2026-12-24_133548\\schematic.json",
+      "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review6b\\mux-v2\\analysis\\ce-2026-12-24_133548\\pcb.json"
+    ],
+    "source_hashes": {
+      "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review6b\\mux-v2\\analysis\\ce-2026-12-24_133548\\schematic.json": "696b2801152cda77565688c6506cc505b8ad08a2f4c23f298e18036ae1f41376",
+      "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review6b\\mux-v2\\analysis\\ce-2026-12-24_133548\\pcb.json": "6d16958d035092a10b8a644790e30bbcfe26ea787619b7aa8c3a1dbc362d332b"
+    },
+    "run_id": "20261224T123549Z-8660be",
+    "config_hash": null,
+    "upstream_artifacts": {
+      "schematic": {
+        "path": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review6b\\mux-v2\\analysis\\ce-2026-12-24_133548\\schematic.json",
+        "sha256": "696b2801152cda77565688c6506cc505b8ad08a2f4c23f298e18036ae1f41376",
+        "schema_version": "1.4.0",
+        "run_id": "20261224T123549Z-8660be"
+      },
+      "pcb": {
+        "path": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review6b\\mux-v2\\analysis\\ce-2026-12-24_133548\\pcb.json",
+        "sha256": "6d16958d035092a10b8a644790e30bbcfe26ea787619b7aa8c3a1dbc362d332b",
+        "schema_version": "1.4.0",
+        "run_id": "20261224T123549Z-8660be"
+      }
+    }
+  },
+  "compat": {
+    "minimum_consumer_version": "1.4.0",
+    "deprecated_fields": [],
+    "experimental_fields": []
+  },
+  "diagnostics": [],
+  "elapsed_s": 0.155,
+  "summary": {
+    "total_findings": 4,
+    "by_severity": {
+      "error": 0,
+      "warning": 0,
+      "info": 4
+    }
+  },
+  "findings": [
+    {
+      "detector": "check_esd_coverage_gaps",
+      "rule_id": "EG-001",
+      "category": "esd_protection",
+      "summary": "Connector J1201: 5 unprotected signal pin(s)",
+      "description": "External connector J1201 (LAN) has 5 unprotected signal net(s): __unnamed_19, __unnamed_20, LAN_TCT, LAN_RCT, SHIELD_LAN.",
+      "components": [
+        "J1201"
+      ],
+      "nets": [
+        "__unnamed_19",
+        "__unnamed_20",
+        "LAN_TCT",
+        "LAN_RCT",
+        "SHIELD_LAN"
+      ],
+      "pins": [],
+      "severity": "info",
+      "confidence": "heuristic",
+      "evidence_source": "topology",
+      "recommendation": "Add TVS or ESD clamp diodes on unprotected external nets.",
+      "fix_params": {
+        "type": "add_protection",
+        "components": [
+          {
+            "type": "tvs_diode",
+            "nets": [
+              "__unnamed_19",
+              "__unnamed_20",
+              "LAN_TCT",
+              "LAN_RCT",
+              "SHIELD_LAN"
+            ]
+          }
+        ],
+        "basis": "IEC 61000-4-2 requires ESD protection on accessible pins"
+      },
+      "report_context": {
+        "section": "Esd Protection",
+        "impact": "ESD damage on unprotected pins",
+        "standard_ref": "IEC 61000-4-2"
+      },
+      "schema_era": "v3.0",
+      "finding_id": "cross_analysis:EG-001:j1201",
+      "stages": [
+        "pre_fab"
+      ]
+    },
+    {
+      "detector": "check_esd_coverage_gaps",
+      "rule_id": "EG-001",
+      "category": "esd_protection",
+      "summary": "Connector J501: 4 unprotected signal pin(s)",
+      "description": "External connector J501 (DMM) has 4 unprotected signal net(s): DMM_HI, DMM_LO, SENSE_HI, SENSE_LO.",
+      "components": [
+        "J501"
+      ],
+      "nets": [
+        "DMM_HI",
+        "DMM_LO",
+        "SENSE_HI",
+        "SENSE_LO"
+      ],
+      "pins": [],
+      "severity": "info",
+      "confidence": "heuristic",
+      "evidence_source": "topology",
+      "recommendation": "Add TVS or ESD clamp diodes on unprotected external nets.",
+      "fix_params": {
+        "type": "add_protection",
+        "components": [
+          {
+            "type": "tvs_diode",
+            "nets": [
+              "DMM_HI",
+              "DMM_LO",
+              "SENSE_HI",
+              "SENSE_LO"
+            ]
+          }
+        ],
+        "basis": "IEC 61000-4-2 requires ESD protection on accessible pins"
+      },
+      "report_context": {
+        "section": "Esd Protection",
+        "impact": "ESD damage on unprotected pins",
+        "standard_ref": "IEC 61000-4-2"
+      },
+      "schema_era": "v3.0",
+      "finding_id": "cross_analysis:EG-001:j501",
+      "stages": [
+        "pre_fab"
+      ]
+    },
+    {
+      "detector": "check_esd_coverage_gaps",
+      "rule_id": "EG-001",
+      "category": "esd_protection",
+      "summary": "Connector J702: 1 unprotected signal pin(s)",
+      "description": "External connector J702 (ZUSATZ-C) has 1 unprotected signal net(s): PB_F.",
+      "components": [
+        "J702"
+      ],
+      "nets": [
+        "PB_F"
+      ],
+      "pins": [],
+      "severity": "info",
+      "confidence": "heuristic",
+      "evidence_source": "topology",
+      "recommendation": "Add TVS or ESD clamp diodes on unprotected external nets.",
+      "fix_params": {
+        "type": "add_protection",
+        "components": [
+          {
+            "type": "tvs_diode",
+            "nets": [
+              "PB_F"
+            ]
+          }
+        ],
+        "basis": "IEC 61000-4-2 requires ESD protection on accessible pins"
+      },
+      "report_context": {
+        "section": "Esd Protection",
+        "impact": "ESD damage on unprotected pins",
+        "standard_ref": "IEC 61000-4-2"
+      },
+      "schema_era": "v3.0",
+      "finding_id": "cross_analysis:EG-001:j702",
+      "stages": [
+        "pre_fab"
+      ]
+    },
+    {
+      "detector": "check_esd_coverage_gaps",
+      "rule_id": "EG-001",
+      "category": "esd_protection",
+      "summary": "Connector J602: 1 unprotected signal pin(s)",
+      "description": "External connector J602 (ZUSATZ-C) has 1 unprotected signal net(s): PA_F.",
+      "components": [
+        "J602"
+      ],
+      "nets": [
+        "PA_F"
+      ],
+      "pins": [],
+      "severity": "info",
+      "confidence": "heuristic",
+      "evidence_source": "topology",
+      "recommendation": "Add TVS or ESD clamp diodes on unprotected external nets.",
+      "fix_params": {
+        "type": "add_protection",
+        "components": [
+          {
+            "type": "tvs_diode",
+            "nets": [
+              "PA_F"
+            ]
+          }
+        ],
+        "basis": "IEC 61000-4-2 requires ESD protection on accessible pins"
+      },
+      "report_context": {
+        "section": "Esd Protection",
+        "impact": "ESD damage on unprotected pins",
+        "standard_ref": "IEC 61000-4-2"
+      },
+      "schema_era": "v3.0",
+      "finding_id": "cross_analysis:EG-001:j602",
+      "stages": [
+        "pre_fab"
+      ]
+    }
+  ],
+  "assessments": [],
+  "checks_run": [
+    {
+      "check": "CC-001",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 28,
+      "findings": 0
+    },
+    {
+      "check": "EG-001",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 28,
+      "findings": 4
+    },
+    {
+      "check": "DA-001",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 10,
+      "findings": 0
+    },
+    {
+      "check": "XV-001..003",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 429,
+      "findings": 0
+    },
+    {
+      "check": "XV-004",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 374,
+      "findings": 0
+    },
+    {
+      "check": "NR-001",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 2691,
+      "findings": 0
+    },
+    {
+      "check": "RP-002",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 2691,
+      "findings": 0
+    },
+    {
+      "check": "TW-001",
+      "ran": false,
+      "reason_skipped": "no power regulator current estimates in schematic analysis",
+      "items_examined": 0,
+      "findings": 0
+    },
+    {
+      "check": "PS-002",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 369,
+      "findings": 0
+    },
+    {
+      "check": "VS-002",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 3270,
+      "findings": 0
+    },
+    {
+      "check": "DP-005",
+      "ran": false,
+      "reason_skipped": "no differential pairs classified in schematic net_classifications",
+      "items_examined": 0,
+      "findings": 0
+    }
+  ],
+  "trust_summary": {
+    "total_findings": 4,
+    "trust_level": "low",
+    "by_confidence": {
+      "deterministic": 0,
+      "heuristic": 4,
+      "datasheet_backed": 0
+    },
+    "by_evidence_source": {
+      "datasheet": 0,
+      "topology": 4,
+      "heuristic_rule": 0,
+      "symbol_footprint": 0,
+      "bom": 0,
+      "geometry": 0,
+      "api_lookup": 0
+    },
+    "provenance_coverage_pct": 0.0
+  },
+  "audience_summary": {
+    "designer": {
+      "total_findings": 4,
+      "by_severity": {
+        "error": 0,
+        "warning": 0,
+        "info": 4
+      },
+      "by_category": {
+        "esd_protection": 4
+      },
+      "top_issues": []
+    },
+    "reviewer": {
+      "total_findings": 0,
+      "by_category": {},
+      "top_issues": []
+    },
+    "manager": {
+      "risk_level": "none",
+      "blocker_count": 0,
+      "warning_count": 0,
+      "stage_readiness": {
+        "schematic": "pass",
+        "layout": "pass",
+        "pre_fab": "pass",
+        "bring_up": "pass"
+      },
+      "one_liner": "No errors or warnings \u2014 all stages ready."
+    }
+  },
+  "capability_mode_ref": {
+    "source": "analysis/capability_mode.json",
+    "run_id": "20261224T123549Z-8660be"
+  }
+}

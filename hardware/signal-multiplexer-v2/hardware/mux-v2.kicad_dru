@@ -7,6 +7,8 @@
 (rule "PGND zu GND an JP801 und R802" (condition "A.NetName == 'PGND' && B.NetName == 'GND' && (A.memberOfFootprint('JP801') || B.memberOfFootprint('JP801') || A.memberOfFootprint('R802') || B.memberOfFootprint('R802'))") (constraint clearance (min 0.3mm)))
 (rule "PGND zu GND an JP801 und R802, Leitungen" (condition "A.NetName == 'PGND' && B.NetName == 'GND' && A.Type != 'Zone' && B.Type != 'Zone' && A.intersectsArea('PGND-Verbindung') && B.intersectsArea('PGND-Verbindung')") (constraint clearance (min 0.3mm)))
 (rule "PGND zu GND an H3" (condition "A.NetName == 'PGND' && B.NetName == 'GND' && (A.memberOfFootprint('H3') || B.memberOfFootprint('H3'))") (constraint clearance (min 1.75mm)))
+# Lastpfad DUT OUT und LAST: ebenfalls 3 mm zu GND (L4).
+(rule "Lastpfad zu GND" (condition "(A.NetName == '/Lastpfad/LD_IN' || A.NetName == '/Lastpfad/LD_F' || A.NetName == '/Lastpfad/LD_OUT') && B.NetName == 'GND'") (constraint clearance (min 3mm)))
 # Schirm der LAN-Buchse: 1,5 mm zu allen anderen Netzen, damit S7 nicht am Loetstopplack haengt. Ausnahme: das Leitungspaar zwischen den Stiften der Buchse.
 (rule "Schirm LAN" (condition "A.NetName == 'SHIELD_LAN' && B.NetName != 'SHIELD_LAN' && !B.memberOfFootprint('J1201')") (constraint clearance (min 1.5mm)))
 (rule "Schirm LAN am Leitungspaar" (condition "A.NetName == 'SHIELD_LAN' && B.NetClass == 'ETH100'") (constraint clearance (min 0.4mm)))

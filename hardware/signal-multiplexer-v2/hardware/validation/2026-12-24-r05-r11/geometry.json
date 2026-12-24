@@ -1,0 +1,777 @@
+{
+ "hard": [],
+ "review": [
+  {
+   "rule": "short_pad_exit",
+   "pad": "JP801.1",
+   "outside_mm": 0.85,
+   "net": "PGND",
+   "layer": "F.Cu",
+   "at": [
+    141.05,
+    116.15
+   ],
+   "to": [
+    141.05,
+    117.5
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "R802.1",
+   "outside_mm": 0.775,
+   "net": "PGND",
+   "layer": "F.Cu",
+   "at": [
+    138.9,
+    116.325
+   ],
+   "to": [
+    138.9,
+    117.5
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "D1202.2",
+   "outside_mm": 0.4,
+   "net": "GND",
+   "layer": "F.Cu",
+   "at": [
+    218.0,
+    126.76
+   ],
+   "to": [
+    218.75,
+    126.76
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "D1203.2",
+   "outside_mm": 0.6,
+   "net": "GND",
+   "layer": "F.Cu",
+   "at": [
+    218.0,
+    121.66
+   ],
+   "to": [
+    218.95,
+    121.66
+   ]
+  },
+  {
+   "rule": "pad_exit_off_axis",
+   "pad": "D1204.2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "at": [
+    218.0,
+    123.26
+   ],
+   "to": [
+    218.0,
+    124.45
+   ]
+  },
+  {
+   "rule": "pad_exit_off_axis",
+   "pad": "D1201.1",
+   "net": "GND",
+   "layer": "F.Cu",
+   "at": [
+    218.0,
+    123.26
+   ],
+   "to": [
+    218.0,
+    124.45
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "C1206.2",
+   "outside_mm": 0.5316,
+   "net": "GND",
+   "layer": "F.Cu",
+   "at": [
+    213.53,
+    121.215
+   ],
+   "to": [
+    214.3,
+    120.445
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "JP801.2",
+   "outside_mm": 0.65,
+   "net": "GND",
+   "layer": "F.Cu",
+   "at": [
+    141.05,
+    114.85
+   ],
+   "to": [
+    141.05,
+    113.7
+   ]
+  },
+  {
+   "rule": "pad_exit_off_axis",
+   "pad": "D1204.2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "at": [
+    218.0,
+    123.26
+   ],
+   "to": [
+    218.9,
+    124.16
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "R1202.2",
+   "outside_mm": 0.365,
+   "net": "GND",
+   "layer": "F.Cu",
+   "at": [
+    213.53,
+    118.115
+   ],
+   "to": [
+    213.53,
+    117.35
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "R801.1",
+   "outside_mm": 0.725,
+   "net": "VCOIL",
+   "layer": "F.Cu",
+   "at": [
+    141.78,
+    123.28
+   ],
+   "to": [
+    142.9,
+    123.28
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "C910.1",
+   "outside_mm": 0.525,
+   "net": "VCOIL",
+   "layer": "F.Cu",
+   "at": [
+    180.2,
+    164.8
+   ],
+   "to": [
+    181.2,
+    164.8
+   ]
+  },
+  {
+   "rule": "pad_exit_off_axis",
+   "pad": "R611.2",
+   "net": "/Leistungspfad A/PA_S",
+   "layer": "F.Cu",
+   "at": [
+    55.9125,
+    96.594
+   ],
+   "to": [
+    54.7062,
+    95.3877
+   ]
+  },
+  {
+   "rule": "pad_exit_off_axis",
+   "pad": "R611.2",
+   "net": "/Leistungspfad A/PA_S",
+   "layer": "F.Cu",
+   "at": [
+    57.1685,
+    97.85
+   ],
+   "to": [
+    55.9125,
+    96.594
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "D802.2",
+   "outside_mm": 0.3112,
+   "net": "Net-(D802-A)",
+   "layer": "F.Cu",
+   "at": [
+    138.55,
+    123.89
+   ],
+   "to": [
+    139.16,
+    123.28
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "R801.2",
+   "outside_mm": 0.565,
+   "net": "Net-(D802-A)",
+   "layer": "F.Cu",
+   "at": [
+    139.16,
+    123.28
+   ],
+   "to": [
+    140.12,
+    123.28
+   ]
+  },
+  {
+   "rule": "pad_exit_off_axis",
+   "pad": "R711.2",
+   "net": "/Leistungspfad B/PB_S",
+   "layer": "F.Cu",
+   "at": [
+    104.894,
+    96.594
+   ],
+   "to": [
+    102.9125,
+    96.594
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "R711.2",
+   "outside_mm": 0.4862,
+   "net": "/Leistungspfad B/PB_S",
+   "layer": "F.Cu",
+   "at": [
+    102.9125,
+    96.594
+   ],
+   "to": [
+    102.0062,
+    95.6877
+   ]
+  },
+  {
+   "rule": "pad_exit_off_axis",
+   "pad": "R711.2",
+   "net": "/Leistungspfad B/PB_S",
+   "layer": "F.Cu",
+   "at": [
+    102.9125,
+    96.594
+   ],
+   "to": [
+    102.0062,
+    95.6877
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "C1206.1",
+   "outside_mm": 0.12,
+   "net": "+3V3_LAN",
+   "layer": "F.Cu",
+   "at": [
+    212.935,
+    122.765
+   ],
+   "to": [
+    213.53,
+    122.765
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "U1201.8",
+   "outside_mm": 0.05,
+   "net": "+3V3_LAN",
+   "layer": "F.Cu",
+   "at": [
+    211.6125,
+    123.3
+   ],
+   "to": [
+    212.4,
+    123.3
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "D1202.1",
+   "outside_mm": 0.07,
+   "net": "/LAN/LAN_TX_N",
+   "layer": "F.Cu",
+   "at": [
+    218.0,
+    125.79
+   ],
+   "to": [
+    218.0,
+    126.06
+   ]
+  },
+  {
+   "rule": "pad_exit_off_axis",
+   "pad": "D1202.1",
+   "net": "/LAN/LAN_TX_N",
+   "layer": "F.Cu",
+   "at": [
+    218.0,
+    125.79
+   ],
+   "to": [
+    218.0,
+    126.06
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "C1212.1",
+   "outside_mm": 0.585,
+   "net": "/LAN/LAN_RCT",
+   "layer": "F.Cu",
+   "at": [
+    217.62,
+    117.76
+   ],
+   "to": [
+    217.62,
+    116.7
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "R1205.2",
+   "outside_mm": 0.507,
+   "net": "/LAN/LAN_RCT",
+   "layer": "F.Cu",
+   "at": [
+    216.72,
+    124.16
+   ],
+   "to": [
+    215.99,
+    123.43
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "R1204.2",
+   "outside_mm": 0.375,
+   "net": "/LAN/LAN_TX_P",
+   "layer": "F.Cu",
+   "at": [
+    217.1,
+    127.15
+   ],
+   "to": [
+    217.1,
+    127.925
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "D1201.2",
+   "outside_mm": 0.08,
+   "net": "/LAN/LAN_TX_P",
+   "layer": "F.Cu",
+   "at": [
+    218.0,
+    125.43
+   ],
+   "to": [
+    218.0,
+    125.15
+   ]
+  },
+  {
+   "rule": "pad_exit_off_axis",
+   "pad": "D1201.2",
+   "net": "/LAN/LAN_TX_P",
+   "layer": "F.Cu",
+   "at": [
+    218.0,
+    125.43
+   ],
+   "to": [
+    218.0,
+    125.15
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "D1203.1",
+   "outside_mm": 0.5233,
+   "net": "/LAN/LAN_RX_P",
+   "layer": "F.Cu",
+   "at": [
+    218.0,
+    120.96
+   ],
+   "to": [
+    218.57,
+    120.39
+   ]
+  },
+  {
+   "rule": "pad_exit_off_axis",
+   "pad": "D1203.1",
+   "net": "/LAN/LAN_RX_P",
+   "layer": "F.Cu",
+   "at": [
+    218.0,
+    120.96
+   ],
+   "to": [
+    218.57,
+    120.39
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "C1214.1",
+   "outside_mm": 0.125,
+   "net": "/LAN/LAN_RXC_P",
+   "layer": "F.Cu",
+   "at": [
+    215.075,
+    120.96
+   ],
+   "to": [
+    215.075,
+    120.36
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "C1214.1",
+   "outside_mm": 0.5387,
+   "net": "/LAN/LAN_RXC_P",
+   "layer": "F.Cu",
+   "at": [
+    214.3,
+    121.735
+   ],
+   "to": [
+    215.075,
+    120.96
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "R611.1",
+   "outside_mm": 0.4315,
+   "net": "/Leistungspfad A/PA_12V",
+   "layer": "F.Cu",
+   "at": [
+    52.9875,
+    96.594
+   ],
+   "to": [
+    51.9935,
+    96.594
+   ]
+  },
+  {
+   "rule": "pad_exit_off_axis",
+   "pad": "R611.1",
+   "net": "/Leistungspfad A/PA_12V",
+   "layer": "F.Cu",
+   "at": [
+    52.9875,
+    96.594
+   ],
+   "to": [
+    51.9935,
+    96.594
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "R611.1",
+   "outside_mm": 0.5728,
+   "net": "/Leistungspfad A/PA_12V",
+   "layer": "F.Cu",
+   "at": [
+    52.02,
+    95.6265
+   ],
+   "to": [
+    52.9875,
+    96.594
+   ]
+  },
+  {
+   "rule": "pad_exit_off_axis",
+   "pad": "R611.1",
+   "net": "/Leistungspfad A/PA_12V",
+   "layer": "F.Cu",
+   "at": [
+    52.02,
+    95.6265
+   ],
+   "to": [
+    52.9875,
+    96.594
+   ]
+  },
+  {
+   "rule": "pad_exit_off_axis",
+   "pad": "U1106.16",
+   "net": "/DRV_K801",
+   "layer": "F.Cu",
+   "at": [
+    137.75,
+    95.235
+   ],
+   "to": [
+    137.75,
+    96.505
+   ]
+  },
+  {
+   "rule": "pad_exit_off_axis",
+   "pad": "U1106.17",
+   "net": "/DRV_K801",
+   "layer": "F.Cu",
+   "at": [
+    137.75,
+    95.235
+   ],
+   "to": [
+    137.75,
+    96.505
+   ]
+  },
+  {
+   "rule": "pad_exit_off_axis",
+   "pad": "D803.1",
+   "net": "/DRV_K801",
+   "layer": "F.Cu",
+   "at": [
+    144.84,
+    120.2
+   ],
+   "to": [
+    141.85,
+    120.2
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "U1106.15",
+   "outside_mm": 0.46,
+   "net": "/DRV_K506",
+   "layer": "F.Cu",
+   "at": [
+    136.265,
+    93.965
+   ],
+   "to": [
+    137.75,
+    93.965
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "R711.1",
+   "outside_mm": 0.5728,
+   "net": "/Leistungspfad B/PB_12V",
+   "layer": "F.Cu",
+   "at": [
+    99.02,
+    95.6265
+   ],
+   "to": [
+    99.9875,
+    96.594
+   ]
+  },
+  {
+   "rule": "pad_exit_off_axis",
+   "pad": "R711.1",
+   "net": "/Leistungspfad B/PB_12V",
+   "layer": "F.Cu",
+   "at": [
+    99.02,
+    95.6265
+   ],
+   "to": [
+    99.9875,
+    96.594
+   ]
+  },
+  {
+   "rule": "short_pad_exit",
+   "pad": "R711.1",
+   "outside_mm": 0.4313,
+   "net": "/Leistungspfad B/PB_12V",
+   "layer": "F.Cu",
+   "at": [
+    98.9937,
+    96.594
+   ],
+   "to": [
+    99.9875,
+    96.594
+   ]
+  },
+  {
+   "rule": "pad_exit_off_axis",
+   "pad": "R711.1",
+   "net": "/Leistungspfad B/PB_12V",
+   "layer": "F.Cu",
+   "at": [
+    98.9937,
+    96.594
+   ],
+   "to": [
+    99.9875,
+    96.594
+   ]
+  },
+  {
+   "rule": "sparse_stitching",
+   "uncovered_points": 125,
+   "samples": 2604,
+   "pitch_mm": 5.0,
+   "examples": [
+    [
+     89.35,
+     51.85
+    ],
+    [
+     111.85,
+     54.35
+    ],
+    [
+     114.35,
+     54.35
+    ],
+    [
+     126.85,
+     54.35
+    ],
+    [
+     136.85,
+     54.35
+    ]
+   ]
+  }
+ ],
+ "stitching": {
+  "samples": 2604,
+  "uncovered": 125,
+  "examples": [
+   [
+    89.35,
+    51.85
+   ],
+   [
+    111.85,
+    54.35
+   ],
+   [
+    114.35,
+    54.35
+   ],
+   [
+    126.85,
+    54.35
+   ],
+   [
+    136.85,
+    54.35
+   ],
+   [
+    186.85,
+    56.85
+   ],
+   [
+    191.85,
+    56.85
+   ],
+   [
+    194.35,
+    56.85
+   ],
+   [
+    196.85,
+    56.85
+   ],
+   [
+    121.85,
+    59.35
+   ],
+   [
+    124.35,
+    59.35
+   ],
+   [
+    126.85,
+    59.35
+   ],
+   [
+    131.85,
+    59.35
+   ],
+   [
+    186.85,
+    59.35
+   ],
+   [
+    189.35,
+    59.35
+   ],
+   [
+    191.85,
+    59.35
+   ],
+   [
+    194.35,
+    59.35
+   ],
+   [
+    196.85,
+    59.35
+   ],
+   [
+    126.85,
+    61.85
+   ],
+   [
+    184.35,
+    61.85
+   ]
+  ],
+  "pitch_mm": 5.0
+ },
+ "new_tracks": 86,
+ "rules": {
+  "angle_tolerance_deg": 0.5,
+  "end_tolerance_mm": 0.005,
+  "min_segment_widths": 3.0,
+  "pad_exit_widths": 3.0,
+  "pad_axis_ratio": 1.3,
+  "detour_ratio": 1.5,
+  "highspeed_max_vias": 2,
+  "stitch_pitch_mm": 5.0,
+  "tuning_flat_ratio": 3.0
+ },
+ "pass": true,
+ "access_short_exempt": 0
+}

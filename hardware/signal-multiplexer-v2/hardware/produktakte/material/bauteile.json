@@ -1,54 +1,1410 @@
 {
  "stand": "2026-12-24",
- "schematic": ".tools\\layout-output\\review2\\mux-v2\\analysis\\ce-2026-12-24_012826\\schematic.json",
+ "verfahren": "Treffer zählen nur bei gleicher Teilenummer und gleichem Hersteller",
  "quellen": [
-  "digikey"
- ],
- "abgefragt": [
   "digikey",
-  "lcsc",
-  "mouser"
+  "mouser",
+  "Datenblatt des Herstellers"
  ],
- "abfragen": {
-  "digikey": {
-   "antworten": 55,
-   "kein_treffer": 40,
-   "fehler": 1,
-   "meldungen": [
-    "No results for 'X322525MOB4SI'",
-    "No results for '0603WAF499JT5E'",
-    "No results for '0603B682K500NT'",
-    "No results for '0603WAF1002T5E'",
-    "No results for '0603WAF3300T5E'"
-   ]
-  },
-  "mouser": {
-   "antworten": 0,
-   "kein_treffer": 0,
-   "fehler": 96,
-   "meldungen": [
-    "[Mouser] API error: Invalid unique identifier."
-   ]
-  },
-  "lcsc": {
-   "antworten": 0,
-   "kein_treffer": 0,
-   "fehler": 96,
-   "meldungen": [
-    "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scripts\\\\search_lcsc.py', 'C14663', '--details', '--json']' timed out after 60 seconds",
-    "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scripts\\\\search_lcsc.py', 'C1647', '--details', '--json']' timed out after 60 seconds",
-    "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scripts\\\\search_lcsc.py', 'C9006', '--details', '--json']' timed out after 60 seconds",
-    "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scripts\\\\search_lcsc.py', 'C23185', '--details', '--json']' timed out after 60 seconds",
-    "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scripts\\\\search_lcsc.py', 'C96446', '--details', '--json']' timed out after 60 seconds"
-   ]
-  }
+ "zahlen": {
+  "unbekannt": 14,
+  "laut Datenblatt": 18,
+  "konform (Ausnahme)": 27,
+  "konform": 41
  },
  "positionen": [
   {
+   "mpn": "0603B103K500NT",
+   "hersteller": "FH Guangdong Fenghua Advanced Tech",
+   "lcsc": "C57112",
+   "refs": [
+    "C1204",
+    "C1212",
+    "C1008",
+    "C1009",
+    "C102",
+    "C402",
+    "C302",
+    "C202"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603B682K500NT",
+   "hersteller": "FH Guangdong Fenghua Advanced Tech",
+   "lcsc": "C1631",
+   "refs": [
+    "C1213",
+    "C1214"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "1206B102K202NT",
+   "hersteller": "FH Guangdong Fenghua Advanced Tech",
+   "lcsc": "C9196",
+   "refs": [
+    "C1215"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "1206B222K202NT",
+   "hersteller": "FH Guangdong Fenghua Advanced Tech",
+   "lcsc": "C41018",
+   "refs": [
+    "C905"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "1N4148W",
+   "hersteller": "ST Semtech",
+   "lcsc": "C81598",
+   "refs": [
+    "D710",
+    "D713",
+    "D711",
+    "D709",
+    "D803",
+    "D609",
+    "D613",
+    "D610",
+    "D611"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "B0512S-1WR3",
+   "hersteller": "EVISUN",
+   "lcsc": "C7465188",
+   "refs": [
+    "U702",
+    "U602"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "HR911105A",
+   "hersteller": "HANRUN Zhongshan HanRun Elec",
+   "lcsc": "C12074",
+   "refs": [
+    "J1201"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "RVT50V100M6X8",
+   "hersteller": "jieerrui",
+   "lcsc": "C47023117",
+   "refs": [
+    "C902"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "TS-1187A-B-A-B",
+   "hersteller": "XKB Connection",
+   "lcsc": "C318884",
+   "refs": [
+    "SW1001"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "WJ500V-5.08-04P-14-00A",
+   "hersteller": "Ningbo Kangnex Elec",
+   "lcsc": "C42377749",
+   "refs": [
+    "J501"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "WJ500V-5.08-2P",
+   "hersteller": "Ningbo Kangnex Elec",
+   "lcsc": "C8465",
+   "refs": [
+    "J901",
+    "J902",
+    "J502",
+    "J702",
+    "J602"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "XH-4A",
+   "hersteller": "BOOMELE Boom Precision Elec",
+   "lcsc": "C37815",
+   "refs": [
+    "J103",
+    "J403",
+    "J303",
+    "J203"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "XT30UPB-F30.G.Y",
+   "hersteller": "Changzhou Amass Elec",
+   "lcsc": "C108769",
+   "refs": [
+    "J703",
+    "J603"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "ZX-PM2.54-1-20PY",
+   "hersteller": "Megastar",
+   "lcsc": "C7499336",
+   "refs": [
+    "J1002",
+    "J1001"
+   ],
+   "distributor": {},
+   "datenblatt": null,
+   "RoHS": "unbekannt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "24E1630A",
+   "hersteller": "Shenzhen lanson Elec",
+   "lcsc": "C182978",
+   "refs": [
+    "F601"
+   ],
+   "distributor": {},
+   "datenblatt": "24E RoHS Compliant",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "BWSMA-KWE-Z001",
+   "hersteller": "BAT WIRELESS",
+   "lcsc": "C496551",
+   "refs": [
+    "J503",
+    "J102",
+    "J101",
+    "J402",
+    "J401",
+    "J301",
+    "J302",
+    "J202",
+    "J201"
+   ],
+   "distributor": {},
+   "datenblatt": "RoHS & REACH",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "BZT52C15",
+   "hersteller": "MDD Microdiode Semiconductor",
+   "lcsc": "C173427",
+   "refs": [
+    "D706",
+    "D712",
+    "D705",
+    "D612",
+    "D605",
+    "D606"
+   ],
+   "distributor": {},
+   "datenblatt": "RoHS-Zeichen",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "ERG50V1000M13X25",
+   "hersteller": "jieerrui",
+   "lcsc": "C47344169",
+   "refs": [
+    "C701",
+    "C601"
+   ],
+   "distributor": {},
+   "datenblatt": "Compliant with RoHS standards",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "ES1JW",
+   "hersteller": "hongjiacheng",
+   "lcsc": "C18199137",
+   "refs": [
+    "D502",
+    "D504",
+    "D503",
+    "D501"
+   ],
+   "distributor": {},
+   "datenblatt": "RoHS-compliant",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "FXL0630-100-M",
+   "hersteller": "cjiang Changjiang Microelectronics Tech",
+   "lcsc": "C167223",
+   "refs": [
+    "L901"
+   ],
+   "distributor": {},
+   "datenblatt": "RoHS compliance",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "HF2150-1A-5DE",
+   "hersteller": "HF Xiamen Hongfa Electroacoustic",
+   "lcsc": "C87365",
+   "refs": [
+    "K801"
+   ],
+   "distributor": {},
+   "datenblatt": "Umweltgerecht, RoHS-konform (S. 1). Kontakt AgCdO, enthält Cadmium",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "JFC2410-1200TS",
+   "hersteller": "Shenzhen JDT Fuse",
+   "lcsc": "C136382",
+   "refs": [
+    "F901"
+   ],
+   "distributor": {},
+   "datenblatt": "RoHS compliant, Ausnahme für Blei",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "JK-nSMD050-30",
+   "hersteller": "Jinrui Electronic Materials Co",
+   "lcsc": "C720075",
+   "refs": [
+    "F902"
+   ],
+   "distributor": {},
+   "datenblatt": "RoHS-Zeichen",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "KT-0603R",
+   "hersteller": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "refs": [
+    "D905",
+    "D707",
+    "D708",
+    "D1002",
+    "D802",
+    "D607",
+    "D608"
+   ],
+   "distributor": {},
+   "datenblatt": "Meet ROHS",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "RE2512F3R010",
+   "hersteller": "jieerrui",
+   "lcsc": "C46961753",
+   "refs": [
+    "R703",
+    "R603"
+   ],
+   "distributor": {},
+   "datenblatt": "RoHS REACH certification",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "RVT1A471M0607",
+   "hersteller": "ROQANG",
+   "lcsc": "C335982",
+   "refs": [
+    "C906"
+   ],
+   "distributor": {},
+   "datenblatt": "erfüllt RoHS (chinesisch)",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "SMCJ12A",
+   "hersteller": "hongjiacheng",
+   "lcsc": "C42371539",
+   "refs": [
+    "D505"
+   ],
+   "distributor": {},
+   "datenblatt": "Halogen free and RoHS compliant",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "SMCJ33A",
+   "hersteller": "Shandong Jingdao Microelectronics",
+   "lcsc": "C438109",
+   "refs": [
+    "D701",
+    "D702",
+    "D801",
+    "D602",
+    "D601"
+   ],
+   "distributor": {},
+   "datenblatt": "Halogen free and RoHS compliant",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "URB2405YMD-20WR3",
+   "hersteller": "DEXU Electronics",
+   "lcsc": "C7461411",
+   "refs": [
+    "U901"
+   ],
+   "distributor": {},
+   "datenblatt": "RoHS-Zeichen",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "X322525MOB4SI",
+   "hersteller": "YXC Crystal Oscillators",
+   "lcsc": "C9006",
+   "refs": [
+    "Y1201"
+   ],
+   "distributor": {},
+   "datenblatt": "RoHS-Zeichen",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "XT60PB-F.G.Y",
+   "hersteller": "Changzhou Amass Elec",
+   "lcsc": "C19268038",
+   "refs": [
+    "J802"
+   ],
+   "distributor": {},
+   "datenblatt": "CE, RoHS 2.0",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "XT60PW-M",
+   "hersteller": "Changzhou Amass Elec",
+   "lcsc": "C98732",
+   "refs": [
+    "J801"
+   ],
+   "distributor": {},
+   "datenblatt": "RoHS2.0, Reach (S. 2)",
+   "RoHS": "laut Datenblatt",
+   "REACH": "unbekannt",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
+  },
+  {
+   "mpn": "045202.5MRL",
+   "hersteller": "Littelfuse",
+   "lcsc": "C178986",
+   "refs": [
+    "F701"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Littelfuse Inc.",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "045202.5MRL"
+    },
+    "mouser": {
+     "hersteller": "Littelfuse",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "045202.5MRL"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "0603WAF1000T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C22775",
+   "refs": [
+    "R104",
+    "R105",
+    "R404",
+    "R405",
+    "R305",
+    "R304",
+    "R205",
+    "R204"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "0603WAF1000T5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1001T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C21190",
+   "refs": [
+    "R901",
+    "R512",
+    "R501",
+    "R513",
+    "R718",
+    "R710",
+    "R717",
+    "R709",
+    "R1001",
+    "R1014",
+    "R1015",
+    "R107",
+    "R407",
+    "R307",
+    "R801",
+    "R207",
+    "R609",
+    "R618",
+    "R610",
+    "R617"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "0603WAF1001T5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1002T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C25804",
+   "refs": [
+    "R1210",
+    "R510",
+    "R509",
+    "R713",
+    "R1022",
+    "R1021",
+    "R1020",
+    "R1010",
+    "R1017",
+    "R1009",
+    "R1016",
+    "R1012",
+    "R108",
+    "R408",
+    "R308",
+    "R802",
+    "R208",
+    "R613"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "0603WAF1002T5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1003T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C25803",
+   "refs": [
+    "R502",
+    "R508",
+    "R719",
+    "R619"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "0603WAF1003T5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1004T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C22935",
+   "refs": [
+    "R1201"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "0603WAF1004T5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF100JT5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C22859",
+   "refs": [
+    "R1207",
+    "R515"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "0603WAF100JT5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1200T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C22787",
+   "refs": [
+    "R102",
+    "R402",
+    "R302",
+    "R202"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "0603WAF1200T5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1202T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C22790",
+   "refs": [
+    "R511"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "0603WAF1202T5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1242T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C22865",
+   "refs": [
+    "R1202"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "0603WAF1242T5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF1802T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C25810",
+   "refs": [
+    "R714",
+    "R1011",
+    "R614"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "0603WAF1802T5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF2000T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C8218",
+   "refs": [
+    "R1013"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "0603WAF2000T5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF2201T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C4190",
+   "refs": [
+    "R716",
+    "R616"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "0603WAF2201T5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF2701T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C13167",
+   "refs": [
+    "R505",
+    "R503"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "0603WAF2701T5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF3000T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C23025",
+   "refs": [
+    "R506",
+    "R504"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "0603WAF3000T5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF3300T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C23138",
+   "refs": [
+    "R1209",
+    "R1208"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "0603WAF3300T5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF3301T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C22978",
+   "refs": [
+    "R902"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "0603WAF3301T5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF330JT5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C23140",
+   "refs": [
+    "R1008",
+    "R1007",
+    "R1006"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "0603WAF330JT5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF4701T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C23162",
+   "refs": [
+    "R903",
+    "R514",
+    "R1019",
+    "R1005",
+    "R1003",
+    "R1002",
+    "R1004",
+    "R106",
+    "R406",
+    "R306",
+    "R206"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "0603WAF4701T5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF499JT5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C23185",
+   "refs": [
+    "R1205",
+    "R1203",
+    "R1206",
+    "R1204",
+    "R507",
+    "R704",
+    "R101",
+    "R401",
+    "R301",
+    "R201",
+    "R604"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "0603WAF499JT5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF5601T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C23189",
+   "refs": [
+    "R715",
+    "R615"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "0603WAF5601T5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0603WAF6800T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C23228",
+   "refs": [
+    "R712",
+    "R612"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "0603WAF6800T5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "1206W4F2401T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C17949",
+   "refs": [
+    "R702",
+    "R701",
+    "R601",
+    "R602"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "1206W4F2401T5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "1210W2F1201T5E",
+   "hersteller": "UNI ROYAL Uniroyal Elec",
+   "lcsc": "C474217",
+   "refs": [
+    "R711",
+    "R611"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Royalohm",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "1210W2F1201T5E"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "IRFS7537TRLPBF",
+   "hersteller": "Infineon Technologies",
+   "lcsc": "C538034",
+   "refs": [
+    "Q701",
+    "Q601"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Infineon Technologies",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "IRFS7537TRLPBF"
+    },
+    "mouser": {
+     "hersteller": "Infineon Technologies",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "IRFS7537TRLPBF"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "RC1206FR-0722KL",
+   "hersteller": "YAGEO",
+   "lcsc": "C114942",
+   "refs": [
+    "R103",
+    "R403",
+    "R303",
+    "R203"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "YAGEO",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "RC1206FR-0722KL"
+    },
+    "mouser": {
+     "hersteller": "YAGEO",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "RC1206FR-0722KL"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "RT1206BRD0710RL",
+   "hersteller": "YAGEO",
+   "lcsc": "C309661",
+   "refs": [
+    "R705",
+    "R707",
+    "R708",
+    "R706",
+    "R605",
+    "R608",
+    "R606",
+    "R607"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "YAGEO",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "RT1206BRD0710RL"
+    },
+    "mouser": {
+     "hersteller": "YAGEO",
+     "raw": "RoHS Compliant By Exemption",
+     "rohs": "konform (Ausnahme)",
+     "reach": null,
+     "match": "RT1206BRD0710RL"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform (Ausnahme)",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "0452012.MRL",
+   "hersteller": "Littelfuse",
+   "lcsc": "C151123",
+   "refs": [
+    "F801"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Littelfuse Inc.",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "0452012.MRL"
+    },
+    "mouser": {
+     "hersteller": "Littelfuse",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null,
+     "match": "0452012.MRL"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "74AHCT125S14-13",
+   "hersteller": "Diodes Incorporated",
+   "lcsc": "C842299",
+   "refs": [
+    "U1002",
+    "U1002",
+    "U1002",
+    "U1002",
+    "U1002"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Diodes Incorporated",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "74AHCT125S14-13"
+    },
+    "mouser": {
+     "hersteller": "Diodes Incorporated",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null,
+     "match": "74AHCT125S14-13"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "74HC74D,653",
+   "hersteller": "Nexperia",
+   "lcsc": "C27597",
+   "refs": [
+    "U1005",
+    "U1006",
+    "U1005",
+    "U1005",
+    "U1006",
+    "U1006"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Nexperia USA Inc.",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "74HC74D,653"
+    },
+    "mouser": {
+     "hersteller": "Nexperia",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null,
+     "match": "74HC74D,653"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "AO3400A",
+   "hersteller": "Alpha Omega Semicon",
+   "lcsc": "C20917",
+   "refs": [
+    "Q702",
+    "Q1002",
+    "Q1001",
+    "Q602"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Alpha & Omega Semiconductor Inc.",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "AO3400A"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "BAT54S",
+   "hersteller": "MDD Microdiode Semiconductor",
+   "lcsc": "C408389",
+   "refs": [
+    "D101",
+    "D401",
+    "D301",
+    "D201"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "MDD",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "BAT54S"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "BAV199LT1G",
+   "hersteller": "onsemi",
+   "lcsc": "C145516",
+   "refs": [
+    "D102",
+    "D402",
+    "D302",
+    "D202"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "onsemi",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "BAV199LT1G"
+    },
+    "mouser": {
+     "hersteller": "onsemi",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null,
+     "match": "BAV199LT1G"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "BAV99,215",
+   "hersteller": "Nexperia",
+   "lcsc": "C2500",
+   "refs": [
+    "D506"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Nexperia USA Inc.",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "BAV99,215"
+    },
+    "mouser": {
+     "hersteller": "Nexperia",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null,
+     "match": "BAV99,215"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "BSP149H6327",
+   "hersteller": "Infineon Technologies",
+   "lcsc": "C534558",
+   "refs": [
+    "Q102",
+    "Q101",
+    "Q401",
+    "Q402",
+    "Q302",
+    "Q301",
+    "Q202",
+    "Q201"
+   ],
+   "distributor": {
+    "mouser": {
+     "hersteller": "Infineon Technologies",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null,
+     "match": "BSP149 H6327"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "unbekannt",
+   "Material_Risiko": "niedrig"
+  },
+  {
    "mpn": "CC0603KRX7R9BB104",
-   "manufacturer": "",
+   "hersteller": "YAGEO",
    "lcsc": "C14663",
-   "category": "capacitor",
    "refs": [
     "C1207",
     "C1208",
@@ -89,138 +1445,61 @@
     "C201",
     "C603"
    ],
-   "sources": {
+   "distributor": {
     "digikey": {
+     "hersteller": "YAGEO",
+     "raw": "ROHS3 Compliant",
      "rohs": "konform",
      "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "CC0603KRX7R9BB104",
-     "match_quality": "exakt"
+     "match": "CC0603KRX7R9BB104"
     },
     "mouser": {
-     "rohs": "unbekannt",
+     "hersteller": "YAGEO",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
      "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
+     "match": "CC0603KRX7R9BB104"
     }
    },
+   "datenblatt": null,
    "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
    "REACH": "REACH Unaffected",
    "Material_Risiko": "niedrig"
   },
   {
-   "mpn": "CL10C180JB8NNNC",
-   "manufacturer": "",
-   "lcsc": "C1647",
-   "category": "capacitor",
+   "mpn": "CL10A105KB8NNNC",
+   "hersteller": "Samsung Electro Mechanics",
+   "lcsc": "C15849",
    "refs": [
-    "C1202",
-    "C1201"
+    "C506",
+    "C1010",
+    "C1011"
    ],
-   "sources": {
+   "distributor": {
     "digikey": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "ROHS3 Compliant",
      "rohs": "konform",
      "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "CL10C180JB8NNNC",
-     "match_quality": "exakt"
+     "match": "CL10A105KB8NNNC"
     },
     "mouser": {
-     "rohs": "unbekannt",
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
      "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
+     "match": "CL10A105KB8NNNC"
     }
    },
+   "datenblatt": null,
    "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
    "REACH": "REACH Unaffected",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "X322525MOB4SI",
-   "manufacturer": "",
-   "lcsc": "C9006",
-   "category": "crystal",
-   "refs": [
-    "Y1201"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "0603WAF499JT5E",
-   "manufacturer": "",
-   "lcsc": "C23185",
-   "category": "resistor",
-   "refs": [
-    "R1205",
-    "R1203",
-    "R1206",
-    "R1204",
-    "R507",
-    "R704",
-    "R101",
-    "R401",
-    "R301",
-    "R201",
-    "R604"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
    "Material_Risiko": "niedrig"
   },
   {
    "mpn": "CL10A106MA8NRNC",
-   "manufacturer": "",
+   "hersteller": "Samsung Electro Mechanics",
    "lcsc": "C96446",
-   "category": "capacitor",
    "refs": [
     "C1210",
     "C1217",
@@ -228,696 +1507,147 @@
     "C509",
     "C507"
    ],
-   "sources": {
+   "distributor": {
     "digikey": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "ROHS3 Compliant",
      "rohs": "konform",
      "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "CL10A106MA8NRNC",
-     "match_quality": "exakt"
+     "match": "CL10A106MA8NRNC"
     },
     "mouser": {
-     "rohs": "unbekannt",
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
      "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
+     "match": "CL10A106MA8NRNC"
     }
    },
+   "datenblatt": null,
    "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
    "REACH": "REACH Unaffected",
    "Material_Risiko": "niedrig"
   },
   {
    "mpn": "CL10A475KO8NNNC",
-   "manufacturer": "",
+   "hersteller": "Samsung Electro Mechanics",
    "lcsc": "C19666",
-   "category": "capacitor",
    "refs": [
     "C1203",
     "C704",
     "C604"
    ],
-   "sources": {
+   "distributor": {
     "digikey": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "ROHS3 Compliant",
      "rohs": "konform",
      "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "CL10A475KO8NNNC",
-     "match_quality": "exakt"
+     "match": "CL10A475KO8NNNC"
     },
     "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Unaffected",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "0603B682K500NT",
-   "manufacturer": "",
-   "lcsc": "C1631",
-   "category": "capacitor",
-   "refs": [
-    "C1213",
-    "C1214"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "0603WAF1002T5E",
-   "manufacturer": "",
-   "lcsc": "C25804",
-   "category": "resistor",
-   "refs": [
-    "R1210",
-    "R510",
-    "R509",
-    "R713",
-    "R1022",
-    "R1021",
-    "R1020",
-    "R1010",
-    "R1017",
-    "R1009",
-    "R1016",
-    "R1012",
-    "R108",
-    "R408",
-    "R308",
-    "R802",
-    "R208",
-    "R613"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "1206B102K202NT",
-   "manufacturer": "",
-   "lcsc": "C9196",
-   "category": "capacitor",
-   "refs": [
-    "C1215"
-   ],
-   "sources": {
-    "digikey": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "RoHS Compliant",
      "rohs": "konform",
-     "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "1206B102K202NT",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
      "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
+     "match": "CL10A475KO8NNNC"
     }
    },
+   "datenblatt": null,
    "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
    "REACH": "REACH Unaffected",
    "Material_Risiko": "niedrig"
   },
   {
    "mpn": "CL10B223KB8NNNC",
-   "manufacturer": "",
+   "hersteller": "Samsung Electro Mechanics",
    "lcsc": "C21122",
-   "category": "capacitor",
    "refs": [
     "C1211"
    ],
-   "sources": {
+   "distributor": {
     "digikey": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "ROHS3 Compliant",
      "rohs": "konform",
      "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "CL10B223KB8NNNC",
-     "match_quality": "exakt"
+     "match": "CL10B223KB8NNNC"
     },
     "mouser": {
-     "rohs": "unbekannt",
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
      "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
+     "match": "CL10B223KB8NNNC"
     }
    },
+   "datenblatt": null,
    "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
    "REACH": "REACH Unaffected",
    "Material_Risiko": "niedrig"
   },
   {
-   "mpn": "W5500",
-   "manufacturer": "",
-   "lcsc": "C32843",
-   "category": "ic",
+   "mpn": "CL10C180JB8NNNC",
+   "hersteller": "Samsung Electro Mechanics",
+   "lcsc": "C1647",
    "refs": [
-    "U1201"
+    "C1202",
+    "C1201"
    ],
-   "sources": {
+   "distributor": {
     "digikey": {
-     "rohs": "unbekannt",
-     "reach": null,
+     "hersteller": "Samsung Electro-Mechanics",
      "raw": "ROHS3 Compliant",
-     "match": "C4AQLBW5500A3JK",
-     "match_quality": "abweichend"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "HR911105A",
-   "manufacturer": "",
-   "lcsc": "C12074",
-   "category": "connector",
-   "refs": [
-    "J1201"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "ROHS3 Compliant",
-     "match": "DFR0125",
-     "match_quality": "abweichend"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
-  },
-  {
-   "mpn": "0603WAF3300T5E",
-   "manufacturer": "",
-   "lcsc": "C23138",
-   "category": "resistor",
-   "refs": [
-    "R1209",
-    "R1208"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "0603WAF100JT5E",
-   "manufacturer": "",
-   "lcsc": "C22859",
-   "category": "resistor",
-   "refs": [
-    "R1207",
-    "R515"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "0603WAF1242T5E",
-   "manufacturer": "",
-   "lcsc": "C22865",
-   "category": "resistor",
-   "refs": [
-    "R1202"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "GZ1608D601TF",
-   "manufacturer": "",
-   "lcsc": "C1002",
-   "category": "ferrite_bead",
-   "refs": [
-    "FB1201",
-    "FB501"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Unknown",
-     "raw": "ROHS3 Compliant",
-     "match": "GZ1608D601TF",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Unknown",
-   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
-  },
-  {
-   "mpn": "0603B103K500NT",
-   "manufacturer": "",
-   "lcsc": "C57112",
-   "category": "capacitor",
-   "refs": [
-    "C1204",
-    "C1212",
-    "C1008",
-    "C1009",
-    "C102",
-    "C402",
-    "C302",
-    "C202"
-   ],
-   "sources": {
-    "digikey": {
      "rohs": "konform",
      "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "0603B103K500NT",
-     "match_quality": "exakt"
+     "match": "CL10C180JB8NNNC"
     },
     "mouser": {
-     "rohs": "unbekannt",
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
      "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
+     "match": "CL10C180JB8NNNC"
     }
    },
+   "datenblatt": null,
    "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
    "REACH": "REACH Unaffected",
    "Material_Risiko": "niedrig"
   },
   {
-   "mpn": "0603WAF1004T5E",
-   "manufacturer": "",
-   "lcsc": "C22935",
-   "category": "resistor",
+   "mpn": "CL10C220JB8NNNC",
+   "hersteller": "Samsung Electro Mechanics",
+   "lcsc": "C1653",
    "refs": [
-    "R1201"
+    "C504",
+    "C502"
    ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "1206B222K202NT",
-   "manufacturer": "",
-   "lcsc": "C41018",
-   "category": "capacitor",
-   "refs": [
-    "C905"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "CL31A106KBHNNNE",
-   "manufacturer": "",
-   "lcsc": "C13585",
-   "category": "capacitor",
-   "refs": [
-    "C901",
-    "C903"
-   ],
-   "sources": {
+   "distributor": {
     "digikey": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "ROHS3 Compliant",
      "rohs": "konform",
      "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "CL31A106KBHNNNE",
-     "match_quality": "exakt"
+     "match": "CL10C220JB8NNNC"
     },
     "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Unaffected",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "0603WAF4701T5E",
-   "manufacturer": "",
-   "lcsc": "C23162",
-   "category": "resistor",
-   "refs": [
-    "R903",
-    "R514",
-    "R1019",
-    "R1005",
-    "R1003",
-    "R1002",
-    "R1004",
-    "R106",
-    "R406",
-    "R306",
-    "R206"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "JK-nSMD050-30",
-   "manufacturer": "",
-   "lcsc": "C720075",
-   "category": "fuse",
-   "refs": [
-    "F902"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
-  },
-  {
-   "mpn": "WJ500V-5.08-2P",
-   "manufacturer": "",
-   "lcsc": "C8465",
-   "category": "connector",
-   "refs": [
-    "J901",
-    "J902",
-    "J502",
-    "J702",
-    "J602"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
-  },
-  {
-   "mpn": "EEEFT1H331AP",
-   "manufacturer": "",
-   "lcsc": "C178596",
-   "category": "capacitor",
-   "refs": [
-    "C904"
-   ],
-   "sources": {
-    "digikey": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "RoHS Compliant",
      "rohs": "konform",
-     "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "EEE-FT1H331AP",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
      "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
+     "match": "CL10C220JB8NNNC"
     }
    },
+   "datenblatt": null,
    "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
    "REACH": "REACH Unaffected",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "0603WAF3301T5E",
-   "manufacturer": "",
-   "lcsc": "C22978",
-   "category": "resistor",
-   "refs": [
-    "R902"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
    "Material_Risiko": "niedrig"
   },
   {
    "mpn": "CL21A226MAQNNNE",
-   "manufacturer": "",
+   "hersteller": "Samsung Electro Mechanics",
    "lcsc": "C45783",
-   "category": "capacitor",
    "refs": [
     "C909",
     "C907",
@@ -926,502 +1656,178 @@
     "C1107",
     "C1001"
    ],
-   "sources": {
+   "distributor": {
     "digikey": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "ROHS3 Compliant",
      "rohs": "konform",
      "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "CL21A226MAQNNNE",
-     "match_quality": "exakt"
+     "match": "CL21A226MAQNNNE"
     },
     "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Unaffected",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "0603WAF1001T5E",
-   "manufacturer": "",
-   "lcsc": "C21190",
-   "category": "resistor",
-   "refs": [
-    "R901",
-    "R512",
-    "R501",
-    "R513",
-    "R718",
-    "R710",
-    "R717",
-    "R709",
-    "R1001",
-    "R1014",
-    "R1015",
-    "R107",
-    "R407",
-    "R307",
-    "R801",
-    "R207",
-    "R609",
-    "R618",
-    "R610",
-    "R617"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "SS54",
-   "manufacturer": "",
-   "lcsc": "C22452",
-   "category": "diode",
-   "refs": [
-    "D901"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "ROHS3 Compliant",
-     "match": "SS541AT",
-     "match_quality": "abweichend"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "SS34",
-   "manufacturer": "",
-   "lcsc": "C8678",
-   "category": "diode",
-   "refs": [
-    "D904",
-    "D1001"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "ROHS3 Compliant",
-     "match": "SS34LW",
-     "match_quality": "abweichend"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "SMBJ28A",
-   "manufacturer": "",
-   "lcsc": "C113997",
-   "category": "diode",
-   "refs": [
-    "D902"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "ROHS3 Compliant",
-     "match": "SMBJ28A-13-F",
-     "match_quality": "abweichend"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "FXL0630-100-M",
-   "manufacturer": "",
-   "lcsc": "C167223",
-   "category": "inductor",
-   "refs": [
-    "L901"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
-  },
-  {
-   "mpn": "RVT1A471M0607",
-   "manufacturer": "",
-   "lcsc": "C335982",
-   "category": "capacitor",
-   "refs": [
-    "C906"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "RVT50V100M6X8",
-   "manufacturer": "",
-   "lcsc": "C47023117",
-   "category": "capacitor",
-   "refs": [
-    "C902"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "JFC2410-1200TS",
-   "manufacturer": "",
-   "lcsc": "C136382",
-   "category": "fuse",
-   "refs": [
-    "F901"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
-  },
-  {
-   "mpn": "URB2405YMD-20WR3",
-   "manufacturer": "",
-   "lcsc": "C7461411",
-   "category": "ic",
-   "refs": [
-    "U901"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Unaffected",
+     "hersteller": "Samsung Electro-Mechanics",
      "raw": "RoHS Compliant",
-     "match": "URB2405YMD-20WR3",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
+     "rohs": "konform",
      "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
+     "match": "CL21A226MAQNNNE"
     }
    },
+   "datenblatt": null,
    "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
    "REACH": "REACH Unaffected",
    "Material_Risiko": "niedrig"
   },
   {
-   "mpn": "SMAJ5.0A",
-   "manufacturer": "",
-   "lcsc": "C113952",
-   "category": "diode",
+   "mpn": "CL21B104KCFNNNE",
+   "hersteller": "Samsung Electro Mechanics",
+   "lcsc": "C28233",
    "refs": [
-    "D903"
+    "C501",
+    "C702",
+    "C602"
    ],
-   "sources": {
+   "distributor": {
     "digikey": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "ROHS3 Compliant",
      "rohs": "konform",
      "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "SMAJ5.0A",
-     "match_quality": "exakt"
+     "match": "CL21B104KCFNNNE"
     },
     "mouser": {
-     "rohs": "unbekannt",
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
      "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
+     "match": "CL21B104KCFNNNE"
     }
    },
+   "datenblatt": null,
    "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
    "REACH": "REACH Unaffected",
    "Material_Risiko": "niedrig"
   },
   {
-   "mpn": "KT-0603R",
-   "manufacturer": "",
-   "lcsc": "C2286",
-   "category": "led",
+   "mpn": "CL21B225KAFNNNE",
+   "hersteller": "Samsung Electro Mechanics",
+   "lcsc": "C19110",
    "refs": [
-    "D905",
-    "D707",
-    "D708",
-    "D1002",
-    "D802",
-    "D607",
-    "D608"
+    "C705",
+    "C605"
    ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "0603WAF1003T5E",
-   "manufacturer": "",
-   "lcsc": "C25803",
-   "category": "resistor",
-   "refs": [
-    "R502",
-    "R508",
-    "R719",
-    "R619"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "BAV99,215",
-   "manufacturer": "",
-   "lcsc": "C2500",
-   "category": "diode",
-   "refs": [
-    "D506"
-   ],
-   "sources": {
+   "distributor": {
     "digikey": {
-     "rohs": "unbekannt",
-     "reach": null,
+     "hersteller": "Samsung Electro-Mechanics",
      "raw": "ROHS3 Compliant",
-     "match": "BAV99",
-     "match_quality": "abweichend"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "CL10A105KB8NNNC",
-   "manufacturer": "",
-   "lcsc": "C15849",
-   "category": "capacitor",
-   "refs": [
-    "C506",
-    "C1010",
-    "C1011"
-   ],
-   "sources": {
-    "digikey": {
      "rohs": "konform",
      "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "CL10A105KB8NNNC",
-     "match_quality": "exakt"
+     "match": "CL21B225KAFNNNE"
     },
     "mouser": {
-     "rohs": "unbekannt",
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
      "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
+     "match": "CL21B225KAFNNNE"
     }
    },
+   "datenblatt": null,
    "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
    "REACH": "REACH Unaffected",
    "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "CL31A106KBHNNNE",
+   "hersteller": "Samsung Electro Mechanics",
+   "lcsc": "C13585",
+   "refs": [
+    "C901",
+    "C903"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "CL31A106KBHNNNE"
+    },
+    "mouser": {
+     "hersteller": "Samsung Electro-Mechanics",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null,
+     "match": "CL31A106KBHNNNE"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "EEEFT1H331AP",
+   "hersteller": "PANASONIC",
+   "lcsc": "C178596",
+   "refs": [
+    "C904"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Panasonic Industry",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "EEE-FT1H331AP"
+    },
+    "mouser": {
+     "hersteller": "Panasonic Industry",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null,
+     "match": "EEE-FT1H331AP"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "G5LE-14 DC5",
+   "hersteller": "Omron Electronics",
+   "lcsc": "C116963",
+   "refs": [
+    "K701",
+    "K702",
+    "K602",
+    "K601"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Aratas (Formerly Omron Components)",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "G5LE-14 DC5"
+    },
+    "mouser": {
+     "hersteller": "Aratas",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null,
+     "match": "G5LE-14-DC5"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
   },
   {
    "mpn": "G6K-2F-Y-TR DC5",
-   "manufacturer": "",
+   "hersteller": "Omron Electronics",
    "lcsc": "C47190",
-   "category": "relay",
    "refs": [
     "K505",
     "K504",
@@ -1452,207 +1858,347 @@
     "K201",
     "K203"
    ],
-   "sources": {
+   "distributor": {
     "digikey": {
+     "hersteller": "Aratas (Formerly Omron Components)",
+     "raw": "ROHS3 Compliant",
      "rohs": "konform",
      "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "G6K-2F-Y-TR DC5",
-     "match_quality": "exakt"
+     "match": "G6K-2F-Y-TR DC5"
     },
     "mouser": {
-     "rohs": "unbekannt",
+     "hersteller": "Aratas",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
      "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
+     "match": "G6K-2F-Y-TR DC5"
     }
    },
+   "datenblatt": null,
    "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
    "REACH": "REACH Unaffected",
    "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
   },
   {
-   "mpn": "CL10C220JB8NNNC",
-   "manufacturer": "",
-   "lcsc": "C1653",
-   "category": "capacitor",
+   "mpn": "GZ1608D601TF",
+   "hersteller": "Sunlord",
+   "lcsc": "C1002",
    "refs": [
-    "C504",
-    "C502"
+    "FB1201",
+    "FB501"
    ],
-   "sources": {
+   "distributor": {
     "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Unaffected",
+     "hersteller": "Shenzhen Sunlord Electronics Co., Ltd.",
      "raw": "ROHS3 Compliant",
-     "match": "CL10C220JB8NNNC",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
+     "rohs": "konform",
+     "reach": "REACH Unknown",
+     "match": "GZ1608D601TF"
     }
    },
+   "datenblatt": null,
    "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
+   "REACH": "REACH Unknown",
+   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
+  },
+  {
+   "mpn": "INA240A1PWR",
+   "hersteller": "Texas Instruments",
+   "lcsc": "C93965",
+   "refs": [
+    "U701",
+    "U601"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Texas Instruments",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "INA240A1PWR"
+    },
+    "mouser": {
+     "hersteller": "Texas Instruments",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null,
+     "match": "INA240A1PWR"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "LM393DR2G",
+   "hersteller": "onsemi",
+   "lcsc": "C7955",
+   "refs": [
+    "U1004",
+    "U1004",
+    "U1004"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "onsemi",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "LM393DR2G"
+    },
+    "mouser": {
+     "hersteller": "onsemi",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null,
+     "match": "LM393DR2G"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "LTV-817S-TA1-C",
+   "hersteller": "Lite On",
+   "lcsc": "C109227",
+   "refs": [
+    "U703",
+    "U603"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Lite-On Inc.",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unknown",
+     "match": "LTV-817S-TA1-C"
+    },
+    "mouser": {
+     "hersteller": "LITEON",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null,
+     "match": "LTV-817S-TA1-C"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unknown",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "MCP3208T-CI/SL",
+   "hersteller": "Microchip Tech",
+   "lcsc": "C626764",
+   "refs": [
+    "U1003"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Microchip Technology",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "MCP3208T-CI/SL"
+    },
+    "mouser": {
+     "hersteller": "Microchip Technology",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null,
+     "match": "MCP3208T-CI/SL"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "MMBT3906LT1G",
+   "hersteller": "onsemi",
+   "lcsc": "C53444",
+   "refs": [
+    "Q703",
+    "Q603"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "onsemi",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "MMBT3906LT1G"
+    },
+    "mouser": {
+     "hersteller": "onsemi",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null,
+     "match": "MMBT3906LT1G"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
    "REACH": "REACH Unaffected",
    "Material_Risiko": "niedrig"
   },
   {
    "mpn": "OPA2365AIDR",
-   "manufacturer": "",
+   "hersteller": "Texas Instruments",
    "lcsc": "C130011",
-   "category": "ic",
    "refs": [
     "U501",
     "U501",
     "U501"
    ],
-   "sources": {
+   "distributor": {
     "digikey": {
+     "hersteller": "Texas Instruments",
+     "raw": "ROHS3 Compliant",
      "rohs": "konform",
      "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "OPA2365AIDR",
-     "match_quality": "exakt"
+     "match": "OPA2365AIDR"
     },
     "mouser": {
-     "rohs": "unbekannt",
+     "hersteller": "Texas Instruments",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
      "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
+     "match": "OPA2365AIDR"
     }
    },
+   "datenblatt": null,
    "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
    "REACH": "REACH Unaffected",
    "Material_Risiko": "niedrig"
   },
   {
-   "mpn": "TLV9062IDR",
-   "manufacturer": "",
-   "lcsc": "C398355",
-   "category": "ic",
+   "mpn": "PESD5V0F1BL,315",
+   "hersteller": "Nexperia",
+   "lcsc": "C45961",
    "refs": [
-    "U502",
-    "U502",
-    "U502"
+    "D1202",
+    "D1204",
+    "D1201",
+    "D1203"
    ],
-   "sources": {
+   "distributor": {
     "digikey": {
+     "hersteller": "Nexperia USA Inc.",
+     "raw": "ROHS3 Compliant",
      "rohs": "konform",
      "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "TLV9062IDR",
-     "match_quality": "exakt"
+     "match": "PESD5V0F1BL,315"
     },
     "mouser": {
-     "rohs": "unbekannt",
+     "hersteller": "Nexperia",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
      "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
+     "match": "PESD5V0F1BL,315"
     }
    },
+   "datenblatt": null,
    "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
    "REACH": "REACH Unaffected",
    "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "WJ500V-5.08-04P-14-00A",
-   "manufacturer": "",
-   "lcsc": "C42377749",
-   "category": "connector",
-   "refs": [
-    "J501"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
   },
   {
    "mpn": "RF1334-000",
-   "manufacturer": "",
+   "hersteller": "Littelfuse",
    "lcsc": "C207187",
-   "category": "fuse",
    "refs": [
     "F501",
     "F502"
    ],
-   "sources": {
-    "digikey": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "ROHS3 Compliant",
-     "match": "MINISMDC014F-2",
-     "match_quality": "abweichend"
-    },
+   "distributor": {
     "mouser": {
-     "rohs": "unbekannt",
+     "hersteller": "Littelfuse",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
      "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
+     "match": "RF1334-000"
     }
    },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
+   "datenblatt": null,
+   "RoHS": "konform",
    "REACH": "unbekannt",
    "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
   },
   {
+   "mpn": "S10MC",
+   "hersteller": "MDD Microdiode Semiconductor",
+   "lcsc": "C64933",
+   "refs": [
+    "D703",
+    "D704",
+    "D603",
+    "D604"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "MDD",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "S10MC"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "SMAJ6.0A",
+   "hersteller": "MDD Microdiode Semiconductor",
+   "lcsc": "C364284",
+   "refs": [
+    "D903"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "MDD",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "SMAJ6.0A"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "SMBJ28A",
+   "hersteller": "MDD Microdiode Semiconductor",
+   "lcsc": "C113997",
+   "refs": [
+    "D902"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "MDD",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "SMBJ28A"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
    "mpn": "SN74LVC1G3157DBVR",
-   "manufacturer": "",
+   "hersteller": "Texas Instruments",
    "lcsc": "C10426",
-   "category": "ic",
    "refs": [
     "U503",
     "U503",
@@ -1665,266 +2211,104 @@
     "U201",
     "U201"
    ],
-   "sources": {
+   "distributor": {
     "digikey": {
+     "hersteller": "Texas Instruments",
+     "raw": "ROHS3 Compliant",
      "rohs": "konform",
      "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "SN74LVC1G3157DBVR",
-     "match_quality": "exakt"
+     "match": "SN74LVC1G3157DBVR"
     },
     "mouser": {
-     "rohs": "unbekannt",
+     "hersteller": "Texas Instruments",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
      "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
+     "match": "SN74LVC1G3157DBVR"
     }
    },
+   "datenblatt": null,
    "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
    "REACH": "REACH Unaffected",
    "Material_Risiko": "niedrig"
   },
   {
-   "mpn": "0603WAF1202T5E",
-   "manufacturer": "",
-   "lcsc": "C22790",
-   "category": "resistor",
+   "mpn": "SS34",
+   "hersteller": "MDD Microdiode Semiconductor",
+   "lcsc": "C8678",
    "refs": [
-    "R511"
+    "D904",
+    "D1001"
    ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "BWSMA-KWE-Z001",
-   "manufacturer": "",
-   "lcsc": "C496551",
-   "category": "connector",
-   "refs": [
-    "J503",
-    "J102",
-    "J101",
-    "J402",
-    "J401",
-    "J301",
-    "J302",
-    "J202",
-    "J201"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
-  },
-  {
-   "mpn": "0603WAF2701T5E",
-   "manufacturer": "",
-   "lcsc": "C13167",
-   "category": "resistor",
-   "refs": [
-    "R505",
-    "R503"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "SMCJ12A",
-   "manufacturer": "",
-   "lcsc": "C42371539",
-   "category": "diode",
-   "refs": [
-    "D505"
-   ],
-   "sources": {
+   "distributor": {
     "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Affected",
+     "hersteller": "MDD",
      "raw": "ROHS3 Compliant",
-     "match": "SMCJ12A",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Affected",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "ES1JW",
-   "manufacturer": "",
-   "lcsc": "C18199137",
-   "category": "diode",
-   "refs": [
-    "D502",
-    "D504",
-    "D503",
-    "D501"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Unknown",
-     "raw": "ROHS3 Compliant",
-     "match": "ES1JW",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Unknown",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "0603WAF3000T5E",
-   "manufacturer": "",
-   "lcsc": "C23025",
-   "category": "resistor",
-   "refs": [
-    "R506",
-    "R504"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "CL21B104KCFNNNE",
-   "manufacturer": "",
-   "lcsc": "C28233",
-   "category": "capacitor",
-   "refs": [
-    "C501",
-    "C702",
-    "C602"
-   ],
-   "sources": {
-    "digikey": {
      "rohs": "konform",
      "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "CL21B104KCFNNNE",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
+     "match": "SS34"
     }
    },
+   "datenblatt": null,
    "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "SS54",
+   "hersteller": "MDD Microdiode Semiconductor",
+   "lcsc": "C22452",
+   "refs": [
+    "D901"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "MDD",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "SS54"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
+   "REACH": "REACH Unaffected",
+   "Material_Risiko": "niedrig"
+  },
+  {
+   "mpn": "TLV9062IDR",
+   "hersteller": "Texas Instruments",
+   "lcsc": "C398355",
+   "refs": [
+    "U502",
+    "U502",
+    "U502"
+   ],
+   "distributor": {
+    "digikey": {
+     "hersteller": "Texas Instruments",
+     "raw": "ROHS3 Compliant",
+     "rohs": "konform",
+     "reach": "REACH Unaffected",
+     "match": "TLV9062IDR"
+    },
+    "mouser": {
+     "hersteller": "Texas Instruments",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
+     "reach": null,
+     "match": "TLV9062IDR"
+    }
+   },
+   "datenblatt": null,
+   "RoHS": "konform",
    "REACH": "REACH Unaffected",
    "Material_Risiko": "niedrig"
   },
   {
    "mpn": "TPIC6B595DWR",
-   "manufacturer": "",
+   "hersteller": "Texas Instruments",
    "lcsc": "C7094",
-   "category": "ic",
    "refs": [
     "U1103",
     "U1105",
@@ -1933,1435 +2317,76 @@
     "U1102",
     "U1106"
    ],
-   "sources": {
+   "distributor": {
     "digikey": {
+     "hersteller": "Texas Instruments",
+     "raw": "ROHS3 Compliant",
      "rohs": "konform",
      "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "TPIC6B595DWR",
-     "match_quality": "exakt"
+     "match": "TPIC6B595DWR"
     },
     "mouser": {
-     "rohs": "unbekannt",
+     "hersteller": "Texas Instruments",
+     "raw": "RoHS Compliant",
+     "rohs": "konform",
      "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
+     "match": "TPIC6B595DWR"
     }
    },
+   "datenblatt": null,
    "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
    "REACH": "REACH Unaffected",
    "Material_Risiko": "niedrig"
   },
   {
-   "mpn": "S10MC",
-   "manufacturer": "",
-   "lcsc": "C64933",
-   "category": "diode",
+   "mpn": "W5500",
+   "hersteller": "WIZNET",
+   "lcsc": "C32843",
    "refs": [
-    "D703",
-    "D704",
-    "D603",
-    "D604"
+    "U1201"
    ],
-   "sources": {
+   "distributor": {
     "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Affected",
+     "hersteller": "WIZnet",
      "raw": "ROHS3 Compliant",
-     "match": "S10MC",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Affected",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "CL21B225KAFNNNE",
-   "manufacturer": "",
-   "lcsc": "C19110",
-   "category": "capacitor",
-   "refs": [
-    "C705",
-    "C605"
-   ],
-   "sources": {
-    "digikey": {
      "rohs": "konform",
      "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "CL21B225KAFNNNE",
-     "match_quality": "exakt"
+     "match": "W5500"
     },
     "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Unaffected",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "0603WAF2201T5E",
-   "manufacturer": "",
-   "lcsc": "C4190",
-   "category": "resistor",
-   "refs": [
-    "R716",
-    "R616"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "IRFS7537TRLPBF",
-   "manufacturer": "",
-   "lcsc": "C538034",
-   "category": "transistor",
-   "refs": [
-    "Q701",
-    "Q601"
-   ],
-   "sources": {
-    "digikey": {
+     "hersteller": "WIZnet",
+     "raw": "RoHS Compliant",
      "rohs": "konform",
-     "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "IRFS7537TRLPBF",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
      "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
+     "match": "W5500"
     }
    },
+   "datenblatt": null,
    "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
    "REACH": "REACH Unaffected",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "1N4148W",
-   "manufacturer": "",
-   "lcsc": "C81598",
-   "category": "diode",
-   "refs": [
-    "D710",
-    "D713",
-    "D711",
-    "D709",
-    "D803",
-    "D609",
-    "D613",
-    "D610",
-    "D611"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "ROHS3 Compliant",
-     "match": "1N4148W-TP",
-     "match_quality": "abweichend"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "SMCJ33A",
-   "manufacturer": "",
-   "lcsc": "C438109",
-   "category": "diode",
-   "refs": [
-    "D701",
-    "D702",
-    "D801",
-    "D602",
-    "D601"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Affected",
-     "raw": "ROHS3 Compliant",
-     "match": "SMCJ33A",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Affected",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "G5LE-14 DC5",
-   "manufacturer": "",
-   "lcsc": "C116963",
-   "category": "relay",
-   "refs": [
-    "K701",
-    "K702",
-    "K801",
-    "K602",
-    "K601"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "G5LE-14 DC5",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Unaffected",
-   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
-  },
-  {
-   "mpn": "1206W4F2401T5E",
-   "manufacturer": "",
-   "lcsc": "C17949",
-   "category": "resistor",
-   "refs": [
-    "R702",
-    "R701",
-    "R601",
-    "R602"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
    "Material_Risiko": "niedrig"
   },
   {
    "mpn": "XT30PW-M30.G.Y",
-   "manufacturer": "",
+   "hersteller": "Changzhou Amass Elec",
    "lcsc": "C431092",
-   "category": "connector",
    "refs": [
     "J701",
-    "J801",
     "J601"
    ],
-   "sources": {
+   "distributor": {
     "digikey": {
+     "hersteller": "Amass",
+     "raw": "ROHS3 Compliant",
      "rohs": "konform",
      "reach": "REACH Unknown",
-     "raw": "ROHS3 Compliant",
-     "match": "XT30PW-M30",
-     "match_quality": "Basis-MPN"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
+     "match": "XT30PW-M30"
     }
    },
+   "datenblatt": null,
    "RoHS": "konform",
-   "RoHS_Quelle": "digikey (Basis-MPN)",
    "REACH": "REACH Unknown",
    "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
-  },
-  {
-   "mpn": "BZT52C15",
-   "manufacturer": "",
-   "lcsc": "C173427",
-   "category": "diode",
-   "refs": [
-    "D706",
-    "D712",
-    "D705",
-    "D612",
-    "D605",
-    "D606"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "ROHS3 Compliant",
-     "match": "BZT52C15-7-F",
-     "match_quality": "abweichend"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "AO3400A",
-   "manufacturer": "",
-   "lcsc": "C20917",
-   "category": "transistor",
-   "refs": [
-    "Q702",
-    "Q1002",
-    "Q1001",
-    "Q602"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "AO3400A",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Unaffected",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "0603WAF5601T5E",
-   "manufacturer": "",
-   "lcsc": "C23189",
-   "category": "resistor",
-   "refs": [
-    "R715",
-    "R615"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "RE2512F3R010",
-   "manufacturer": "",
-   "lcsc": "C46961753",
-   "category": "resistor",
-   "refs": [
-    "R703",
-    "R603"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "LTV-817S-TA1-C",
-   "manufacturer": "",
-   "lcsc": "C109227",
-   "category": "ic",
-   "refs": [
-    "U703",
-    "U603"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Unknown",
-     "raw": "ROHS3 Compliant",
-     "match": "LTV-817S-TA1-C",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Unknown",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "045202.5MRL",
-   "manufacturer": "",
-   "lcsc": "C178986",
-   "category": "fuse",
-   "refs": [
-    "F701"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "045202.5MRL",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Unaffected",
-   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
-  },
-  {
-   "mpn": "ERG50V1000M13X25",
-   "manufacturer": "",
-   "lcsc": "C47344169",
-   "category": "capacitor",
-   "refs": [
-    "C701",
-    "C601"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "RT1206BRD0710RL",
-   "manufacturer": "",
-   "lcsc": "C309661",
-   "category": "resistor",
-   "refs": [
-    "R705",
-    "R707",
-    "R708",
-    "R706",
-    "R605",
-    "R608",
-    "R606",
-    "R607"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "RT1206BRD0710RL",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Unaffected",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "1206W4F1201T5E",
-   "manufacturer": "",
-   "lcsc": "C17891",
-   "category": "resistor",
-   "refs": [
-    "R711",
-    "R611"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "XT30UPB-F30.G.Y",
-   "manufacturer": "",
-   "lcsc": "C108769",
-   "category": "connector",
-   "refs": [
-    "J703",
-    "J802",
-    "J603"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "ROHS3 Compliant",
-     "match": "DFT-XT30UPB-F30.G.Y",
-     "match_quality": "abweichend"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
-  },
-  {
-   "mpn": "B0512S-1WR3",
-   "manufacturer": "",
-   "lcsc": "C7465188",
-   "category": "ic",
-   "refs": [
-    "U702",
-    "U602"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Unaffected",
-     "raw": "RoHS Compliant",
-     "match": "B0512S-1WR3",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Zeitüberschreitung nach 60 s, keine Antwort",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Unaffected",
-   "Material_Risiko": "niedrig",
-   "hinweis": "DigiKey-Antwort vom 2026-12-23, die Abfrage am 2026-12-24 lief in eine Zeitüberschreitung"
-  },
-  {
-   "mpn": "0603WAF6800T5E",
-   "manufacturer": "",
-   "lcsc": "C23228",
-   "category": "resistor",
-   "refs": [
-    "R712",
-    "R612"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "0603WAF1802T5E",
-   "manufacturer": "",
-   "lcsc": "C25810",
-   "category": "resistor",
-   "refs": [
-    "R714",
-    "R1011",
-    "R614"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "INA240A1PWR",
-   "manufacturer": "",
-   "lcsc": "C93965",
-   "category": "ic",
-   "refs": [
-    "U701",
-    "U601"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "INA240A1PWR",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Unaffected",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "MMBT3906LT1G",
-   "manufacturer": "",
-   "lcsc": "C53444",
-   "category": "transistor",
-   "refs": [
-    "Q703",
-    "Q603"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "MMBT3906LT1G",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Unaffected",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "74AHCT125S14-13",
-   "manufacturer": "",
-   "lcsc": "C842299",
-   "category": "ic",
-   "refs": [
-    "U1002",
-    "U1002",
-    "U1002",
-    "U1002",
-    "U1002"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "74AHCT125S14-13",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Unaffected",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "74HC74D,653",
-   "manufacturer": "",
-   "lcsc": "C27597",
-   "category": "ic",
-   "refs": [
-    "U1005",
-    "U1006",
-    "U1005",
-    "U1005",
-    "U1006",
-    "U1006"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "74HC74D,653",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Unaffected",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "0603WAF330JT5E",
-   "manufacturer": "",
-   "lcsc": "C23140",
-   "category": "resistor",
-   "refs": [
-    "R1008",
-    "R1007",
-    "R1006"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "MCP3208T-CI/SL",
-   "manufacturer": "",
-   "lcsc": "C626764",
-   "category": "ic",
-   "refs": [
-    "U1003"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "MCP3208T-CI/SL",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Unaffected",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "LM393DR2G",
-   "manufacturer": "",
-   "lcsc": "C7955",
-   "category": "ic",
-   "refs": [
-    "U1004",
-    "U1004",
-    "U1004"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "LM393DR2G",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Unaffected",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "TS-1187A-B-A-B",
-   "manufacturer": "",
-   "lcsc": "C318884",
-   "category": "switch",
-   "refs": [
-    "SW1001"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
-  },
-  {
-   "mpn": "ZX-PM2.54-1-20PY",
-   "manufacturer": "",
-   "lcsc": "C7499336",
-   "category": "connector",
-   "refs": [
-    "J1002",
-    "J1001"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
-  },
-  {
-   "mpn": "0603WAF2000T5E",
-   "manufacturer": "",
-   "lcsc": "C8218",
-   "category": "resistor",
-   "refs": [
-    "R1013"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "BAT54S",
-   "manufacturer": "",
-   "lcsc": "C408389",
-   "category": "diode",
-   "refs": [
-    "D101",
-    "D401",
-    "D301",
-    "D201"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "ROHS3 Compliant",
-     "match": "BAT54SLT1G",
-     "match_quality": "abweichend"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "BSP149H6327",
-   "manufacturer": "",
-   "lcsc": "C534558",
-   "category": "transistor",
-   "refs": [
-    "Q102",
-    "Q101",
-    "Q401",
-    "Q402",
-    "Q302",
-    "Q301",
-    "Q202",
-    "Q201"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "ROHS3 Compliant",
-     "match": "BSP149H6327XTSA1",
-     "match_quality": "abweichend"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "0603WAF1000T5E",
-   "manufacturer": "",
-   "lcsc": "C22775",
-   "category": "resistor",
-   "refs": [
-    "R104",
-    "R105",
-    "R404",
-    "R405",
-    "R305",
-    "R304",
-    "R205",
-    "R204"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "BAV199LT1G",
-   "manufacturer": "",
-   "lcsc": "C145516",
-   "category": "diode",
-   "refs": [
-    "D102",
-    "D402",
-    "D302",
-    "D202"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "BAV199LT1G",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Unaffected",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "XH-4A",
-   "manufacturer": "",
-   "lcsc": "C37815",
-   "category": "connector",
-   "refs": [
-    "J103",
-    "J403",
-    "J303",
-    "J203"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "RoHS Compliant",
-     "match": "XH4A-4031-1A",
-     "match_quality": "abweichend"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "mittel (Beschichtung, Kunststoff, Flammschutz)"
-  },
-  {
-   "mpn": "RC1206FR-0722KL",
-   "manufacturer": "",
-   "lcsc": "C114942",
-   "category": "resistor",
-   "refs": [
-    "R103",
-    "R403",
-    "R303",
-    "R203"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "RC1206FR-0722KL",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Unaffected",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "0603WAF1200T5E",
-   "manufacturer": "",
-   "lcsc": "C22787",
-   "category": "resistor",
-   "refs": [
-    "R102",
-    "R402",
-    "R302",
-    "R202"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "niedrig"
-  },
-  {
-   "mpn": "0452012.MRL",
-   "manufacturer": "",
-   "lcsc": "C151123",
-   "category": "fuse",
-   "refs": [
-    "F801"
-   ],
-   "sources": {
-    "digikey": {
-     "rohs": "konform",
-     "reach": "REACH Unaffected",
-     "raw": "ROHS3 Compliant",
-     "match": "0452012.MRL",
-     "match_quality": "exakt"
-    },
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "konform",
-   "RoHS_Quelle": "digikey",
-   "REACH": "REACH Unaffected",
-   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
-  },
-  {
-   "mpn": "24E1630A",
-   "manufacturer": "",
-   "lcsc": "C182978",
-   "category": "fuse",
-   "refs": [
-    "F601"
-   ],
-   "sources": {
-    "digikey": null,
-    "mouser": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "[Mouser] API error: Invalid unique identifier.",
-     "match": null
-    },
-    "lcsc": {
-     "rohs": "unbekannt",
-     "reach": null,
-     "raw": "Fehler: Command '['C:\\\\Users\\\\luisk\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\\\python.exe', 'C:\\\\Users\\\\luisk\\\\tools\\\\kicad-happy\\\\skills\\\\lcsc\\\\scrip",
-     "match": null
-    }
-   },
-   "RoHS": "unbekannt",
-   "RoHS_Quelle": "",
-   "REACH": "unbekannt",
-   "Material_Risiko": "mittel (Draht, Beschichtung, Verguss)"
   }
- ],
- "ohne_mpn": []
+ ]
 }

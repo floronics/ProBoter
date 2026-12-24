@@ -1,0 +1,13 @@
+{
+  "check": "via_in_paste",
+  "board": "mux-v2.kicad_pcb",
+  "board_sha256": "825e9067e008911bf97fe6c8df20701b325f2ce4f7d3685a3e3fad533cd28f36",
+  "verdict": "pass",
+  "min_mm": 0.12,
+  "vias": 3270,
+  "paste_openings": 1141,
+  "errors": [],
+  "accepted": [],
+  "exceptions": {},
+  "limitation": "Checks through vias against the paste openings of pads. Paste drawn as footprint graphics and the via covering chosen in the order are not checked."
+}

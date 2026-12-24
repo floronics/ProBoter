@@ -1,0 +1,193 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-24T13:10:01",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.3",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/b090db38-0086-5328-bf7a-93382c2576ca",
+            "violations": []
+        },
+        {
+            "path": "/Prüfspitze 1/",
+            "uuid_path": "/b090db38-0086-5328-bf7a-93382c2576ca/9267fd49-404b-54e8-9feb-5be2a7d4ec9f",
+            "violations": [
+                {
+                    "description": "Pins vom Typ Bidirectional und Power output sind verbunden",
+                    "items": [
+                        {
+                            "description": "Symbol U101 Pin 3 [Bidirectional, Line]",
+                            "pos": {
+                                "x": 4.5974,
+                                "y": 1.2065
+                            },
+                            "uuid": "7e151067-3f84-5928-a906-a11d8747b772"
+                        },
+                        {
+                            "description": "Symbol #PWR195 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 2.8194,
+                                "y": 1.4097
+                            },
+                            "uuid": "11e40d8c-81b8-5df2-acae-49b89a5a9fd6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/Prüfspitze 2/",
+            "uuid_path": "/b090db38-0086-5328-bf7a-93382c2576ca/daaad4f4-7c79-5d0a-949a-63fef6c78f77",
+            "violations": [
+                {
+                    "description": "Pins vom Typ Bidirectional und Power output sind verbunden",
+                    "items": [
+                        {
+                            "description": "Symbol U201 Pin 3 [Bidirectional, Line]",
+                            "pos": {
+                                "x": 4.5974,
+                                "y": 1.3208
+                            },
+                            "uuid": "7bfe5f61-e497-5a81-88af-d166cf0d06e6"
+                        },
+                        {
+                            "description": "Symbol #PWR195 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 2.8194,
+                                "y": 1.4097
+                            },
+                            "uuid": "11e40d8c-81b8-5df2-acae-49b89a5a9fd6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/Prüfspitze 3/",
+            "uuid_path": "/b090db38-0086-5328-bf7a-93382c2576ca/a67c3ed7-ecca-50e9-af58-9d7ee64bdd3f",
+            "violations": [
+                {
+                    "description": "Pins vom Typ Bidirectional und Power output sind verbunden",
+                    "items": [
+                        {
+                            "description": "Symbol U301 Pin 3 [Bidirectional, Line]",
+                            "pos": {
+                                "x": 4.6228,
+                                "y": 1.2065
+                            },
+                            "uuid": "48223510-2eb4-57a5-a5af-cfef36c1d682"
+                        },
+                        {
+                            "description": "Symbol #PWR195 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 2.8194,
+                                "y": 1.4097
+                            },
+                            "uuid": "11e40d8c-81b8-5df2-acae-49b89a5a9fd6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/Prüfspitze 4/",
+            "uuid_path": "/b090db38-0086-5328-bf7a-93382c2576ca/a6264169-2905-5ba9-b2dc-a04831f6418d",
+            "violations": [
+                {
+                    "description": "Pins vom Typ Bidirectional und Power output sind verbunden",
+                    "items": [
+                        {
+                            "description": "Symbol U401 Pin 3 [Bidirectional, Line]",
+                            "pos": {
+                                "x": 4.6228,
+                                "y": 1.2065
+                            },
+                            "uuid": "09495d36-d0b0-5cef-8265-6ac3e362117d"
+                        },
+                        {
+                            "description": "Symbol #PWR195 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 2.8194,
+                                "y": 1.4097
+                            },
+                            "uuid": "11e40d8c-81b8-5df2-acae-49b89a5a9fd6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/Messgeräte/",
+            "uuid_path": "/b090db38-0086-5328-bf7a-93382c2576ca/5841f1d4-51cf-5eff-99f7-cb1e2105c754",
+            "violations": []
+        },
+        {
+            "path": "/Relaistreiber/",
+            "uuid_path": "/b090db38-0086-5328-bf7a-93382c2576ca/5857279f-a753-569a-993f-49df523609f1",
+            "violations": []
+        },
+        {
+            "path": "/Steuerung/",
+            "uuid_path": "/b090db38-0086-5328-bf7a-93382c2576ca/85528aae-83a2-56aa-bb9c-cd051da67395",
+            "violations": []
+        },
+        {
+            "path": "/LAN/",
+            "uuid_path": "/b090db38-0086-5328-bf7a-93382c2576ca/3ebe0239-f171-5ca8-8397-12739d6dd62f",
+            "violations": []
+        },
+        {
+            "path": "/Versorgung/",
+            "uuid_path": "/b090db38-0086-5328-bf7a-93382c2576ca/53c5f363-d363-5710-8f6c-bdfd7fa06d0a",
+            "violations": []
+        },
+        {
+            "path": "/Leistungspfad A/",
+            "uuid_path": "/b090db38-0086-5328-bf7a-93382c2576ca/ef55d040-d83e-5973-b594-0ac371a0d4b5",
+            "violations": []
+        },
+        {
+            "path": "/Leistungspfad B/",
+            "uuid_path": "/b090db38-0086-5328-bf7a-93382c2576ca/808ee9eb-0169-560b-ba15-407683ee5218",
+            "violations": []
+        },
+        {
+            "path": "/Lastpfad/",
+            "uuid_path": "/b090db38-0086-5328-bf7a-93382c2576ca/cfbaff98-4655-5c7c-966d-46165855cbc8",
+            "violations": []
+        }
+    ],
+    "source": "mux-v2.kicad_sch"
+}

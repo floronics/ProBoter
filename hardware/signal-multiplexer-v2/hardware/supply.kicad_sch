@@ -9516,7 +9516,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMAJ5.0A"
+		(property "Value" "SMAJ6.0A"
 			(at 310.39 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9560,7 +9560,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C113952"
+		(property "LCSC" "C364284"
 			(at 307.34 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -9571,7 +9571,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMAJ5.0A"
+		(property "MPN" "SMAJ6.0A"
 			(at 307.34 54.61 0)
 			(hide yes)
 			(show_name no)

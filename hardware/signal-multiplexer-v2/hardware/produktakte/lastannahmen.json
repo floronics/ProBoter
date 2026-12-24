@@ -1,22 +1,22 @@
 {
- "stand": "2026-12-23",
- "status": "vorläufig, von Luis zu bestätigen",
+ "stand": "2026-12-24",
+ "status": "Umgebung 40 °C von Luis bestätigt am 24.12.2026. Lasten der Leistungs- und Signalpfade aus konzept.md (Pfadtabelle, E1), 5-V-Bedarf gerechnet",
  "umgebung_c": 40,
  "lasten": {
   "PSU-A": "8 V, 5 A dauernd",
   "PSU-B": "30 V, 2 A dauernd",
   "LAST": "30 V, 8 A dauernd",
-  "5 V": "1,86 A im ungünstigsten Fall",
+  "5 V": "1,97 A im ungünstigsten Fall",
   "Signalpfade": "höchstens 0,5 A"
  },
  "bauteile": [
   {
    "ref": "U901",
    "typ": "verlust",
-   "p": 1.27,
+   "p": 1.35,
    "theta_ja": 16.7,
    "tj_max": 105,
-   "quelle": "9,3 W Abgabe bei 1,86 A, Wirkungsgrad 88 % (Kennlinie DEXU). Rth aus 50 K Erwärmung bei 20 W und 2,99 W Verlust. Grenze 105 °C Gehäuse ist Annahme"
+   "quelle": "9,9 W Abgabe bei 1,97 A, Wirkungsgrad 88 % (Kennlinie DEXU). Rth aus 50 K Erwärmung bei 20 W und 2,99 W Verlust. Grenze 105 °C Gehäuse ist Annahme"
   },
   {
    "ref": "Q601",
@@ -73,9 +73,9 @@
    "ref": "R611",
    "typ": "verlust",
    "p": 0.152,
-   "theta_ja": 200,
+   "theta_ja": 170,
    "tj_max": 155,
-   "quelle": "1,2 kOhm an höchstens 13,5 V (B0512S bei kleiner Last +10 %), Rth ist Annahme"
+   "quelle": "1,2 kOhm 1210 0,5 W an höchstens 13,5 V (B0512S bei kleiner Last +10 %), Rth aus 0,5 W bei 70 °C und 155 °C Grenze"
   },
   {
    "ref": "U602",
@@ -112,19 +112,19 @@
   {
    "ref": "U1106",
    "typ": "verlust",
-   "p": 0.09,
+   "p": 0.1,
    "theta_ja": 75.3,
    "tj_max": 150,
-   "quelle": "TPIC6B595: Leistungsrelais mit je 2 parallelen Ausgängen"
+   "quelle": "TPIC6B595: K801 188 mA an fünf parallelen Ausgängen (1,14 Ohm), Eigenverbrauch, übrige Ausgänge"
   },
   {
    "ref": "D901",
    "typ": "diode",
-   "i": 0.45,
+   "i": 0.47,
    "vf": 0.5,
    "theta_ja": 60,
    "tj_max": 150,
-   "quelle": "SS54: 10,6 W aus 24 V, Rth ist Annahme"
+   "quelle": "SS54: 11,2 W aus 24 V, Rth ist Annahme"
   },
   {
    "ref": "D1001",

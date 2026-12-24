@@ -1,0 +1,33 @@
+{
+  "check": "silk_plot",
+  "board": "mux-v2.kicad_pcb",
+  "board_sha256": "7b797cc1e9c433b2a34ae11ca5deeb06dc7574198317ce9c10a4ac33476013cc",
+  "verdict": "pass",
+  "min_mm": 0.1,
+  "note_mm": 0.15,
+  "sides": {
+    "front": {
+      "print_objects": 23911,
+      "mask_openings": 1380,
+      "smallest_distance_below_note_mm": 0.1279
+    },
+    "back": {
+      "print_objects": 3189,
+      "mask_openings": 270,
+      "smallest_distance_below_note_mm": 0.1395
+    }
+  },
+  "errors": [],
+  "review": [
+    "front: 57 mask openings with print closer than 0.15 mm, smallest 0.128 mm, at 141.40, 153.75; 140.90, 40.25; 140.90, 47.25; 136.35, 62.60; 217.60, 52.20 ...",
+    "back: 43 mask openings with print closer than 0.15 mm, smallest 0.140 mm, at 217.57, 97.50; 209.20, 119.08; 205.70, 116.50; 151.20, 100.08; 210.47, 94.40 ...",
+    "reference H3 stands 1.21 mm from its part, but 0.55 mm from D601",
+    "reference Q401 stands 0.36 mm from its part, but 0.23 mm from K405",
+    "reference Q602 stands 0.61 mm from its part, but 0.13 mm from R606",
+    "reference Q702 stands 0.61 mm from its part, but 0.13 mm from R706",
+    "reference R504 stands 0.38 mm from its part, but 0.13 mm from C503",
+    "reference U101 stands 0.66 mm from its part, but 0.64 mm from C101",
+    "reference U501 stands 0.39 mm from its part, but 0.19 mm from R503"
+  ],
+  "limitation": "Print against solder mask only; overlapping texts are the DRC category silk_overlap."
+}

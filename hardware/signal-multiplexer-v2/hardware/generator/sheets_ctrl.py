@@ -81,7 +81,7 @@ def driver(d):
         for k in "4 5 6 7 14 15 16 17".split(): q.t(u, k, 5.08)
         gs = [q.pin(u, k) for k in ("10", "11", "19")]; yv = gs[0][1] + 2.54; [q.w(p, (p[0], yv)) for p in gs]; q.w(*[(p[0], yv) for p in gs]); q.w((gs[1][0], yv), (gs[1][0], yv + 2.54)); s.power("GND", gs[1][0], yv + 2.54); q.ts(u, "1 20"); q.p(f"C110{i+1}", x + 22.86, y - 20.32 + 2.54, rot=0); q.ts(f"C110{i+1}", "1 2")
     q.p("C1107", X + 111.76 * 3 - 20.32, Y); q.ts("C1107", "1 2")
-    s.note("Die internen Klemmdioden (50 V) der Treiber übernehmen den Abschaltstrom der Spulen, die Relais fallen dadurch schnell ab.\nJe Leistungsrelais arbeiten zwei Ausgänge parallel. Das senkt den Spannungsabfall auf 0,23 V bei 125 °C, damit bleibt Reserve zur Anzugsspannung.\nG_N und RCK liegen an allen Bausteinen. SRCLR bleibt inaktiv, die Firmware schiebt vor der Freigabe 48 Nullen.", X - 25.4, Y + 114.3, 1.27); s.block_end(); s.arrange(); return s
+    s.note("Die internen Klemmdioden (50 V) der Treiber übernehmen den Abschaltstrom der Spulen, die Relais fallen dadurch schnell ab.\nJe Leistungsrelais arbeiten zwei Ausgänge parallel. Das senkt den Spannungsabfall auf 0,23 V bei 125 °C, damit bleibt Reserve zur Anzugsspannung.\nK801 braucht 0,19 A und hängt deshalb an fünf Ausgängen (Pins 4, 5, 6, 16 und 17 von U1106).\nG_N und RCK liegen an allen Bausteinen. SRCLR bleibt inaktiv, die Firmware schiebt vor der Freigabe 48 Nullen.", X - 25.4, Y + 114.3, 1.27); s.block_end(); s.arrange(); return s
 def lan(d):
     s = d.sheet("lan.kicad_sch", "LAN", paper="auto", comment="W5500 mit isolierter Netzwerkbuchse"); q = D(s)
     s.block_start("ETHERNET-CONTROLLER W5500 (S1, S7)"); X, Y = 101.6, 116.84; q.p("U1201", X, Y)
@@ -106,6 +106,9 @@ def lan(d):
     for k, r in ((11, "R1209"), (10, "R1208")): p = q.pin("J1201", k); q.at(r, 2, p[0] + 15.24, p[1], {2: L, 1: R}); q.w(p, (r, 2)); q.t(r, 1, 5.08)
     a, b = q.pin("J1201", 8), q.pin("J1201", "SH"); ys = a[1] + 5.08; q.w(a, (a[0], ys)); q.w(b, (b[0], ys)); q.at("C1215", 2, b[0] + 12.7, ys + 5.08, {2: U, 1: DN}); s.wire((a[0], ys), (b[0], ys), (b[0] + 12.7, ys)); q.w((b[0] + 12.7, ys), ("C1215", 2)); q.t("C1215", 1); q.rflag(b[0] + 7.62, ys); s.wire((a[0], ys), (a[0], ys + 2.54)); s.power("mux:SHIELD_LAN", a[0], ys + 2.54)
     s.note("HR911105A: Übertrager mit 1,5 kV Isolation. Der Schirm liegt nur über 1 nF / 2 kV an GND.\nDas Datenblatt empfiehlt den Schirm an GND. Wegen S7 wird bewusst davon abgewichen.", X - 27.94, Y + 35.56, 1.27); s.block_end()
+    s.block_start("ESD-SCHUTZ AN DER BUCHSE"); X, Y = 304.8, 330.2
+    for i in range(4): r = f"D120{i + 1}"; h, u = (2, 1) if i == 0 else (1, 2); q.at(r, h, X + 20.32 * i, Y, {h: U, u: DN}); q.t(r, h, 5.08); q.t(r, u)   # D1201 liegt umgekehrt, damit sich die Umrisse auf der Platine nicht beruehren (Diode ist bidirektional)
+    s.note("Je Leitung eine Diode mit 0,4 pF direkt an der Buchse. 5,5 V Sperrspannung liegen über den 4,7 V\nder Sendeleitungen bei 10 Mbit/s (3,3 V am Mittelabgriff plus 1,4 V Hub).", X - 7.62, Y + 25.4, 1.27); s.block_end()
     s.block_start("ABSCHLUSS UND ANKOPPLUNG"); X, Y = 304.8, 203.2
     for r, x in (("R1203", X), ("R1204", X + 15.24)): q.at(r, 1, x, Y + 5.08, {1: U, 2: DN}); q.w((x, Y), (r, 1)); q.t(r, 2, 5.08)
     xt = X + 35.56; q.at("R1207", 1, xt, Y + 5.08, {1: U, 2: DN}); q.w((xt, Y), ("R1207", 1)); s.wire((X, Y), (X + 15.24, Y), (xt, Y)); s.wire((X, Y), (X, Y - 2.54)); s.power("mux:+3V3_LAN", X, Y - 2.54); m = q.pin("R1207", 2); q.at("C1211", 1, xt, m[1] + 7.62, {1: U, 2: DN}); q.w(m, ("C1211", 1)); q.t("C1211", 2); q.w((xt, m[1] + 2.54), (xt + 5.08, m[1] + 2.54)); q.end("LAN_TCT", xt + 5.08, m[1] + 2.54)

@@ -1,0 +1,102 @@
+{
+  "check": "mounting_holes",
+  "board": "mux-v2.kicad_pcb",
+  "board_sha256": "825e9067e008911bf97fe6c8df20701b325f2ce4f7d3685a3e3fad533cd28f36",
+  "verdict": "pass",
+  "options": {
+    "screw": "ISO 7380-1",
+    "washer": null,
+    "head_mm": null,
+    "screw_holes": [
+      "H1",
+      "H2",
+      "H3",
+      "H4"
+    ],
+    "other_holes": {
+      "J1201": "Rastzapfen der RJ45-Buchse, keine Schraube"
+    },
+    "ground_nets": [
+      "GND"
+    ]
+  },
+  "holes": [
+    {
+      "ref": "H3",
+      "footprint": "MountingHole_3.2mm_M3_Pad_Via",
+      "at_mm": [
+        45.0,
+        165.0
+      ],
+      "hole_mm": 3.2,
+      "plated": true,
+      "net": "GND",
+      "thread": "M3",
+      "keepout_mm": 5.7,
+      "basis": "ISO 7380-1",
+      "errors": [],
+      "review": []
+    },
+    {
+      "ref": "H4",
+      "footprint": "MountingHole_3.2mm_M3_Pad_Via",
+      "at_mm": [
+        235.0,
+        165.0
+      ],
+      "hole_mm": 3.2,
+      "plated": true,
+      "net": "GND",
+      "thread": "M3",
+      "keepout_mm": 5.7,
+      "basis": "ISO 7380-1",
+      "errors": [],
+      "review": []
+    },
+    {
+      "ref": "H1",
+      "footprint": "MountingHole_3.2mm_M3_Pad_Via",
+      "at_mm": [
+        45.0,
+        35.0
+      ],
+      "hole_mm": 3.2,
+      "plated": true,
+      "net": "GND",
+      "thread": "M3",
+      "keepout_mm": 5.7,
+      "basis": "ISO 7380-1",
+      "errors": [],
+      "review": []
+    },
+    {
+      "ref": "H2",
+      "footprint": "MountingHole_3.2mm_M3_Pad_Via",
+      "at_mm": [
+        235.0,
+        35.0
+      ],
+      "hole_mm": 3.2,
+      "plated": true,
+      "net": "GND",
+      "thread": "M3",
+      "keepout_mm": 5.7,
+      "basis": "ISO 7380-1",
+      "errors": [],
+      "review": []
+    }
+  ],
+  "other_holes": [
+    {
+      "hole": "J1201 (RJ45_Hanrun_HR911105A_Horizontal) hole 3.25 mm at 229.56, 129.275",
+      "reason": "Rastzapfen der RJ45-Buchse, keine Schraube"
+    },
+    {
+      "hole": "J1201 (RJ45_Hanrun_HR911105A_Horizontal) hole 3.25 mm at 229.56, 117.845",
+      "reason": "Rastzapfen der RJ45-Buchse, keine Schraube"
+    }
+  ],
+  "errors": [],
+  "review": [],
+  "limitation": "Checks the board file as saved: outer layers only, zone copper only where the zone is filled. The screw, washer, standoff or nut actually used must not be larger than the checked diameter."
+}
