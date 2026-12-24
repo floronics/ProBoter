@@ -1,0 +1,45 @@
+    PA_BKZ -> drawn as Net-(D610-K)
+    PA_LED -> drawn as Net-(R612-Pad2)
+    PA_J1 -> drawn as Net-(JP601-B)
+    PA_J2 -> drawn as Net-(JP602-B)
+    PA_L1 -> drawn as Net-(D607-A)
+    PA_L2 -> drawn as Net-(D607-K)
+    PA_L4 -> drawn as Net-(D608-K)
+    PA_L3 -> drawn as Net-(D608-A)
+    PB_DIS -> drawn as Net-(R701-Pad2)
+    PB_GE -> drawn as Net-(D711-K)
+    PB_R1 -> drawn as Net-(R705-Pad2)
+    PB_R2 -> drawn as Net-(R707-Pad2)
+    PB_BKZ -> drawn as Net-(D710-K)
+    PB_LED -> drawn as Net-(R712-Pad2)
+    PB_J1 -> drawn as Net-(JP701-B)
+    PB_J2 -> drawn as Net-(JP702-B)
+    PB_L1 -> drawn as Net-(D707-A)
+    PB_L2 -> drawn as Net-(D707-K)
+    PB_L4 -> drawn as Net-(D708-K)
+    PB_L3 -> drawn as Net-(D708-A)
+    LD_L1 -> drawn as Net-(D802-A)
+    LD_L2 -> drawn as Net-(D802-K)
+    PWR_LED -> drawn as Net-(D905-A)
+    LED_STA -> drawn as Net-(D1002-A)
+    SER_B -> drawn as Net-(R1006-Pad1)
+    SRCK_B -> drawn as Net-(R1007-Pad1)
+    RCK_B -> drawn as Net-(R1008-Pad1)
+    OC_INA -> drawn as Net-(U1004A--)
+    OC_INB -> drawn as Net-(U1004B--)
+    LAN_EXRES -> drawn as Net-(U1201-EXRES1)
+    LAN_TOCAP -> drawn as Net-(U1201-TOCAP)
+    LAN_LK -> drawn as Net-(J1201-Pad10)
+    LAN_AC -> drawn as Net-(J1201-Pad11)
+  netlist matches the specification exactly
+  ERC: 0 error(s), 4 warning(s)
+       4  warning  pin_to_pin
+  text check: 0 collision(s), 4 pair(s) closer than 1.27 mm
+    mux-v2.kicad_sch: 'SIGNAL-MULTIPLEXER v2 FÜR DEN PROBOTER' is 0.52 mm from 'Vier Prüfspitzen auf Oszilloskop, Multimeter, Generator und Durchgangstest, zwei Leistungspfade und ein Lastpfad für den Prüfling.' at (
+    control.kicad_sch: 'VCOIL_OK' is 0.67 mm from 'RUN' at (188.84, 123.74) (stack, want 0.85)
+    powerA.kicad_sch: 'Bereich 8 V / 5 A. F601 (6,3 A träge) schützt Leitungen und Kontakte, nicht den Prüfling.' is 0.52 mm from 'Im Betrieb zeigt der 10-mOhm-Shunt mit INA240A1 0,2 V/A am Oszilloskop. Im Ruhestrombe
+    powerB.kicad_sch: 'Bereich 30 V / 2 A. F701 (2,5 A träge) schützt Leitungen und Kontakte, nicht den Prüfling.' is 0.52 mm from 'Im Betrieb zeigt der 10-mOhm-Shunt mit INA240A1 0,2 V/A am Oszilloskop. Im Ruhestromb
+
+real	0m54.784s
+user	0m0.000s
+sys	0m0.047s

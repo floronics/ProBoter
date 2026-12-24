@@ -1,0 +1,3 @@
+Texte mit eigenem Zeilenabstand: 0
+F Druck 772 mm2, Oeffnungen 2568 mm2, Ueberdeckung 0.0 mm2
+B Druck 68 mm2, Oeffnungen 930 mm2, Ueberdeckung 0.0 mm2

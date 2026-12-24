@@ -1,0 +1,2334 @@
+{
+  "created_utc": "2026-12-24T00:25:58+00:00",
+  "baseline": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\mux-v2.kicad_pcb",
+  "candidate": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\kandidat5\\mux-v2.kicad_pcb",
+  "checks": {
+    "provenance": {
+      "baseline_sha256": "458daf343b7d079c5685a363a17e8883d55014fdda9003c4aee36398656b38c8",
+      "candidate_sha256": "df4504c5565eb10d6d30ff13d94589e49f842336c1f5992aac3fe5e9e30d3514",
+      "plan_source_sha256": "458daf343b7d079c5685a363a17e8883d55014fdda9003c4aee36398656b38c8",
+      "runtime": "10.0.3",
+      "techtree": {
+        "commit": "e8523bb482056efe56793fb736cf420d2705d69c",
+        "dirty": false
+      },
+      "pass": true
+    },
+    "inventory": {
+      "counts_before": {
+        "ground:intra": 0,
+        "highspeed:intra": 0,
+        "power:intra": 0,
+        "signal:intra": 0
+      },
+      "counts_after": {
+        "ground:intra": 0,
+        "highspeed:intra": 0,
+        "power:intra": 0,
+        "signal:intra": 0
+      },
+      "worse_nets": [],
+      "pass_progress": true
+    },
+    "scope": {
+      "plan_nets": [
+        "/BYP_EN_A",
+        "/BYP_EN_B",
+        "/LAN/LAN_TCT",
+        "/Leistungspfad A/PA_M",
+        "/Leistungspfad A/PA_OUT",
+        "/Leistungspfad B/PB_M",
+        "/Leistungspfad B/PB_OUT",
+        "/Steuerung/BYP_RD_A",
+        "/Steuerung/BYP_RD_B",
+        "GND",
+        "GND24",
+        "Net-(J1201-Pad11)",
+        "PGND",
+        "SHIELD_LAN"
+      ],
+      "out_of_scope_copper": [],
+      "removed_items": 103,
+      "planned_adjustments": 103,
+      "unplanned_footprint_moves": [],
+      "out_of_scope_zones": [],
+      "pass_scope": true
+    },
+    "surface": {
+      "layers": [
+        "F.Mask",
+        "B.Mask",
+        "F.SilkS",
+        "B.SilkS"
+      ],
+      "files": 4,
+      "changed": [
+        "B_Mask.gbs",
+        "B_Silkscreen.gbo",
+        "F_Mask.gts",
+        "F_Silkscreen.gto"
+      ],
+      "pass": false
+    },
+    "drc": {
+      "before": 106,
+      "after": 0,
+      "added": [],
+      "removed": [
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 2,3250 mm)",
+          "positions": [
+            [
+              139.5,
+              113.5
+            ],
+            [
+              139.5,
+              116.325
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 2,1250 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              139.5,
+              116.325
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 1,9500 mm)",
+          "positions": [
+            [
+              143.5,
+              113.7
+            ],
+            [
+              143.5,
+              116.15
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 1,9500 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              143.5,
+              116.15
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,4579 mm)",
+          "positions": [
+            [
+              220.66,
+              119.12
+            ],
+            [
+              222.03,
+              119.75
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 1,0079 mm)",
+          "positions": [
+            [
+              220.66,
+              119.12
+            ],
+            [
+              222.03,
+              119.75
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 1,0656 mm)",
+          "positions": [
+            [
+              216.075,
+              117.76
+            ],
+            [
+              217.2,
+              116.075
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,9996 mm)",
+          "positions": [
+            [
+              218.37,
+              116.075
+            ],
+            [
+              218.725,
+              114.6
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 1,3663 mm)",
+          "positions": [
+            [
+              215.2,
+              117.76
+            ],
+            [
+              217.2,
+              116.075
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,9305 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              218.37,
+              116.075
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 1,2910 mm)",
+          "positions": [
+            [
+              216.425,
+              114.6
+            ],
+            [
+              217.2,
+              116.075
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 0,4000 mm)",
+          "positions": [
+            [
+              41.6,
+              161.6
+            ],
+            [
+              42.8,
+              121.5
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,9005 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              217.2,
+              116.075
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,4300 mm)",
+          "positions": [
+            [
+              218.37,
+              116.83
+            ],
+            [
+              219.2,
+              115.075
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 0,4000 mm)",
+          "positions": [
+            [
+              41.6,
+              161.6
+            ],
+            [
+              42.8,
+              105.5
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,8305 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              218.37,
+              116.83
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,2005 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              218.37,
+              116.83
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 0,4000 mm)",
+          "positions": [
+            [
+              41.6,
+              161.6
+            ],
+            [
+              42.8,
+              117.5
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,4284 mm)",
+          "positions": [
+            [
+              224.8,
+              132.3
+            ],
+            [
+              226.51,
+              131.305
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 1,4784 mm)",
+          "positions": [
+            [
+              224.8,
+              132.3
+            ],
+            [
+              226.51,
+              115.815
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,2505 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              218.37,
+              116.83
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,2505 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              218.37,
+              116.83
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,4872 mm)",
+          "positions": [
+            [
+              218.37,
+              116.83
+            ],
+            [
+              223.617,
+              117.717
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,4100 mm)",
+          "positions": [
+            [
+              225.6,
+              128.4
+            ],
+            [
+              226.51,
+              115.815
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,2005 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              226.51,
+              115.815
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,2005 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              226.51,
+              115.815
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,2005 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              226.51,
+              115.815
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 1,0710 mm)",
+          "positions": [
+            [
+              219.2,
+              119.7
+            ],
+            [
+              220.66,
+              119.12
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,2005 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              220.66,
+              119.12
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,2005 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              220.66,
+              119.12
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,2005 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              220.66,
+              119.12
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,2005 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              220.66,
+              119.12
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,3150 mm)",
+          "positions": [
+            [
+              223.965,
+              115.815
+            ],
+            [
+              224.56,
+              115.0
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,4100 mm)",
+          "positions": [
+            [
+              225.6,
+              123.6
+            ],
+            [
+              226.51,
+              115.815
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,2005 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              223.965,
+              115.815
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,9425 mm)",
+          "positions": [
+            [
+              219.2,
+              119.7
+            ],
+            [
+              220.66,
+              119.12
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 0,4000 mm)",
+          "positions": [
+            [
+              41.6,
+              161.6
+            ],
+            [
+              42.8,
+              133.5
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 0,4000 mm)",
+          "positions": [
+            [
+              41.6,
+              161.6
+            ],
+            [
+              42.8,
+              137.5
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 2,4000 mm)",
+          "positions": [
+            [
+              139.5,
+              114.675
+            ],
+            [
+              139.5,
+              117.5
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 0,4000 mm)",
+          "positions": [
+            [
+              41.6,
+              161.6
+            ],
+            [
+              42.8,
+              157.5
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,9991 mm)",
+          "positions": [
+            [
+              220.66,
+              119.12
+            ],
+            [
+              223.9,
+              118.0
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 2,8000 mm)",
+          "positions": [
+            [
+              41.6,
+              161.6
+            ],
+            [
+              44.9,
+              100.5
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Trennstelle 24 V\" Freiraum 3,0000 mm; tats\u00e4chlich 2,5750 mm)",
+          "positions": [
+            [
+              197.7,
+              159.7
+            ],
+            [
+              200.4,
+              136.0
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,5528 mm)",
+          "positions": [
+            [
+              220.66,
+              119.12
+            ],
+            [
+              223.617,
+              117.717
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 2,2250 mm)",
+          "positions": [
+            [
+              143.5,
+              114.85
+            ],
+            [
+              143.5,
+              117.5
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,4112 mm)",
+          "positions": [
+            [
+              226.51,
+              131.305
+            ],
+            [
+              228.2,
+              132.3
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 1,4612 mm)",
+          "positions": [
+            [
+              226.51,
+              115.815
+            ],
+            [
+              228.2,
+              132.3
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 0,4000 mm)",
+          "positions": [
+            [
+              41.6,
+              161.6
+            ],
+            [
+              42.8,
+              145.5
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 1,4942 mm)",
+          "positions": [
+            [
+              225.6,
+              128.4
+            ],
+            [
+              226.51,
+              131.305
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 0,4000 mm)",
+          "positions": [
+            [
+              41.6,
+              161.6
+            ],
+            [
+              42.8,
+              153.5
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,7200 mm)",
+          "positions": [
+            [
+              225.29,
+              120.34
+            ],
+            [
+              226.51,
+              115.815
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Trennstelle 24 V\" Freiraum 3,0000 mm; tats\u00e4chlich 2,4000 mm)",
+          "positions": [
+            [
+              197.7,
+              159.7
+            ],
+            [
+              200.4,
+              136.0
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Trennstelle 24 V\" Freiraum 3,0000 mm; tats\u00e4chlich 2,4000 mm)",
+          "positions": [
+            [
+              197.7,
+              159.7
+            ],
+            [
+              200.4,
+              136.0
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Trennstelle 24 V\" Freiraum 3,0000 mm; tats\u00e4chlich 2,4000 mm)",
+          "positions": [
+            [
+              197.7,
+              159.7
+            ],
+            [
+              200.4,
+              136.0
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Trennstelle 24 V\" Freiraum 3,0000 mm; tats\u00e4chlich 2,4000 mm)",
+          "positions": [
+            [
+              197.7,
+              159.7
+            ],
+            [
+              200.4,
+              136.0
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 0,4000 mm)",
+          "positions": [
+            [
+              41.6,
+              161.6
+            ],
+            [
+              42.8,
+              125.5
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 0,4000 mm)",
+          "positions": [
+            [
+              41.6,
+              161.6
+            ],
+            [
+              42.8,
+              109.5
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 1,3243 mm)",
+          "positions": [
+            [
+              220.66,
+              119.12
+            ],
+            [
+              221.6,
+              115.6
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,5635 mm)",
+          "positions": [
+            [
+              224.56,
+              115.0
+            ],
+            [
+              226.51,
+              115.815
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,5091 mm)",
+          "positions": [
+            [
+              220.66,
+              119.12
+            ],
+            [
+              224.56,
+              115.0
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 0,4000 mm)",
+          "positions": [
+            [
+              41.6,
+              161.6
+            ],
+            [
+              42.8,
+              113.5
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Trennstelle 24 V\" Freiraum 3,0000 mm; tats\u00e4chlich 2,3706 mm)",
+          "positions": [
+            [
+              198.625,
+              159.7
+            ],
+            [
+              201.1,
+              161.0
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Trennstelle 24 V\" Freiraum 3,0000 mm; tats\u00e4chlich 2,5776 mm)",
+          "positions": [
+            [
+              198.625,
+              159.7
+            ],
+            [
+              201.1,
+              158.0
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 0,9750 mm)",
+          "positions": [
+            [
+              143.5,
+              114.85
+            ],
+            [
+              143.5,
+              116.15
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 2,0250 mm)",
+          "positions": [
+            [
+              40.6,
+              100.5
+            ],
+            [
+              143.5,
+              114.85
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Trennstelle 24 V\" Freiraum 3,0000 mm; tats\u00e4chlich 1,6500 mm)",
+          "positions": [
+            [
+              198.625,
+              159.7
+            ],
+            [
+              200.4,
+              136.0
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 0,4000 mm)",
+          "positions": [
+            [
+              41.6,
+              161.6
+            ],
+            [
+              42.8,
+              149.5
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 1,1710 mm)",
+          "positions": [
+            [
+              218.149,
+              118.936
+            ],
+            [
+              218.37,
+              116.075
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,8916 mm)",
+          "positions": [
+            [
+              218.149,
+              118.284
+            ],
+            [
+              218.37,
+              116.075
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 1,2000 mm)",
+          "positions": [
+            [
+              41.6,
+              161.6
+            ],
+            [
+              43.6,
+              101.2
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 1,3250 mm)",
+          "positions": [
+            [
+              139.5,
+              114.675
+            ],
+            [
+              139.5,
+              116.325
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 2,2000 mm)",
+          "positions": [
+            [
+              40.6,
+              100.5
+            ],
+            [
+              139.5,
+              114.675
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 2,8000 mm)",
+          "positions": [
+            [
+              41.6,
+              161.6
+            ],
+            [
+              45.2,
+              156.6
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 0,4000 mm)",
+          "positions": [
+            [
+              41.6,
+              161.6
+            ],
+            [
+              42.8,
+              141.5
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 2,9200 mm)",
+          "positions": [
+            [
+              41.6,
+              161.6
+            ],
+            [
+              45.32,
+              129.22
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 0,4000 mm)",
+          "positions": [
+            [
+              41.6,
+              161.6
+            ],
+            [
+              42.8,
+              129.5
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,9996 mm)",
+          "positions": [
+            [
+              217.2,
+              116.075
+            ],
+            [
+              218.725,
+              114.6
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,5516 mm)",
+          "positions": [
+            [
+              216.425,
+              114.6
+            ],
+            [
+              217.2,
+              116.075
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 1,2171 mm)",
+          "positions": [
+            [
+              218.37,
+              116.075
+            ],
+            [
+              220.325,
+              113.0
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,5300 mm)",
+          "positions": [
+            [
+              218.37,
+              116.075
+            ],
+            [
+              219.2,
+              115.075
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 1,1750 mm)",
+          "positions": [
+            [
+              218.37,
+              116.075
+            ],
+            [
+              218.725,
+              114.6
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,5210 mm)",
+          "positions": [
+            [
+              219.2,
+              119.7
+            ],
+            [
+              220.66,
+              119.12
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 2,6800 mm)",
+          "positions": [
+            [
+              41.6,
+              161.6
+            ],
+            [
+              45.08,
+              117.2
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,7210 mm)",
+          "positions": [
+            [
+              219.2,
+              119.7
+            ],
+            [
+              220.66,
+              119.12
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,6350 mm)",
+          "positions": [
+            [
+              217.2,
+              116.075
+            ],
+            [
+              217.625,
+              117.76
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,6628 mm)",
+          "positions": [
+            [
+              216.075,
+              117.76
+            ],
+            [
+              217.2,
+              116.075
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,9250 mm)",
+          "positions": [
+            [
+              214.975,
+              116.05
+            ],
+            [
+              217.2,
+              116.075
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 2,9000 mm)",
+          "positions": [
+            [
+              40.6,
+              100.5
+            ],
+            [
+              168.15,
+              135.6
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,2505 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              220.66,
+              119.12
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,2505 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              220.66,
+              119.12
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,2005 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              226.51,
+              131.305
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,2005 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              226.51,
+              131.305
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Trennstelle 24 V an C905\" Freiraum 1,7500 mm; tats\u00e4chlich 1,2000 mm)",
+          "positions": [
+            [
+              198.625,
+              159.7
+            ],
+            [
+              200.4,
+              136.0
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,2505 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              226.51,
+              131.305
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,2505 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              226.51,
+              131.305
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,2505 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              226.51,
+              115.815
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,2505 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              226.51,
+              115.815
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"PGND zu GND\" Freiraum 3,0000 mm; tats\u00e4chlich 2,1980 mm)",
+          "positions": [
+            [
+              40.6,
+              100.5
+            ],
+            [
+              137.75,
+              99.045
+            ]
+          ]
+        },
+        {
+          "type": "clearance",
+          "severity": "error",
+          "description": "Freiraum-Versto\u00df (Regel \"Schirm LAN\" Freiraum 1,5000 mm; tats\u00e4chlich 0,2005 mm)",
+          "positions": [
+            [
+              40.6,
+              30.6
+            ],
+            [
+              217.2,
+              116.075
+            ]
+          ]
+        },
+        {
+          "type": "lib_footprint_mismatch",
+          "severity": "warning",
+          "description": "Footprint \"AMASS_XT30UPB-F_Schmal\" stimmt nicht mit Kopie in Bibliothek \"mux\" \u00fcberein.",
+          "positions": [
+            [
+              80.2,
+              165.5
+            ]
+          ]
+        },
+        {
+          "type": "lib_footprint_mismatch",
+          "severity": "warning",
+          "description": "Footprint \"AMASS_XT30UPB-F_Schmal\" stimmt nicht mit Kopie in Bibliothek \"mux\" \u00fcberein.",
+          "positions": [
+            [
+              154.5,
+              165.5
+            ]
+          ]
+        },
+        {
+          "type": "lib_footprint_mismatch",
+          "severity": "warning",
+          "description": "Footprint \"AMASS_XT30UPB-F_Schmal\" stimmt nicht mit Kopie in Bibliothek \"mux\" \u00fcberein.",
+          "positions": [
+            [
+              127.2,
+              165.5
+            ]
+          ]
+        },
+        {
+          "type": "lib_footprint_mismatch",
+          "severity": "warning",
+          "description": "Footprint \"Converter_DEXU_URB24xxYMD-20WR3_THT\" stimmt nicht mit Kopie in Bibliothek \"mux\" \u00fcberein.",
+          "positions": [
+            [
+              191.5,
+              145.0
+            ]
+          ]
+        },
+        {
+          "type": "silk_overlap",
+          "severity": "warning",
+          "description": "Best\u00fcckungsdruck-Freiraum (Einschr\u00e4nkungen aus Platinenkonfiguration zum Best\u00fcckungsdruck Freiraum 0,1000 mm; tats\u00e4chlich 0,0691 mm)",
+          "positions": [
+            [
+              182.35,
+              41.0
+            ],
+            [
+              183.761,
+              44.55
+            ]
+          ]
+        },
+        {
+          "type": "silk_overlap",
+          "severity": "warning",
+          "description": "Best\u00fcckungsdruck-Freiraum (Einschr\u00e4nkungen aus Platinenkonfiguration zum Best\u00fcckungsdruck Freiraum 0,1000 mm; tats\u00e4chlich 0,0978 mm)",
+          "positions": [
+            [
+              218.24,
+              31.74
+            ],
+            [
+              220.2,
+              41.0
+            ]
+          ]
+        },
+        {
+          "type": "silk_overlap",
+          "severity": "warning",
+          "description": "Best\u00fcckungsdruck-Freiraum (Einschr\u00e4nkungen aus Platinenkonfiguration zum Best\u00fcckungsdruck Freiraum 0,1000 mm; tats\u00e4chlich 0,0652 mm)",
+          "positions": [
+            [
+              114.45,
+              48.11
+            ],
+            [
+              120.457,
+              46.698
+            ]
+          ]
+        }
+      ],
+      "moved": [],
+      "blocking_added": [],
+      "unconnected_before": 0,
+      "unconnected_after": 0,
+      "schematic_parity_after": 199,
+      "capped_categories": [],
+      "pass_no_new_violations": true,
+      "kicad": "10.0.3",
+      "capped_resolved": {}
+    },
+    "krt": {
+      "exit_codes": {
+        "connected": 0,
+        "drc": 0,
+        "stubs-BYP_EN_A": 0,
+        "cycles-BYP_EN_A": 0,
+        "stubs-BYP_EN_B": 0,
+        "cycles-BYP_EN_B": 0,
+        "stubs-LAN_LAN_TCT": 0,
+        "cycles-LAN_LAN_TCT": 0,
+        "stubs-Leistungspfad_A_PA_M": 0,
+        "cycles-Leistungspfad_A_PA_M": 0,
+        "stubs-Leistungspfad_A_PA_OUT": 0,
+        "cycles-Leistungspfad_A_PA_OUT": 0,
+        "stubs-Leistungspfad_B_PB_M": 0,
+        "cycles-Leistungspfad_B_PB_M": 0,
+        "stubs-Leistungspfad_B_PB_OUT": 0,
+        "cycles-Leistungspfad_B_PB_OUT": 0,
+        "stubs-Steuerung_BYP_RD_A": 0,
+        "cycles-Steuerung_BYP_RD_A": 0,
+        "stubs-Steuerung_BYP_RD_B": 0,
+        "cycles-Steuerung_BYP_RD_B": 0,
+        "stubs-GND": 0,
+        "cycles-GND": 0,
+        "stubs-GND24": 0,
+        "cycles-GND24": 0,
+        "stubs-Net-_J1201-Pad11": 0,
+        "cycles-Net-_J1201-Pad11": 0,
+        "stubs-PGND": 0,
+        "cycles-PGND": 0,
+        "stubs-SHIELD_LAN": 0,
+        "cycles-SHIELD_LAN": 0
+      },
+      "skipped": false
+    },
+    "geometry": {
+      "new_tracks": 33,
+      "hard": {},
+      "review": {
+        "short_pad_exit": 6,
+        "pad_exit_off_axis": 1,
+        "sparse_stitching": 1
+      },
+      "pass": true
+    },
+    "renders": {
+      "layers": [
+        "B.Cu",
+        "F.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ],
+      "files": [
+        "render-B_Cu.svg",
+        "render-F_Cu.svg",
+        "render-In1_Cu.svg",
+        "render-In2_Cu.svg"
+      ],
+      "bounds_mm": null
+    },
+    "pair_reference": {
+      "nets": {
+        "/LAN/LAN_RXC_N": {
+          "length_mm": 6.328,
+          "uncovered_length_mm": 0.0,
+          "uncovered": [],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/LAN/LAN_RXC_P": {
+          "length_mm": 8.524,
+          "uncovered_length_mm": 0.0,
+          "uncovered": [],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/LAN/LAN_RX_N": {
+          "length_mm": 3.408,
+          "uncovered_length_mm": 3.408,
+          "uncovered": [
+            {
+              "layer": "F.Cu",
+              "xy": [
+                218.692,
+                122.56
+              ],
+              "length_mm": 2.135,
+              "covered": 0.995
+            },
+            {
+              "layer": "F.Cu",
+              "xy": [
+                220.21,
+                122.11
+              ],
+              "length_mm": 1.273,
+              "covered": 0.302
+            }
+          ],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/LAN/LAN_RX_P": {
+          "length_mm": 9.821,
+          "uncovered_length_mm": 9.015,
+          "uncovered": [
+            {
+              "layer": "F.Cu",
+              "xy": [
+                221.66,
+                120.66
+              ],
+              "length_mm": 0.764,
+              "covered": 0.167
+            },
+            {
+              "layer": "F.Cu",
+              "xy": [
+                221.93,
+                122.56
+              ],
+              "length_mm": 3.26,
+              "covered": 0.9
+            },
+            {
+              "layer": "F.Cu",
+              "xy": [
+                222.565,
+                124.825
+              ],
+              "length_mm": 1.796,
+              "covered": 0.455
+            },
+            {
+              "layer": "F.Cu",
+              "xy": [
+                219.792,
+                120.39
+              ],
+              "length_mm": 3.195,
+              "covered": 0.235
+            }
+          ],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/LAN/LAN_TX_N": {
+          "length_mm": 11.994,
+          "uncovered_length_mm": 1.344,
+          "uncovered": [
+            {
+              "layer": "F.Cu",
+              "xy": [
+                220.185,
+                126.265
+              ],
+              "length_mm": 1.344,
+              "covered": 0.329
+            }
+          ],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/LAN/LAN_TX_P": {
+          "length_mm": 17.643,
+          "uncovered_length_mm": 14.776,
+          "uncovered": [
+            {
+              "layer": "F.Cu",
+              "xy": [
+                220.175,
+                125.43
+              ],
+              "length_mm": 2.45,
+              "covered": 0.844
+            },
+            {
+              "layer": "F.Cu",
+              "xy": [
+                216.16,
+                125.43
+              ],
+              "length_mm": 5.58,
+              "covered": 0.937
+            },
+            {
+              "layer": "F.Cu",
+              "xy": [
+                217.2,
+                127.487
+              ],
+              "length_mm": 0.875,
+              "covered": 0.44
+            },
+            {
+              "layer": "F.Cu",
+              "xy": [
+                222.565,
+                127.365
+              ],
+              "length_mm": 1.796,
+              "covered": 0.373
+            },
+            {
+              "layer": "F.Cu",
+              "xy": [
+                218.95,
+                125.19
+              ],
+              "length_mm": 0.48,
+              "covered": 0.212
+            },
+            {
+              "layer": "F.Cu",
+              "xy": [
+                221.93,
+                126.345
+              ],
+              "length_mm": 0.77,
+              "covered": 0.983
+            },
+            {
+              "layer": "B.Cu",
+              "xy": [
+                218.95,
+                125.125
+              ],
+              "length_mm": 0.35,
+              "covered": 0.094
+            },
+            {
+              "layer": "B.Cu",
+              "xy": [
+                218.075,
+                126.175
+              ],
+              "length_mm": 2.475,
+              "covered": 0.592
+            }
+          ],
+          "vias": 2,
+          "vias_without_return": []
+        },
+        "/LAN/LAN_XI": {
+          "length_mm": 9.196,
+          "uncovered_length_mm": 0.0,
+          "uncovered": [],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/LAN/LAN_XO": {
+          "length_mm": 8.896,
+          "uncovered_length_mm": 2.743,
+          "uncovered": [
+            {
+              "layer": "F.Cu",
+              "xy": [
+                202.609,
+                124.3
+              ],
+              "length_mm": 1.357,
+              "covered": 0.966
+            },
+            {
+              "layer": "F.Cu",
+              "xy": [
+                201.76,
+                124.47
+              ],
+              "length_mm": 0.481,
+              "covered": 0.686
+            },
+            {
+              "layer": "F.Cu",
+              "xy": [
+                201.27,
+                124.32
+              ],
+              "length_mm": 0.905,
+              "covered": 0.867
+            }
+          ],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/Pr\u00fcfspitze 1/P1_A": {
+          "length_mm": 21.375,
+          "uncovered_length_mm": 0.0,
+          "uncovered": [],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/Pr\u00fcfspitze 1/P1_B": {
+          "length_mm": 10.5,
+          "uncovered_length_mm": 0.0,
+          "uncovered": [],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/Pr\u00fcfspitze 1/P1_C": {
+          "length_mm": 8.118,
+          "uncovered_length_mm": 0.0,
+          "uncovered": [],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/Pr\u00fcfspitze 1/PROBE1": {
+          "length_mm": 6.05,
+          "uncovered_length_mm": 6.05,
+          "uncovered": [
+            {
+              "layer": "F.Cu",
+              "xy": [
+                102.2,
+                37.225
+              ],
+              "length_mm": 6.05,
+              "covered": 0.81
+            }
+          ],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/Pr\u00fcfspitze 2/P2_A": {
+          "length_mm": 19.658,
+          "uncovered_length_mm": 0.0,
+          "uncovered": [],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/Pr\u00fcfspitze 2/P2_B": {
+          "length_mm": 18.204,
+          "uncovered_length_mm": 8.8,
+          "uncovered": [
+            {
+              "layer": "F.Cu",
+              "xy": [
+                137.7,
+                64.35
+              ],
+              "length_mm": 8.8,
+              "covered": 0.984
+            }
+          ],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/Pr\u00fcfspitze 2/P2_C": {
+          "length_mm": 3.934,
+          "uncovered_length_mm": 0.0,
+          "uncovered": [],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/Pr\u00fcfspitze 2/PROBE2": {
+          "length_mm": 6.05,
+          "uncovered_length_mm": 6.05,
+          "uncovered": [
+            {
+              "layer": "F.Cu",
+              "xy": [
+                138.7,
+                37.225
+              ],
+              "length_mm": 6.05,
+              "covered": 0.81
+            }
+          ],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/Pr\u00fcfspitze 2/SC2_K": {
+          "length_mm": 21.717,
+          "uncovered_length_mm": 5.25,
+          "uncovered": [
+            {
+              "layer": "F.Cu",
+              "xy": [
+                127.825,
+                34.2
+              ],
+              "length_mm": 5.25,
+              "covered": 0.785
+            }
+          ],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/Pr\u00fcfspitze 3/P3_A": {
+          "length_mm": 17.796,
+          "uncovered_length_mm": 0.0,
+          "uncovered": [],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/Pr\u00fcfspitze 3/P3_B": {
+          "length_mm": 10.907,
+          "uncovered_length_mm": 2.519,
+          "uncovered": [
+            {
+              "layer": "F.Cu",
+              "xy": [
+                175.766,
+                59.125
+              ],
+              "length_mm": 2.519,
+              "covered": 0.941
+            }
+          ],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/Pr\u00fcfspitze 3/P3_C": {
+          "length_mm": 7.808,
+          "uncovered_length_mm": 5.828,
+          "uncovered": [
+            {
+              "layer": "F.Cu",
+              "xy": [
+                184.275,
+                59.675
+              ],
+              "length_mm": 0.778,
+              "covered": 0.921
+            },
+            {
+              "layer": "F.Cu",
+              "xy": [
+                181.475,
+                59.4
+              ],
+              "length_mm": 5.05,
+              "covered": 0.979
+            }
+          ],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/Pr\u00fcfspitze 3/PROBE3": {
+          "length_mm": 6.05,
+          "uncovered_length_mm": 6.05,
+          "uncovered": [
+            {
+              "layer": "F.Cu",
+              "xy": [
+                175.2,
+                37.225
+              ],
+              "length_mm": 6.05,
+              "covered": 0.81
+            }
+          ],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/Pr\u00fcfspitze 4/P4_A": {
+          "length_mm": 19.696,
+          "uncovered_length_mm": 0.0,
+          "uncovered": [],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/Pr\u00fcfspitze 4/P4_B": {
+          "length_mm": 14.389,
+          "uncovered_length_mm": 0.0,
+          "uncovered": [],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/Pr\u00fcfspitze 4/P4_C": {
+          "length_mm": 3.811,
+          "uncovered_length_mm": 0.0,
+          "uncovered": [],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/Pr\u00fcfspitze 4/PROBE4": {
+          "length_mm": 6.05,
+          "uncovered_length_mm": 6.05,
+          "uncovered": [
+            {
+              "layer": "F.Cu",
+              "xy": [
+                213.2,
+                37.225
+              ],
+              "length_mm": 6.05,
+              "covered": 0.81
+            }
+          ],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/SC1": {
+          "length_mm": 12.06,
+          "uncovered_length_mm": 8.1,
+          "uncovered": [
+            {
+              "layer": "F.Cu",
+              "xy": [
+                87.3,
+                41.625
+              ],
+              "length_mm": 4.15,
+              "covered": 0.967
+            },
+            {
+              "layer": "F.Cu",
+              "xy": [
+                88.7,
+                36.175
+              ],
+              "length_mm": 3.95,
+              "covered": 0.726
+            }
+          ],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/SC1_K": {
+          "length_mm": 12.936,
+          "uncovered_length_mm": 0.0,
+          "uncovered": [],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/SC3": {
+          "length_mm": 6.361,
+          "uncovered_length_mm": 5.3,
+          "uncovered": [
+            {
+              "layer": "F.Cu",
+              "xy": [
+                161.7,
+                36.85
+              ],
+              "length_mm": 5.3,
+              "covered": 0.787
+            }
+          ],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/SC3_K": {
+          "length_mm": 17.38,
+          "uncovered_length_mm": 0.0,
+          "uncovered": [],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/SC4": {
+          "length_mm": 6.982,
+          "uncovered_length_mm": 3.8,
+          "uncovered": [
+            {
+              "layer": "F.Cu",
+              "xy": [
+                199.7,
+                36.1
+              ],
+              "length_mm": 3.8,
+              "covered": 0.717
+            }
+          ],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "/SC4_K": {
+          "length_mm": 15.118,
+          "uncovered_length_mm": 0.0,
+          "uncovered": [],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "Net-(K101-Pad7)": {
+          "length_mm": 2.591,
+          "uncovered_length_mm": 0.0,
+          "uncovered": [],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "Net-(K201-Pad7)": {
+          "length_mm": 2.591,
+          "uncovered_length_mm": 0.0,
+          "uncovered": [],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "Net-(K301-Pad7)": {
+          "length_mm": 6.808,
+          "uncovered_length_mm": 1.909,
+          "uncovered": [
+            {
+              "layer": "F.Cu",
+              "xy": [
+                178.075,
+                47.925
+              ],
+              "length_mm": 1.909,
+              "covered": 0.956
+            }
+          ],
+          "vias": 0,
+          "vias_without_return": []
+        },
+        "Net-(K401-Pad7)": {
+          "length_mm": 2.591,
+          "uncovered_length_mm": 0.0,
+          "uncovered": [],
+          "vias": 0,
+          "vias_without_return": []
+        }
+      },
+      "baseline_uncovered_mm": {
+        "/LAN/LAN_RXC_N": 0.0,
+        "/LAN/LAN_RXC_P": 0.0,
+        "/LAN/LAN_RX_N": 3.408,
+        "/LAN/LAN_RX_P": 8.251,
+        "/LAN/LAN_TX_N": 1.344,
+        "/LAN/LAN_TX_P": 14.776,
+        "/LAN/LAN_XI": 0.0,
+        "/LAN/LAN_XO": 2.743,
+        "/Pr\u00fcfspitze 1/P1_A": 0.0,
+        "/Pr\u00fcfspitze 1/P1_B": 0.0,
+        "/Pr\u00fcfspitze 1/P1_C": 0.0,
+        "/Pr\u00fcfspitze 1/PROBE1": 6.05,
+        "/Pr\u00fcfspitze 2/P2_A": 0.0,
+        "/Pr\u00fcfspitze 2/P2_B": 8.8,
+        "/Pr\u00fcfspitze 2/P2_C": 0.0,
+        "/Pr\u00fcfspitze 2/PROBE2": 6.05,
+        "/Pr\u00fcfspitze 2/SC2_K": 5.25,
+        "/Pr\u00fcfspitze 3/P3_A": 0.0,
+        "/Pr\u00fcfspitze 3/P3_B": 2.519,
+        "/Pr\u00fcfspitze 3/P3_C": 5.828,
+        "/Pr\u00fcfspitze 3/PROBE3": 6.05,
+        "/Pr\u00fcfspitze 4/P4_A": 0.0,
+        "/Pr\u00fcfspitze 4/P4_B": 0.0,
+        "/Pr\u00fcfspitze 4/P4_C": 0.0,
+        "/Pr\u00fcfspitze 4/PROBE4": 6.05,
+        "/SC1": 8.1,
+        "/SC1_K": 0.0,
+        "/SC3": 5.3,
+        "/SC3_K": 0.0,
+        "/SC4": 3.8,
+        "/SC4_K": 0.0,
+        "Net-(K101-Pad7)": 0.0,
+        "Net-(K201-Pad7)": 0.0,
+        "Net-(K301-Pad7)": 1.909,
+        "Net-(K401-Pad7)": 0.0
+      },
+      "worse": [
+        "/LAN/LAN_RX_P"
+      ],
+      "open_in_scope": [],
+      "pass": false
+    },
+    "current_capacity": {
+      "skipped": "no changed net with a configured current"
+    }
+  },
+  "advisories": [
+    "power/ground copper changed without a configured current (layout.audits.currents): current and thermal evidence required for ['/Leistungspfad A/PA_M', '/Leistungspfad A/PA_OUT', '/Leistungspfad B/PB_M', '/Leistungspfad B/PB_OUT', 'GND', 'GND24', 'PGND', 'SHIELD_LAN']",
+    "footprints moved: assembly and access check required",
+    "visual review of the renders required"
+  ],
+  "hard_failures": [],
+  "review_items": [
+    "geometry: {'short_pad_exit': 6, 'pad_exit_off_axis': 1, 'sparse_stitching': 1} (see geometry.json)",
+    "pair reference: coverage or return vias got worse for ['/LAN/LAN_RX_P']"
+  ],
+  "verdict": "review"
+}

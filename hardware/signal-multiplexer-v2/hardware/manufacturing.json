@@ -1,0 +1,1032 @@
+{
+ "manufacturer": "JLCPCB",
+ "status": "routing",
+ "source_snapshot": "jlcpcb-capabilities-2026-09-26",
+ "stackup": {
+  "id": "JLC04161H-7628",
+  "layers": 4,
+  "thickness_mm": 1.6,
+  "outer_oz": 1,
+  "inner_oz": 0.5
+ },
+ "rules": {
+  "track_width_mm": 0.2,
+  "clearance_mm": 0.15,
+  "via_diameter_mm": 0.6,
+  "via_drill_mm": 0.3
+ },
+ "cost": {
+  "status": "preferred_unquoted",
+  "rationale": "4 Lagen 1,6 mm mit Standardaufbau ohne Aufpreis, Vias ab 0,6/0,3 mm; Angebot erst nach Freigabe durch Luis"
+ },
+ "controlled_nets": [
+  {
+   "nets": [
+    "/Prüfspitze 1/PROBE1"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/Prüfspitze 1/P1_A"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/Prüfspitze 1/P1_B"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/Prüfspitze 1/P1_C"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/SC1_K"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "Net-(K101-Pad7)"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/SC1"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/Prüfspitze 2/PROBE2"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/Prüfspitze 2/P2_A"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/Prüfspitze 2/P2_B"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/Prüfspitze 2/P2_C"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/Prüfspitze 2/SC2_K"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "Net-(K201-Pad7)"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/Prüfspitze 3/PROBE3"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/Prüfspitze 3/P3_A"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/Prüfspitze 3/P3_B"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/Prüfspitze 3/P3_C"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/SC3_K"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "Net-(K301-Pad7)"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/SC3"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/Prüfspitze 4/PROBE4"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/Prüfspitze 4/P4_A"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/Prüfspitze 4/P4_B"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/Prüfspitze 4/P4_C"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/SC4_K"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "Net-(K401-Pad7)"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/SC4"
+   ],
+   "netclass": "RF50",
+   "type": "single_ended",
+   "requirement_source": "konzept.md: Messwege des Oszilloskops, 50-Ohm-Koaxialanschluss SMA",
+   "target_ohm": 50,
+   "tolerance_percent": 10,
+   "width_mm": 0.33,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.33,
+    "calculated_ohm": 50.8
+   }
+  },
+  {
+   "nets": [
+    "/LAN/LAN_TX_N",
+    "/LAN/LAN_TX_P"
+   ],
+   "netclass": "ETH100",
+   "type": "differential",
+   "requirement_source": "IEEE 802.3 100BASE-TX, W5500 Datenblatt",
+   "target_ohm": 100,
+   "tolerance_percent": 10,
+   "skew_max_mm": 10.0,
+   "width_mm": 0.21,
+   "gap_mm": 0.15,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.21,
+    "gap_mm": 0.15,
+    "calculated_ohm": 101.8
+   }
+  },
+  {
+   "nets": [
+    "/LAN/LAN_RX_N",
+    "/LAN/LAN_RX_P"
+   ],
+   "netclass": "ETH100",
+   "type": "differential",
+   "requirement_source": "IEEE 802.3 100BASE-TX, W5500 Datenblatt",
+   "target_ohm": 100,
+   "tolerance_percent": 10,
+   "skew_max_mm": 10.0,
+   "width_mm": 0.21,
+   "gap_mm": 0.15,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.21,
+    "gap_mm": 0.15,
+    "calculated_ohm": 101.8
+   }
+  },
+  {
+   "nets": [
+    "/LAN/LAN_RXC_N",
+    "/LAN/LAN_RXC_P"
+   ],
+   "netclass": "ETH100",
+   "type": "differential",
+   "requirement_source": "IEEE 802.3 100BASE-TX, W5500 Datenblatt",
+   "target_ohm": 100,
+   "tolerance_percent": 10,
+   "skew_max_mm": 10.0,
+   "width_mm": 0.21,
+   "gap_mm": 0.15,
+   "layers": [
+    "F.Cu"
+   ],
+   "references": {
+    "F.Cu": "In1.Cu"
+   },
+   "solver": {
+    "kind": "field_solver",
+    "verified": true,
+    "stackup_id": "JLC04161H-7628",
+    "evidence_file": "validation/2026-12-23-impedanz/ergebnis.txt",
+    "sha256": "3fed354f6ed92db08bb5cd729d9a46406e4b2b3eb55f5fcae67fc166384bae4d",
+    "layers": [
+     "F.Cu"
+    ],
+    "references": {
+     "F.Cu": "In1.Cu"
+    },
+    "width_mm": 0.21,
+    "gap_mm": 0.15,
+    "calculated_ohm": 101.8
+   }
+  }
+ ],
+ "serial_mark": {
+  "size_mm": 8,
+  "side": "front",
+  "evidence_file": "validation/2026-12-24-review4/serial_mark.json",
+  "sha256": "b695646111605dd4bdcb62a54be607979f6f876b485432d70e171a8697870607"
+ },
+ "probe_access": {
+  "matrix_file": "test_strategy/testpoint_matrix.csv",
+  "accepted_flips": [],
+  "evidence_file": "validation/2026-12-24-review4/probe_access.json",
+  "sha256": "31b91a49696e7b05cb93da225126f60daeb0f173bb1b593187603a2793f206a6"
+ },
+ "mounting_holes": {
+  "screw": "ISO 7380-1",
+  "screw_holes": [
+   "H1",
+   "H2",
+   "H3",
+   "H4"
+  ],
+  "other_holes": {
+   "J1201": "Rastzapfen der RJ45-Buchse, keine Schraube"
+  },
+  "evidence_file": "validation/2026-12-24-review4/mounting_holes.json",
+  "sha256": "a054d2df721aa6625835c366b92d8bcb4e877922a9179191175ac215778e6eb5"
+ },
+ "geometry_audit": {
+  "passed": true,
+  "board_sha256": "a647fafbca490d41fd8f8d7eed70837c854b78a813022a2d240c3dc0a2f5edf3",
+  "evidence_file": "validation/2026-12-24-review4/geometry.json",
+  "sha256": "241e2fd826de6b4a7c555bd000e78c6196a208b250b5b265f00676d3e781d88e"
+ },
+ "pair_audit": {
+  "evidence_file": "validation/2026-12-24-review4/pair_geometry.json",
+  "sha256": "29f866278c0ea4a5269e349e2b778162a5183c218f9d3005e4601393a97c9738"
+ }
+}

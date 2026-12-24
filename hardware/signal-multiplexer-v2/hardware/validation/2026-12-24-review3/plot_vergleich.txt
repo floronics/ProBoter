@@ -1,0 +1,14 @@
+Fertigungsplot der Platine 6ae44d82 (Runde 2) gegen fe37f3d4 (Runde 3), sha256 ohne Datumszeilen, Zeilen sortiert
+gleich  mux-v2-B_Cu.gbl 4de0a9d2e8a280fc
+gleich  mux-v2-B_Mask.gbs cce5744f0cc892f4
+gleich  mux-v2-B_Paste.gbp cf5aabf006906eea
+anders  mux-v2-B_Silkscreen.gbo 77b0200962cc5371 35000b79f50a04e6
+gleich  mux-v2-Edge_Cuts.gm1 1d456299fc037e74
+gleich  mux-v2-F_Cu.gtl 2db7483eb1c995fb
+gleich  mux-v2-F_Mask.gts ffe896b28fd382ae
+gleich  mux-v2-F_Paste.gtp 371d59e21d36d943
+anders  mux-v2-F_Silkscreen.gto 2c4331f445f15903 91eb1e036866bbc3
+gleich  mux-v2-In1_Cu.g1 624cf7966d46ee10
+gleich  mux-v2-In2_Cu.g2 2609d6189d8d5184
+gleich  mux-v2-NPTH.drl 1e2cff081fe2e28a
+gleich  mux-v2-PTH.drl b0d6eda2620527be

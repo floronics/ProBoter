@@ -1,0 +1,457 @@
+{
+  "check": "probe_access",
+  "board": "mux-v2.kicad_pcb",
+  "board_sha256": "458daf343b7d079c5685a363a17e8883d55014fdda9003c4aee36398656b38c8",
+  "matrix_sha256": "5099de2ed0af58a40293ca69b286a457c17ba682fc00dc398d3cf72c50cda558",
+  "verdict": "pass",
+  "side": "B.Cu",
+  "points": [
+    {
+      "testpoint": "TP101",
+      "net": "/DIG1_ADC",
+      "at_mm": [
+        199.475,
+        102.1
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP201",
+      "net": "/DIG2_ADC",
+      "at_mm": [
+        172.025,
+        92.275
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP301",
+      "net": "/DIG3_ADC",
+      "at_mm": [
+        201.75,
+        80.825
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP401",
+      "net": "/DIG4_ADC",
+      "at_mm": [
+        210.475,
+        94.4
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP501",
+      "net": "/VTEST",
+      "at_mm": [
+        107.2,
+        68.05
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP502",
+      "net": "/Messgeräte/PRE_VM",
+      "at_mm": [
+        71.189,
+        55.3
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP503",
+      "net": "/Messgeräte/PRE_O1",
+      "at_mm": [
+        71.65,
+        48.725
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP504",
+      "net": "+3V3A",
+      "at_mm": [
+        199.7,
+        96.725
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP505",
+      "net": "GND",
+      "at_mm": [
+        68.5,
+        49.0
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP506",
+      "net": "+5VA",
+      "at_mm": [
+        70.138,
+        51.925
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP601",
+      "net": "/Leistungspfad A/PA_S",
+      "at_mm": [
+        66.0,
+        135.55
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP602",
+      "net": "/Leistungspfad A/PA_G",
+      "at_mm": [
+        66.75,
+        99.775
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP603",
+      "net": "/Leistungspfad A/PA_12V",
+      "at_mm": [
+        56.1,
+        92.92
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP604",
+      "net": "/ISA_RAW",
+      "at_mm": [
+        117.025,
+        92.487
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP605",
+      "net": "PGND",
+      "at_mm": [
+        63.0,
+        120.0
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP606",
+      "net": "/Leistungspfad A/PA_M",
+      "at_mm": [
+        76.8,
+        115.713
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP701",
+      "net": "/Leistungspfad B/PB_S",
+      "at_mm": [
+        112.8,
+        135.55
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP702",
+      "net": "/Leistungspfad B/PB_G",
+      "at_mm": [
+        111.2,
+        99.775
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP703",
+      "net": "/Leistungspfad B/PB_12V",
+      "at_mm": [
+        98.1,
+        97.92
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP704",
+      "net": "/ISB_RAW",
+      "at_mm": [
+        121.025,
+        89.688
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP705",
+      "net": "PGND",
+      "at_mm": [
+        115.0,
+        120.0
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP706",
+      "net": "/Leistungspfad B/PB_M",
+      "at_mm": [
+        123.8,
+        115.713
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP801",
+      "net": "/Lastpfad/LD_F",
+      "at_mm": [
+        147.6,
+        140.0
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP802",
+      "net": "PGND",
+      "at_mm": [
+        148.0,
+        125.0
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP901",
+      "net": "+24V_F",
+      "at_mm": [
+        207.8,
+        146.6
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP902",
+      "net": "+5V",
+      "at_mm": [
+        172.5,
+        150.0
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP903",
+      "net": "VCOIL",
+      "at_mm": [
+        173.0,
+        160.0
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP904",
+      "net": "GND",
+      "at_mm": [
+        185.0,
+        130.0
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP905",
+      "net": "GND24",
+      "at_mm": [
+        214.0,
+        145.0
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP1001",
+      "net": "+3V3",
+      "at_mm": [
+        194.5,
+        120.5
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP1002",
+      "net": "/G_N",
+      "at_mm": [
+        138.301,
+        70.645
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP1003",
+      "net": "/SER5",
+      "at_mm": [
+        137.275,
+        83.0
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP1004",
+      "net": "/SRCK5",
+      "at_mm": [
+        184.925,
+        73.375
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP1005",
+      "net": "/RCK5",
+      "at_mm": [
+        229.155,
+        87.645
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP1006",
+      "net": "/Steuerung/OC_REF",
+      "at_mm": [
+        170.775,
+        100.825
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP1007",
+      "net": "/BYP_EN_A",
+      "at_mm": [
+        168.2,
+        111.575
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP1008",
+      "net": "/BYP_EN_B",
+      "at_mm": [
+        151.2,
+        100.075
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP1009",
+      "net": "GND",
+      "at_mm": [
+        190.0,
+        97.0
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP1010",
+      "net": "/Steuerung/COIL_LATCH",
+      "at_mm": [
+        217.575,
+        97.5
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP1011",
+      "net": "/Steuerung/OC_A_N",
+      "at_mm": [
+        175.955,
+        105.825
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP1012",
+      "net": "/Steuerung/OC_B_N",
+      "at_mm": [
+        180.185,
+        105.775
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP1201",
+      "net": "+3V3_LAN",
+      "at_mm": [
+        209.2,
+        119.075
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    },
+    {
+      "testpoint": "TP1202",
+      "net": "/LAN/LAN_1V2",
+      "at_mm": [
+        205.7,
+        116.5
+      ],
+      "pad_mm": 1.5,
+      "side": "B.Cu"
+    }
+  ],
+  "flips": [],
+  "errors": [],
+  "review": [
+    "limits of the probing robot (min_pad_mm, min_pitch_mm) not set: pad size and spacing not checked"
+  ],
+  "options": {
+    "side": "B.Cu",
+    "min_pad_mm": null,
+    "min_pitch_mm": null,
+    "testpoint_prefixes": [
+      "TP"
+    ],
+    "ground_nets": [
+      "GND"
+    ]
+  },
+  "limitation": "Checks the board file: pad side, solder mask and courtyards. Part height next to a pad, the reach of the robot and its fixture are not checked. Coordinates are KiCad board coordinates of the pad centres."
+}

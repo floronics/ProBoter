@@ -1,0 +1,20 @@
+* clamp capacitance vs bias
+.model es d(is=5e-9 n=1.8 rs=0.05 cjo=15p vj=0.6 m=0.4 bv=600)
+.model tv d(is=1e-14 rs=0.05 bv=14.0 ibv=1m cjo=1500p)
+Vj j 0 dc 0 ac 1
+D1 j p es
+D2 n j es
+D3 0 p es
+D4 n 0 es
+Dt n p tv
+Rpn p n 100meg
+.control
+foreach b 0 2 5 10 12
+alter Vj dc=$b
+ac lin 1 1meg 1meg
+let c=abs(imag(i(Vj)))/(2*3.14159265*1e6)*1e12
+echo bias $b
+print c
+end
+.endc
+.end

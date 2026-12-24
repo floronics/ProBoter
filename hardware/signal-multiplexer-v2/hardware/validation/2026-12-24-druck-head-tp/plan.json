@@ -1,0 +1,10 @@
+{
+ "source_sha256": "6ae44d8236e46836370931c9a3cb12b387000c80ba25052100b013f274ad0097",
+ "step": "review",
+ "nets": [],
+ "pose_changes": [],
+ "adjustments": [],
+ "zones": [],
+ "refilled_foreign_zones": [],
+ "note": "Nur Bestueckungsdruck: F-25 HEAD-Legenden ohne line_spacing, F-26 Netznamen an TP1201/TP1202, F-27 Referenzen am eigenen Teil oder verdeckt. Kupferfuellung unveraendert uebernommen, Gerber aller Kupfer-, Stopp- und Pastenlagen und Bohrdaten identisch zu 6ae44d82."
+}

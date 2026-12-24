@@ -1,0 +1,199 @@
+{
+ "source_sha256": "df4504c5565eb10d6d30ff13d94589e49f842336c1f5992aac3fe5e9e30d3514",
+ "step": "via-c902",
+ "nets": [
+  "GND24"
+ ],
+ "pose_changes": [],
+ "adjustments": [
+  {
+   "net": "GND24",
+   "reason": "siehe note"
+  }
+ ],
+ "zones": [
+  {
+   "net": "GND24",
+   "name": "GND24_F"
+  }
+ ],
+ "refilled_foreign_zones": [
+  {
+   "name": "+24V_F_F0",
+   "fill_diff_mm2": 0.007321209596761608
+  },
+  {
+   "name": "+24V_IN_F0",
+   "fill_diff_mm2": 0.005531161995131583
+  },
+  {
+   "name": "+5V_3",
+   "fill_diff_mm2": 0.19904382935163767
+  },
+  {
+   "name": "KUEHL_DMM_HI_P_B0",
+   "fill_diff_mm2": 18.552537374652
+  },
+  {
+   "name": "KUEHL_DMM_HI_P_B2",
+   "fill_diff_mm2": 10.609795024495114
+  },
+  {
+   "name": "KUEHL_DMM_HI_P_F1",
+   "fill_diff_mm2": 1.3478577783399663
+  },
+  {
+   "name": "KUEHL_DMM_HI_P_F2",
+   "fill_diff_mm2": 1.199734516151637
+  },
+  {
+   "name": "KUEHL_DMM_LO_P_B1",
+   "fill_diff_mm2": 7.17316581032955
+  },
+  {
+   "name": "KUEHL_DMM_LO_P_F1",
+   "fill_diff_mm2": 0.0037869840462758327
+  },
+  {
+   "name": "LD_IN_B0",
+   "fill_diff_mm2": 0.0039045565485470767
+  },
+  {
+   "name": "LD_OUT_B0",
+   "fill_diff_mm2": 0.010109243878120736
+  },
+  {
+   "name": "LD_OUT_F0",
+   "fill_diff_mm2": 0.010109243878120736
+  },
+  {
+   "name": "PA_IN_F0",
+   "fill_diff_mm2": 0.006929114671255945
+  },
+  {
+   "name": "PA_M_F0",
+   "fill_diff_mm2": 0.022091635253792236
+  },
+  {
+   "name": "PA_OUT_B1",
+   "fill_diff_mm2": 0.007486322095526375
+  },
+  {
+   "name": "PA_S_B2",
+   "fill_diff_mm2": 0.00680211506612842
+  },
+  {
+   "name": "PA_SW_B0",
+   "fill_diff_mm2": 0.009258063940907307
+  },
+  {
+   "name": "PB_F_B0",
+   "fill_diff_mm2": 0.12850388604969484
+  },
+  {
+   "name": "PB_F_F0",
+   "fill_diff_mm2": 0.16134886775765453
+  },
+  {
+   "name": "PB_IN_F0",
+   "fill_diff_mm2": 0.00840106100461477
+  },
+  {
+   "name": "PB_M_B0",
+   "fill_diff_mm2": 0.022332719162170323
+  },
+  {
+   "name": "PB_M_F0",
+   "fill_diff_mm2": 0.024501133355433337
+  },
+  {
+   "name": "PB_OUT_F0",
+   "fill_diff_mm2": 0.021191710990798314
+  },
+  {
+   "name": "PB_OUT_F2",
+   "fill_diff_mm2": 0.007554962035989356
+  },
+  {
+   "name": "PB_S_B2",
+   "fill_diff_mm2": 0.14385041620844824
+  },
+  {
+   "name": "PB_S_F1",
+   "fill_diff_mm2": 0.135832033510076
+  },
+  {
+   "name": "PB_SW_B0",
+   "fill_diff_mm2": 0.011200077135964112
+  },
+  {
+   "name": "KUEHL_DIG2_B",
+   "fill_diff_mm2": 0.05833647428219978
+  },
+  {
+   "name": "KUEHL_DIG2_L_B",
+   "fill_diff_mm2": 0.06473774362420845
+  },
+  {
+   "name": "KUEHL_DIG3_B",
+   "fill_diff_mm2": 0.03920597576766834
+  },
+  {
+   "name": "KUEHL_DIG3_F",
+   "fill_diff_mm2": 0.031082764797729066
+  },
+  {
+   "name": "KUEHL_DIG3_L_F",
+   "fill_diff_mm2": 0.026155627548609277
+  },
+  {
+   "name": "KUEHL_DIG4_B",
+   "fill_diff_mm2": 0.04789204806408811
+  },
+  {
+   "name": "KUEHL_DIG4_L_B",
+   "fill_diff_mm2": 0.03492928345260488
+  },
+  {
+   "name": "KUEHL_DIG4_L_F",
+   "fill_diff_mm2": 0.03063236357907924
+  },
+  {
+   "name": "V24_D_F0",
+   "fill_diff_mm2": 0.008883469503564936
+  },
+  {
+   "name": "GND_B",
+   "fill_diff_mm2": 133.30881487176617
+  },
+  {
+   "name": "GND_F",
+   "fill_diff_mm2": 46.98570968509459
+  },
+  {
+   "name": "GND_1",
+   "fill_diff_mm2": 0.13067157893202336
+  },
+  {
+   "name": "GND_3",
+   "fill_diff_mm2": 3.5325177135267416
+  },
+  {
+   "name": "PGND_B",
+   "fill_diff_mm2": 0.18152180266226042
+  },
+  {
+   "name": "PGND_F",
+   "fill_diff_mm2": 0.6657980803359208
+  },
+  {
+   "name": "PGND_3",
+   "fill_diff_mm2": 0.7784863666390198
+  },
+  {
+   "name": "VCOIL_3",
+   "fill_diff_mm2": 0.4677218116488849
+  }
+ ],
+ "note": "Via GND24 an C902 von 185,4/121,0 nach 185,1/121,6: frei vom Schutzrand des Seriennummernfelds und von der Loetpaste an C902.2"
+}

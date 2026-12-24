@@ -1,0 +1,822 @@
+{
+ "source_sha256": "d821cfb8742dea6a29b67141f8bf2b772d67ace6b28ea241c8e3c4b06f7442dc",
+ "step": "routing-r9",
+ "nets": [
+  "+24V_F",
+  "+24V_IN",
+  "+3V3",
+  "+3V3A",
+  "+3V3_LAN",
+  "+5V",
+  "+5VA",
+  "+5V_HEAD",
+  "/BYP_EN_A",
+  "/BYP_EN_B",
+  "/DIG1_ADC",
+  "/DIG1_SEL",
+  "/DIG2_ADC",
+  "/DIG2_SEL",
+  "/DIG3_ADC",
+  "/DIG3_SEL",
+  "/DIG4_ADC",
+  "/DIG4_SEL",
+  "/DMM_HI_P",
+  "/DMM_LO_P",
+  "/DRV_K101",
+  "/DRV_K102",
+  "/DRV_K103",
+  "/DRV_K104",
+  "/DRV_K105",
+  "/DRV_K201",
+  "/DRV_K202",
+  "/DRV_K203",
+  "/DRV_K204",
+  "/DRV_K205",
+  "/DRV_K301",
+  "/DRV_K302",
+  "/DRV_K303",
+  "/DRV_K304",
+  "/DRV_K305",
+  "/DRV_K306",
+  "/DRV_K401",
+  "/DRV_K402",
+  "/DRV_K403",
+  "/DRV_K404",
+  "/DRV_K405",
+  "/DRV_K406",
+  "/DRV_K501",
+  "/DRV_K502",
+  "/DRV_K503",
+  "/DRV_K504",
+  "/DRV_K505",
+  "/DRV_K506",
+  "/DRV_K601",
+  "/DRV_K602",
+  "/DRV_K701",
+  "/DRV_K702",
+  "/DRV_K801",
+  "/DRV_SWA",
+  "/DRV_SWB",
+  "/GEN_BUS",
+  "/G_N",
+  "/HEAD1_ADC",
+  "/HEAD1_SW",
+  "/HEAD2_ADC",
+  "/HEAD2_SW",
+  "/HEAD3_ADC",
+  "/HEAD3_SW",
+  "/HEAD4_ADC",
+  "/HEAD4_SW",
+  "/IQA_HI",
+  "/IQA_LO",
+  "/IQB_HI",
+  "/IQB_LO",
+  "/ISA_RAW",
+  "/ISB_RAW",
+  "/ISENSE_A",
+  "/ISENSE_B",
+  "/LAN/LAN_1V2",
+  "/LAN/LAN_ACT_N",
+  "/LAN/LAN_LINK_N",
+  "/LAN/LAN_RCT",
+  "/LAN/LAN_RXC_N",
+  "/LAN/LAN_RXC_P",
+  "/LAN/LAN_RX_N",
+  "/LAN/LAN_RX_P",
+  "/LAN/LAN_TCT",
+  "/LAN/LAN_TX_N",
+  "/LAN/LAN_TX_P",
+  "/LAN/LAN_XI",
+  "/LAN/LAN_XO",
+  "/LAN_CS_N",
+  "/LAN_INT_N",
+  "/LAN_MISO",
+  "/LAN_MOSI",
+  "/LAN_RST_N",
+  "/LAN_SCK",
+  "/Lastpfad/LD_F",
+  "/Lastpfad/LD_IN",
+  "/Lastpfad/LD_OUT",
+  "/Leistungspfad A/PA_12V",
+  "/Leistungspfad A/PA_BK",
+  "/Leistungspfad A/PA_D",
+  "/Leistungspfad A/PA_F",
+  "/Leistungspfad A/PA_G",
+  "/Leistungspfad A/PA_IN",
+  "/Leistungspfad A/PA_M",
+  "/Leistungspfad A/PA_OUT",
+  "/Leistungspfad A/PA_S",
+  "/Leistungspfad A/PA_SW",
+  "/Leistungspfad B/PB_12V",
+  "/Leistungspfad B/PB_BK",
+  "/Leistungspfad B/PB_D",
+  "/Leistungspfad B/PB_F",
+  "/Leistungspfad B/PB_G",
+  "/Leistungspfad B/PB_IN",
+  "/Leistungspfad B/PB_M",
+  "/Leistungspfad B/PB_OUT",
+  "/Leistungspfad B/PB_S",
+  "/Leistungspfad B/PB_SW",
+  "/Messgeräte/DMM_HI",
+  "/Messgeräte/DMM_LO",
+  "/Messgeräte/GEN_CN",
+  "/Messgeräte/GEN_CP",
+  "/Messgeräte/GEN_IN",
+  "/Messgeräte/IQ_HI",
+  "/Messgeräte/IQ_LO",
+  "/Messgeräte/LOGND",
+  "/Messgeräte/PRE_A",
+  "/Messgeräte/PRE_BYP",
+  "/Messgeräte/PRE_IN",
+  "/Messgeräte/PRE_O1",
+  "/Messgeräte/PRE_OUT",
+  "/Messgeräte/PRE_VM",
+  "/Messgeräte/VT_BUF",
+  "/Messgeräte/VT_REF",
+  "/Prüfspitze 1/DIG1",
+  "/Prüfspitze 1/DIG1_F",
+  "/Prüfspitze 1/DIG1_L",
+  "/Prüfspitze 1/DIG1_S1",
+  "/Prüfspitze 1/DIG1_S2",
+  "/Prüfspitze 1/HEAD1_RSV",
+  "/Prüfspitze 1/P1_A",
+  "/Prüfspitze 1/P1_B",
+  "/Prüfspitze 1/P1_C",
+  "/Prüfspitze 1/P1_D",
+  "/Prüfspitze 1/PROBE1",
+  "/Prüfspitze 2/DIG2",
+  "/Prüfspitze 2/DIG2_F",
+  "/Prüfspitze 2/DIG2_L",
+  "/Prüfspitze 2/DIG2_S1",
+  "/Prüfspitze 2/DIG2_S2",
+  "/Prüfspitze 2/HEAD2_RSV",
+  "/Prüfspitze 2/P2_A",
+  "/Prüfspitze 2/P2_B",
+  "/Prüfspitze 2/P2_C",
+  "/Prüfspitze 2/P2_D",
+  "/Prüfspitze 2/PROBE2",
+  "/Prüfspitze 2/SC2_K",
+  "/Prüfspitze 3/DIG3",
+  "/Prüfspitze 3/DIG3_F",
+  "/Prüfspitze 3/DIG3_L",
+  "/Prüfspitze 3/DIG3_S1",
+  "/Prüfspitze 3/DIG3_S2",
+  "/Prüfspitze 3/HEAD3_RSV",
+  "/Prüfspitze 3/P3_A",
+  "/Prüfspitze 3/P3_B",
+  "/Prüfspitze 3/P3_C",
+  "/Prüfspitze 3/P3_D",
+  "/Prüfspitze 3/P3_E",
+  "/Prüfspitze 3/PROBE3",
+  "/Prüfspitze 4/DIG4",
+  "/Prüfspitze 4/DIG4_F",
+  "/Prüfspitze 4/DIG4_L",
+  "/Prüfspitze 4/DIG4_S1",
+  "/Prüfspitze 4/DIG4_S2",
+  "/Prüfspitze 4/HEAD4_RSV",
+  "/Prüfspitze 4/P4_A",
+  "/Prüfspitze 4/P4_B",
+  "/Prüfspitze 4/P4_C",
+  "/Prüfspitze 4/P4_D",
+  "/Prüfspitze 4/P4_E",
+  "/Prüfspitze 4/PROBE4",
+  "/RCK5",
+  "/Relaistreiber/SER_1",
+  "/Relaistreiber/SER_2",
+  "/Relaistreiber/SER_3",
+  "/Relaistreiber/SER_4",
+  "/Relaistreiber/SER_5",
+  "/SC1",
+  "/SC1_K",
+  "/SC3",
+  "/SC3_K",
+  "/SC4",
+  "/SC4_K",
+  "/SENSE_HI",
+  "/SENSE_LO",
+  "/SER5",
+  "/SER_OUT",
+  "/SRCK5",
+  "/Steuerung/ADC_CS_N",
+  "/Steuerung/ADC_MISO",
+  "/Steuerung/ADC_MOSI",
+  "/Steuerung/ADC_SCK",
+  "/Steuerung/BYP_RST",
+  "/Steuerung/COIL_LATCH",
+  "/Steuerung/G_MID",
+  "/Steuerung/LED_ST",
+  "/Steuerung/OC_A_N",
+  "/Steuerung/OC_B_N",
+  "/Steuerung/OC_REF",
+  "/Steuerung/OUT_EN",
+  "/Steuerung/RCK",
+  "/Steuerung/RUN",
+  "/Steuerung/SER",
+  "/Steuerung/SER_RB",
+  "/Steuerung/SRCK",
+  "/Steuerung/VSYS",
+  "/VCOIL_OK",
+  "/VTEST",
+  "/VTEST_SEL",
+  "/Versorgung/V24_D",
+  "/Versorgung/V24_FU",
+  "GND",
+  "GND24",
+  "Net-(C501-Pad2)",
+  "Net-(C503-Pad1)",
+  "Net-(C504-Pad2)",
+  "Net-(C505-Pad1)",
+  "Net-(C506-Pad2)",
+  "Net-(D1002-A)",
+  "Net-(D607-A)",
+  "Net-(D607-K)",
+  "Net-(D608-A)",
+  "Net-(D608-K)",
+  "Net-(D610-K)",
+  "Net-(D611-K)",
+  "Net-(D707-A)",
+  "Net-(D707-K)",
+  "Net-(D708-A)",
+  "Net-(D708-K)",
+  "Net-(D710-K)",
+  "Net-(D711-K)",
+  "Net-(D802-A)",
+  "Net-(D802-K)",
+  "Net-(D905-A)",
+  "Net-(J1201-Pad10)",
+  "Net-(J1201-Pad11)",
+  "Net-(JP601-B)",
+  "Net-(JP602-B)",
+  "Net-(JP701-B)",
+  "Net-(JP702-B)",
+  "Net-(K101-Pad7)",
+  "Net-(K201-Pad7)",
+  "Net-(K301-Pad7)",
+  "Net-(K401-Pad7)",
+  "Net-(Q101-G)",
+  "Net-(Q102-G)",
+  "Net-(Q201-G)",
+  "Net-(Q202-G)",
+  "Net-(Q301-G)",
+  "Net-(Q302-G)",
+  "Net-(Q401-G)",
+  "Net-(Q402-G)",
+  "Net-(R1006-Pad1)",
+  "Net-(R1007-Pad1)",
+  "Net-(R1008-Pad1)",
+  "Net-(R513-Pad2)",
+  "Net-(R601-Pad2)",
+  "Net-(R605-Pad2)",
+  "Net-(R607-Pad2)",
+  "Net-(R612-Pad2)",
+  "Net-(R701-Pad2)",
+  "Net-(R705-Pad2)",
+  "Net-(R707-Pad2)",
+  "Net-(R712-Pad2)",
+  "Net-(U1004A--)",
+  "Net-(U1004B--)",
+  "Net-(U1201-EXRES1)",
+  "Net-(U1201-TOCAP)",
+  "Net-(U501A--)",
+  "Net-(U501B--)",
+  "Net-(U502B--)",
+  "PGND",
+  "SHIELD_LAN",
+  "VCOIL",
+  "unconnected-(J1001-GP1-Pad2)",
+  "unconnected-(J1002-3V3_EN-Pad17)",
+  "unconnected-(J1002-ADC_VREF-Pad15)",
+  "unconnected-(J1002-VBUS-Pad20)",
+  "unconnected-(J1201-NC-Pad7)",
+  "unconnected-(K101-Pad5)",
+  "unconnected-(K104-Pad5)",
+  "unconnected-(K104-Pad6)",
+  "unconnected-(K104-Pad7)",
+  "unconnected-(K105-Pad2)",
+  "unconnected-(K105-Pad5)",
+  "unconnected-(K105-Pad6)",
+  "unconnected-(K105-Pad7)",
+  "unconnected-(K201-Pad5)",
+  "unconnected-(K204-Pad5)",
+  "unconnected-(K204-Pad6)",
+  "unconnected-(K204-Pad7)",
+  "unconnected-(K205-Pad2)",
+  "unconnected-(K205-Pad5)",
+  "unconnected-(K205-Pad6)",
+  "unconnected-(K205-Pad7)",
+  "unconnected-(K301-Pad5)",
+  "unconnected-(K304-Pad5)",
+  "unconnected-(K304-Pad6)",
+  "unconnected-(K304-Pad7)",
+  "unconnected-(K305-Pad2)",
+  "unconnected-(K305-Pad5)",
+  "unconnected-(K305-Pad6)",
+  "unconnected-(K305-Pad7)",
+  "unconnected-(K401-Pad5)",
+  "unconnected-(K404-Pad5)",
+  "unconnected-(K404-Pad6)",
+  "unconnected-(K404-Pad7)",
+  "unconnected-(K405-Pad2)",
+  "unconnected-(K405-Pad5)",
+  "unconnected-(K405-Pad6)",
+  "unconnected-(K405-Pad7)",
+  "unconnected-(K502-Pad5)",
+  "unconnected-(K502-Pad6)",
+  "unconnected-(K502-Pad7)",
+  "unconnected-(K503-Pad5)",
+  "unconnected-(K503-Pad6)",
+  "unconnected-(K503-Pad7)",
+  "unconnected-(K506-Pad2)",
+  "unconnected-(K506-Pad7)",
+  "unconnected-(K601-Pad4)",
+  "unconnected-(K602-Pad3)",
+  "unconnected-(K701-Pad4)",
+  "unconnected-(K702-Pad3)",
+  "unconnected-(K801-Pad4)",
+  "unconnected-(U1002-Pad11)",
+  "unconnected-(U1005A-~{Q}-Pad6)",
+  "unconnected-(U1005B-~{Q}-Pad8)",
+  "unconnected-(U1006A-~{Q}-Pad6)",
+  "unconnected-(U1006B-Q-Pad9)",
+  "unconnected-(U1006B-~{Q}-Pad8)",
+  "unconnected-(U1101-DRAIN7-Pad17)",
+  "unconnected-(U1101-NC-Pad1)",
+  "unconnected-(U1101-NC-Pad20)",
+  "unconnected-(U1102-NC-Pad1)",
+  "unconnected-(U1102-NC-Pad20)",
+  "unconnected-(U1103-NC-Pad1)",
+  "unconnected-(U1103-NC-Pad20)",
+  "unconnected-(U1104-NC-Pad1)",
+  "unconnected-(U1104-NC-Pad20)",
+  "unconnected-(U1105-NC-Pad1)",
+  "unconnected-(U1105-NC-Pad20)",
+  "unconnected-(U1106-DRAIN5-Pad15)",
+  "unconnected-(U1106-DRAIN6-Pad16)",
+  "unconnected-(U1106-DRAIN7-Pad17)",
+  "unconnected-(U1106-NC-Pad1)",
+  "unconnected-(U1106-NC-Pad20)",
+  "unconnected-(U1201-DNC-Pad7)",
+  "unconnected-(U1201-DUPLED-Pad26)",
+  "unconnected-(U1201-NC-Pad12)",
+  "unconnected-(U1201-NC-Pad13)",
+  "unconnected-(U1201-NC-Pad46)",
+  "unconnected-(U1201-NC-Pad47)",
+  "unconnected-(U1201-PMODE0-Pad45)",
+  "unconnected-(U1201-PMODE1-Pad44)",
+  "unconnected-(U1201-PMODE2-Pad43)",
+  "unconnected-(U1201-RSVD-Pad38)",
+  "unconnected-(U1201-RSVD-Pad39)",
+  "unconnected-(U1201-RSVD-Pad40)",
+  "unconnected-(U1201-RSVD-Pad41)",
+  "unconnected-(U1201-RSVD-Pad42)",
+  "unconnected-(U1201-SPDLED-Pad24)",
+  "unconnected-(U1201-VBG-Pad18)",
+  "unconnected-(U901-CTRL-Pad3)",
+  "unconnected-(U901-TRIM-Pad5)"
+ ],
+ "pose_changes": [],
+ "adjustments": [],
+ "zones": [
+  {
+   "net": "/Prüfspitze 1/DIG1_L",
+   "name": "KUEHL_DIG1_L_F",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/DMM_LO_P",
+   "name": "KUEHL_DMM_LO_P_F3",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Leistungspfad B/PB_S",
+   "name": "PB_S_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "GND",
+   "name": "GND_F",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Prüfspitze 3/DIG3_L",
+   "name": "KUEHL_DIG3_L_F",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Leistungspfad A/PA_S",
+   "name": "PA_S_F1",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "PGND",
+   "name": "PGND_F",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Versorgung/V24_D",
+   "name": "V24_D_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Prüfspitze 1/DIG1",
+   "name": "KUEHL_DIG1_F",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Leistungspfad B/PB_SW",
+   "name": "PB_SW_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Leistungspfad A/PA_OUT",
+   "name": "PA_OUT_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/DMM_HI_P",
+   "name": "KUEHL_DMM_HI_P_F1",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Leistungspfad A/PA_F",
+   "name": "PA_F_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Lastpfad/LD_IN",
+   "name": "LD_IN_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/DMM_HI_P",
+   "name": "KUEHL_DMM_HI_P_F5",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "+24V_IN",
+   "name": "+24V_IN_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Versorgung/V24_FU",
+   "name": "V24_FU_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/DMM_LO_P",
+   "name": "KUEHL_DMM_LO_P_F2",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Leistungspfad A/PA_IN",
+   "name": "PA_IN_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Leistungspfad A/PA_S",
+   "name": "PA_S_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "GND24",
+   "name": "GND24_F",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/DMM_LO_P",
+   "name": "KUEHL_DMM_LO_P_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/DMM_LO_P",
+   "name": "KUEHL_DMM_LO_P_F6",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Prüfspitze 2/DIG2_L",
+   "name": "KUEHL_DIG2_L_F",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/DMM_HI_P",
+   "name": "KUEHL_DMM_HI_P_F2",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Leistungspfad B/PB_IN",
+   "name": "PB_IN_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/DMM_LO_P",
+   "name": "KUEHL_DMM_LO_P_F7",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/DMM_LO_P",
+   "name": "KUEHL_DMM_LO_P_F5",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Leistungspfad B/PB_OUT",
+   "name": "PB_OUT_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "name": "LD_F_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/DMM_LO_P",
+   "name": "KUEHL_DMM_LO_P_F1",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/DMM_HI_P",
+   "name": "KUEHL_DMM_HI_P_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "+24V_F",
+   "name": "+24V_F_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/DMM_LO_P",
+   "name": "KUEHL_DMM_LO_P_F4",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Leistungspfad B/PB_F",
+   "name": "PB_F_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Prüfspitze 2/DIG2",
+   "name": "KUEHL_DIG2_F",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "name": "LD_OUT_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/DMM_LO_P",
+   "name": "KUEHL_DMM_LO_P_F8",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "+5V",
+   "name": "+5V_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/DMM_HI_P",
+   "name": "KUEHL_DMM_HI_P_F4",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/DMM_HI_P",
+   "name": "KUEHL_DMM_HI_P_F3",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Prüfspitze 4/DIG4",
+   "name": "KUEHL_DIG4_F",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Leistungspfad B/PB_S",
+   "name": "PB_S_F1",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Leistungspfad A/PA_M",
+   "name": "PA_M_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Leistungspfad B/PB_M",
+   "name": "PB_M_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Prüfspitze 4/DIG4_L",
+   "name": "KUEHL_DIG4_L_F",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Leistungspfad A/PA_SW",
+   "name": "PA_SW_F0",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "/Prüfspitze 3/DIG3",
+   "name": "KUEHL_DIG3_F",
+   "layer": "F.Cu"
+  },
+  {
+   "net": "GND24",
+   "name": "GND24_B",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Leistungspfad A/PA_OUT",
+   "name": "PA_OUT_B0",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Leistungspfad A/PA_SW",
+   "name": "PA_SW_B0",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/DMM_LO_P",
+   "name": "KUEHL_DMM_LO_P_B3",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Leistungspfad B/PB_M",
+   "name": "PB_M_B0",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Leistungspfad A/PA_IN",
+   "name": "PA_IN_B0",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Leistungspfad B/PB_F",
+   "name": "PB_F_B0",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Leistungspfad A/PA_F",
+   "name": "PA_F_B0",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Prüfspitze 3/DIG3_L",
+   "name": "KUEHL_DIG3_L_B",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Prüfspitze 2/DIG2",
+   "name": "KUEHL_DIG2_B",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/DMM_LO_P",
+   "name": "KUEHL_DMM_LO_P_B1",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Prüfspitze 2/DIG2_L",
+   "name": "KUEHL_DIG2_L_B",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/DMM_LO_P",
+   "name": "KUEHL_DMM_LO_P_B0",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Lastpfad/LD_F",
+   "name": "LD_F_B0",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "+5V",
+   "name": "+5V_B0",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Leistungspfad A/PA_S",
+   "name": "PA_S_B2",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Prüfspitze 3/DIG3",
+   "name": "KUEHL_DIG3_B",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Prüfspitze 1/DIG1",
+   "name": "KUEHL_DIG1_B",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Prüfspitze 1/DIG1_L",
+   "name": "KUEHL_DIG1_L_B",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/DMM_LO_P",
+   "name": "KUEHL_DMM_LO_P_B2",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/DMM_HI_P",
+   "name": "KUEHL_DMM_HI_P_B2",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Prüfspitze 4/DIG4",
+   "name": "KUEHL_DIG4_B",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/DMM_LO_P",
+   "name": "KUEHL_DMM_LO_P_B4",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/DMM_HI_P",
+   "name": "KUEHL_DMM_HI_P_B1",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Lastpfad/LD_IN",
+   "name": "LD_IN_B0",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "GND",
+   "name": "GND_B",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Lastpfad/LD_OUT",
+   "name": "LD_OUT_B0",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/DMM_HI_P",
+   "name": "KUEHL_DMM_HI_P_B0",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Prüfspitze 4/DIG4_L",
+   "name": "KUEHL_DIG4_L_B",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "PGND",
+   "name": "PGND_B",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Leistungspfad B/PB_IN",
+   "name": "PB_IN_B0",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Leistungspfad B/PB_OUT",
+   "name": "PB_OUT_B0",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Leistungspfad A/PA_M",
+   "name": "PA_M_B0",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Leistungspfad B/PB_S",
+   "name": "PB_S_B2",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "/Leistungspfad B/PB_SW",
+   "name": "PB_SW_B0",
+   "layer": "B.Cu"
+  },
+  {
+   "net": "PGND",
+   "name": "PGND_1",
+   "layer": "In1.Cu"
+  },
+  {
+   "net": "GND",
+   "name": "GND_1",
+   "layer": "In1.Cu"
+  },
+  {
+   "net": "GND24",
+   "name": "GND24_1",
+   "layer": "In1.Cu"
+  },
+  {
+   "net": "+5V",
+   "name": "+5V_3",
+   "layer": "In2.Cu"
+  },
+  {
+   "net": "VCOIL",
+   "name": "VCOIL_3",
+   "layer": "In2.Cu"
+  }
+ ],
+ "note": "Stufen 4.1 bis 4.5: 50 Ohm und LAN geskriptet, Rest projekteigener Router, Masse-Vias und Flaechen"
+}

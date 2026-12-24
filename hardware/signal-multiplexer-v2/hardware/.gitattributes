@@ -1,0 +1,3 @@
+# Bytegenau speichern: Die Nachweise unter validation/ nennen Pruefsummen der Dateien,
+# eine Umwandlung der Zeilenenden wuerde sie ungueltig machen.
+* -text

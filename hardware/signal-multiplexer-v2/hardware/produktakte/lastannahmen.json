@@ -1,0 +1,139 @@
+{
+ "stand": "2026-12-23",
+ "status": "vorläufig, von Luis zu bestätigen",
+ "umgebung_c": 40,
+ "lasten": {
+  "PSU-A": "8 V, 5 A dauernd",
+  "PSU-B": "30 V, 2 A dauernd",
+  "LAST": "30 V, 8 A dauernd",
+  "5 V": "1,86 A im ungünstigsten Fall",
+  "Signalpfade": "höchstens 0,5 A"
+ },
+ "bauteile": [
+  {
+   "ref": "U901",
+   "typ": "verlust",
+   "p": 1.27,
+   "theta_ja": 16.7,
+   "tj_max": 105,
+   "quelle": "9,3 W Abgabe bei 1,86 A, Wirkungsgrad 88 % (Kennlinie DEXU). Rth aus 50 K Erwärmung bei 20 W und 2,99 W Verlust. Grenze 105 °C Gehäuse ist Annahme"
+  },
+  {
+   "ref": "Q601",
+   "typ": "schalter",
+   "i": 5,
+   "r_on": 0.0053,
+   "theta_ja": 40,
+   "tj_max": 175,
+   "quelle": "IRFS7537: 3,3 mOhm bei 25 °C, Faktor 1,6 bei 100 °C, RthJA 40 K/W (Datenblatt)"
+  },
+  {
+   "ref": "R603",
+   "typ": "schalter",
+   "i": 5,
+   "r_on": 0.01,
+   "theta_ja": 50,
+   "tj_max": 170,
+   "quelle": "Shunt 2512, 3 W, Rth ist Annahme"
+  },
+  {
+   "ref": "Q701",
+   "typ": "schalter",
+   "i": 2,
+   "r_on": 0.0053,
+   "theta_ja": 40,
+   "tj_max": 175,
+   "quelle": "wie Q601, PSU-B 2 A"
+  },
+  {
+   "ref": "Q101",
+   "typ": "verlust",
+   "p": 0.49,
+   "theta_ja": 70,
+   "tj_max": 150,
+   "quelle": "BSP149, Dauerfehler ±30 V: 17,6 mA im warmen Zustand (SPICE, 120 Ohm), RthJA 70 K/W mit 6 cm² (Datenblatt)"
+  },
+  {
+   "ref": "R103",
+   "typ": "verlust",
+   "p": 0.04,
+   "theta_ja": 200,
+   "tj_max": 155,
+   "quelle": "22 kOhm an 30 V, 1206, Rth ist Annahme"
+  },
+  {
+   "ref": "R601",
+   "typ": "verlust",
+   "p": 0.094,
+   "theta_ja": 200,
+   "tj_max": 155,
+   "quelle": "2 x 2,4 kOhm in Reihe an 30 V, Rth ist Annahme"
+  },
+  {
+   "ref": "R611",
+   "typ": "verlust",
+   "p": 0.152,
+   "theta_ja": 200,
+   "tj_max": 155,
+   "quelle": "1,2 kOhm an höchstens 13,5 V (B0512S bei kleiner Last +10 %), Rth ist Annahme"
+  },
+  {
+   "ref": "U602",
+   "typ": "verlust",
+   "p": 0.06,
+   "theta_ja": 200,
+   "tj_max": 125,
+   "quelle": "B0512S: Abgabe 0,15 W, 72 % bei Teillast (Annahme)"
+  },
+  {
+   "ref": "U601",
+   "typ": "verlust",
+   "p": 0.012,
+   "theta_ja": 113.5,
+   "tj_max": 150,
+   "quelle": "INA240: 2,4 mA an 5 V, RthJA aus dem Datenblatt"
+  },
+  {
+   "ref": "U1201",
+   "typ": "verlust",
+   "p": 0.44,
+   "theta_ja": 50,
+   "tj_max": 125,
+   "quelle": "W5500: 132 mA an 3,3 V, Tj,max 125 °C (Datenblatt), Rth LQFP-48 ist Annahme"
+  },
+  {
+   "ref": "U1101",
+   "typ": "verlust",
+   "p": 0.04,
+   "theta_ja": 75.3,
+   "tj_max": 150,
+   "quelle": "TPIC6B595: 8 x 21 mA an 5 Ohm und Eigenverbrauch, RthJA aus dem Datenblatt"
+  },
+  {
+   "ref": "U1106",
+   "typ": "verlust",
+   "p": 0.09,
+   "theta_ja": 75.3,
+   "tj_max": 150,
+   "quelle": "TPIC6B595: Leistungsrelais mit je 2 parallelen Ausgängen"
+  },
+  {
+   "ref": "D901",
+   "typ": "diode",
+   "i": 0.45,
+   "vf": 0.5,
+   "theta_ja": 60,
+   "tj_max": 150,
+   "quelle": "SS54: 10,6 W aus 24 V, Rth ist Annahme"
+  },
+  {
+   "ref": "D1001",
+   "typ": "diode",
+   "i": 0.3,
+   "vf": 0.4,
+   "theta_ja": 80,
+   "tj_max": 150,
+   "quelle": "SS34: 5 V zum Pico, Rth ist Annahme"
+  }
+ ]
+}

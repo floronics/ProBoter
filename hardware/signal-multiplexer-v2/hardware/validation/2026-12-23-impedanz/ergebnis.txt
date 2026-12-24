@@ -1,0 +1,5 @@
+Breite 0.33, GND-Abstand None, Paarspalt None: Z = 54.2 Ohm, er_eff = 3.28
+Breite 0.33, GND-Abstand 0.2, Paarspalt None: Z = 50.8 Ohm, er_eff = 3.13
+Breite 0.21, GND-Abstand None, Paarspalt 0.15: Z = 104.2 Ohm, er_eff = 2.93
+Breite 0.21, GND-Abstand 0.2, Paarspalt 0.15: Z = 101.8 Ohm, er_eff = 2.90
+Breite 0.17, GND-Abstand 0.2, Paarspalt 0.15: Z = 110.0 Ohm, er_eff = 2.89

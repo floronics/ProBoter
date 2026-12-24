@@ -1,0 +1,47 @@
+{
+ "extends": "jlcpcb-capabilities-2026-09-26",
+ "source": "https://jlcpcb.com/impedance",
+ "retrieved_on": "2026-12-23",
+ "review": "offen: unabhaengige Pruefung im Fable-Review REVIEW-FINAL-01, Frage R6",
+ "stackup": {
+  "id": "JLC04161H-7628",
+  "layers": 4,
+  "thickness_mm": 1.6,
+  "outer_oz": 1.0,
+  "inner_oz": 0.5,
+  "copper_layers": [
+   "F.Cu",
+   "In1.Cu",
+   "In2.Cu",
+   "B.Cu"
+  ],
+  "dielectrics": [
+   {
+    "material": "7628",
+    "thickness_mm": 0.2104,
+    "er": 4.4
+   },
+   {
+    "material": "core",
+    "thickness_mm": 1.065,
+    "er": 4.6
+   },
+   {
+    "material": "7628",
+    "thickness_mm": 0.2104,
+    "er": 4.4
+   }
+  ],
+  "published_copper_mm": [
+   0.035,
+   0.0152,
+   0.0152,
+   0.035
+  ]
+ },
+ "notes": [
+  "Seite nennt den Kern als 1,1 mm mit Kupfer (H/HOZ), daraus 1,065 mm Dielektrikum",
+  "Loetstopp laut Seite 1,2 mil neben und 0,6 mil auf dem Leiter, er 3,8",
+  "Impedanztoleranz und Aufpreis stehen nicht auf der Seite, vor der Bestellung im Angebot pruefen"
+ ]
+}

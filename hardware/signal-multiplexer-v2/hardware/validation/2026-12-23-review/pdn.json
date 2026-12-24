@@ -1,0 +1,754 @@
+[
+ {
+  "fall": "PSU-A PA_IN",
+  "netz": "PA_IN",
+  "strom_A": 5.0,
+  "abfall_mV": 1.88,
+  "widerstand_mOhm": 0.377,
+  "engste_breite_mm": 7.03,
+  "erwaermung_IPC2221_K": 2.2,
+  "stromdichte_max_A_mm": 1.11,
+  "max_bei": [
+   21.7,
+   120.7
+  ],
+  "max_via_strom_A": 0.41,
+  "vias": 16
+ },
+ {
+  "fall": "PSU-A PA_F",
+  "netz": "PA_F",
+  "strom_A": 5.0,
+  "abfall_mV": 5.9,
+  "widerstand_mOhm": 1.18,
+  "engste_breite_mm": 4.25,
+  "erwaermung_IPC2221_K": 4.9,
+  "stromdichte_max_A_mm": 1.38,
+  "max_bei": [
+   17.7,
+   110.1
+  ],
+  "max_via_strom_A": 0.76,
+  "vias": 111
+ },
+ {
+  "fall": "PSU-A PA_SW",
+  "netz": "PA_SW",
+  "strom_A": 5.0,
+  "abfall_mV": 2.5,
+  "widerstand_mOhm": 0.5,
+  "engste_breite_mm": 7.76,
+  "erwaermung_IPC2221_K": 1.8,
+  "stromdichte_max_A_mm": 0.98,
+  "max_bei": [
+   15.3,
+   85.9
+  ],
+  "max_via_strom_A": 0.27,
+  "vias": 32
+ },
+ {
+  "fall": "PSU-A PA_S",
+  "netz": "PA_S",
+  "strom_A": 5.0,
+  "abfall_mV": 1.6,
+  "widerstand_mOhm": 0.32,
+  "engste_breite_mm": 3.43,
+  "erwaermung_IPC2221_K": 7.0,
+  "stromdichte_max_A_mm": 1.78,
+  "max_bei": [
+   23.0,
+   73.4
+  ],
+  "max_via_strom_A": 0.35,
+  "vias": 10
+ },
+ {
+  "fall": "PSU-A PA_M",
+  "netz": "PA_M",
+  "strom_A": 5.0,
+  "abfall_mV": 2.59,
+  "widerstand_mOhm": 0.518,
+  "engste_breite_mm": 4.65,
+  "erwaermung_IPC2221_K": 4.2,
+  "stromdichte_max_A_mm": 1.23,
+  "max_bei": [
+   31.8,
+   74.5
+  ],
+  "max_via_strom_A": 0.63,
+  "vias": 81
+ },
+ {
+  "fall": "PSU-A PA_OUT",
+  "netz": "PA_OUT",
+  "strom_A": 5.0,
+  "abfall_mV": 8.82,
+  "widerstand_mOhm": 1.764,
+  "engste_breite_mm": 11.71,
+  "erwaermung_IPC2221_K": 0.9,
+  "stromdichte_max_A_mm": 0.64,
+  "max_bei": [
+   42.2,
+   114.4
+  ],
+  "max_via_strom_A": 0.0,
+  "vias": 88
+ },
+ {
+  "fall": "PSU-A PGND",
+  "netz": "PGND",
+  "strom_A": 5.0,
+  "abfall_mV": 3.2,
+  "widerstand_mOhm": 0.641,
+  "engste_breite_mm": 10.56,
+  "erwaermung_IPC2221_K": 1.1,
+  "stromdichte_max_A_mm": 0.3,
+  "max_bei": [
+   38.5,
+   135.1
+  ],
+  "max_via_strom_A": 0.12,
+  "vias": 415
+ },
+ {
+  "fall": "PSU-B PB_IN",
+  "netz": "PB_IN",
+  "strom_A": 2.0,
+  "abfall_mV": 0.77,
+  "widerstand_mOhm": 0.383,
+  "engste_breite_mm": 6.08,
+  "erwaermung_IPC2221_K": 0.3,
+  "stromdichte_max_A_mm": 0.46,
+  "max_bei": [
+   68.7,
+   120.7
+  ],
+  "max_via_strom_A": 0.17,
+  "vias": 16
+ },
+ {
+  "fall": "PSU-B PB_F",
+  "netz": "PB_F",
+  "strom_A": 2.0,
+  "abfall_mV": 2.34,
+  "widerstand_mOhm": 1.171,
+  "engste_breite_mm": 4.67,
+  "erwaermung_IPC2221_K": 0.5,
+  "stromdichte_max_A_mm": 0.55,
+  "max_bei": [
+   64.7,
+   110.1
+  ],
+  "max_via_strom_A": 0.31,
+  "vias": 111
+ },
+ {
+  "fall": "PSU-B PB_SW",
+  "netz": "PB_SW",
+  "strom_A": 2.0,
+  "abfall_mV": 0.99,
+  "widerstand_mOhm": 0.493,
+  "engste_breite_mm": 8.68,
+  "erwaermung_IPC2221_K": 0.2,
+  "stromdichte_max_A_mm": 0.41,
+  "max_bei": [
+   63.8,
+   82.6
+  ],
+  "max_via_strom_A": 0.11,
+  "vias": 32
+ },
+ {
+  "fall": "PSU-B PB_S",
+  "netz": "PB_S",
+  "strom_A": 2.0,
+  "abfall_mV": 0.66,
+  "widerstand_mOhm": 0.328,
+  "engste_breite_mm": 3.42,
+  "erwaermung_IPC2221_K": 0.9,
+  "stromdichte_max_A_mm": 0.74,
+  "max_bei": [
+   70.0,
+   72.5
+  ],
+  "max_via_strom_A": 0.14,
+  "vias": 10
+ },
+ {
+  "fall": "PSU-B PB_M",
+  "netz": "PB_M",
+  "strom_A": 2.0,
+  "abfall_mV": 1.05,
+  "widerstand_mOhm": 0.525,
+  "engste_breite_mm": 4.66,
+  "erwaermung_IPC2221_K": 0.5,
+  "stromdichte_max_A_mm": 0.52,
+  "max_bei": [
+   78.8,
+   74.5
+  ],
+  "max_via_strom_A": 0.26,
+  "vias": 81
+ },
+ {
+  "fall": "PSU-B PB_OUT",
+  "netz": "PB_OUT",
+  "strom_A": 2.0,
+  "abfall_mV": 3.73,
+  "widerstand_mOhm": 1.867,
+  "engste_breite_mm": 9.72,
+  "erwaermung_IPC2221_K": 0.2,
+  "stromdichte_max_A_mm": 0.3,
+  "max_bei": [
+   89.7,
+   115.3
+  ],
+  "max_via_strom_A": 0.0,
+  "vias": 88
+ },
+ {
+  "fall": "PSU-B PGND",
+  "netz": "PGND",
+  "strom_A": 2.0,
+  "abfall_mV": 1.26,
+  "widerstand_mOhm": 0.63,
+  "engste_breite_mm": 10.49,
+  "erwaermung_IPC2221_K": 0.1,
+  "stromdichte_max_A_mm": 0.12,
+  "max_bei": [
+   85.5,
+   135.1
+  ],
+  "max_via_strom_A": 0.04,
+  "vias": 415
+ },
+ {
+  "fall": "LAST LD_IN",
+  "netz": "LD_IN",
+  "strom_A": 8.0,
+  "abfall_mV": 1.68,
+  "widerstand_mOhm": 0.21,
+  "engste_breite_mm": 6.22,
+  "erwaermung_IPC2221_K": 7.7,
+  "stromdichte_max_A_mm": 1.74,
+  "max_bei": [
+   107.7,
+   123.4
+  ],
+  "max_via_strom_A": 0.56,
+  "vias": 11
+ },
+ {
+  "fall": "LAST LD_F",
+  "netz": "LD_F",
+  "strom_A": 8.0,
+  "abfall_mV": 4.25,
+  "widerstand_mOhm": 0.532,
+  "engste_breite_mm": 7.77,
+  "erwaermung_IPC2221_K": 5.3,
+  "stromdichte_max_A_mm": 1.47,
+  "max_bei": [
+   104.7,
+   116.4
+  ],
+  "max_via_strom_A": 0.68,
+  "vias": 57
+ },
+ {
+  "fall": "LAST LD_OUT",
+  "netz": "LD_OUT",
+  "strom_A": 8.0,
+  "abfall_mV": 9.33,
+  "widerstand_mOhm": 1.166,
+  "engste_breite_mm": 11.39,
+  "erwaermung_IPC2221_K": 2.8,
+  "stromdichte_max_A_mm": 1.1,
+  "max_bei": [
+   117.7,
+   117.9
+  ],
+  "max_via_strom_A": 0.0,
+  "vias": 77
+ },
+ {
+  "fall": "LAST PGND",
+  "netz": "PGND",
+  "strom_A": 8.0,
+  "abfall_mV": 3.06,
+  "widerstand_mOhm": 0.383,
+  "engste_breite_mm": 12.47,
+  "erwaermung_IPC2221_K": 2.4,
+  "stromdichte_max_A_mm": 0.37,
+  "max_bei": [
+   101.5,
+   129.1
+  ],
+  "max_via_strom_A": 0.14,
+  "vias": 415
+ },
+ {
+  "fall": "24 V Eingang",
+  "netz": "+24V_IN",
+  "strom_A": 1.2,
+  "abfall_mV": 0.76,
+  "widerstand_mOhm": 0.636,
+  "engste_breite_mm": 2.8,
+  "erwaermung_IPC2221_K": 0.4,
+  "stromdichte_max_A_mm": 0.6,
+  "max_bei": [
+   173.0,
+   135.8
+  ],
+  "max_via_strom_A": 0.0,
+  "vias": 0
+ },
+ {
+  "fall": "24 V gefiltert",
+  "netz": "+24V_F",
+  "strom_A": 1.2,
+  "abfall_mV": 2.52,
+  "widerstand_mOhm": 2.098,
+  "engste_breite_mm": 1.66,
+  "erwaermung_IPC2221_K": 0.9,
+  "stromdichte_max_A_mm": 0.95,
+  "max_bei": [
+   167.5,
+   114.8
+  ],
+  "max_via_strom_A": 0.0,
+  "vias": 1
+ },
+ {
+  "fall": "24 V Rückleiter",
+  "netz": "GND24",
+  "strom_A": 1.2,
+  "abfall_mV": 0.67,
+  "widerstand_mOhm": 0.561,
+  "engste_breite_mm": 4.38,
+  "erwaermung_IPC2221_K": 0.2,
+  "stromdichte_max_A_mm": 0.16,
+  "max_bei": [
+   162.5,
+   118.4
+  ],
+  "max_via_strom_A": 0.06,
+  "vias": 71
+ },
+ {
+  "fall": "+5V zum NOT-HALT",
+  "netz": "+5V",
+  "strom_A": 1.0,
+  "abfall_mV": 2.58,
+  "widerstand_mOhm": 2.576,
+  "engste_breite_mm": 6.2,
+  "erwaermung_IPC2221_K": 0.1,
+  "stromdichte_max_A_mm": 0.2,
+  "max_bei": [
+   138.0,
+   106.5
+  ],
+  "max_via_strom_A": 0.03,
+  "vias": 93
+ },
+ {
+  "fall": "Spulen VCOIL, alle Relais an",
+  "netz": "VCOIL",
+  "strom_A": 0.9908000000000001,
+  "abfall_mV": 27.22,
+  "widerstand_mOhm": 27.469,
+  "engste_breite_mm": 2.29,
+  "erwaermung_IPC2221_K": 0.3,
+  "stromdichte_max_A_mm": 0.36,
+  "max_bei": [
+   135.1,
+   133.9
+  ],
+  "max_via_strom_A": 0.16,
+  "vias": 50
+ },
+ {
+  "fall": "DMM P1 HI Sammelleitung",
+  "netz": "DMM_HI_P",
+  "strom_A": 1.0,
+  "abfall_mV": 17.42,
+  "widerstand_mOhm": 17.418,
+  "engste_breite_mm": 1.21,
+  "erwaermung_IPC2221_K": 1.0,
+  "stromdichte_max_A_mm": 0.96,
+  "max_bei": [
+   21.4,
+   25.6
+  ],
+  "max_via_strom_A": 1.0,
+  "vias": 10
+ },
+ {
+  "fall": "DMM P1 LO Sammelleitung",
+  "netz": "DMM_LO_P",
+  "strom_A": 1.0,
+  "abfall_mV": 23.22,
+  "widerstand_mOhm": 23.218,
+  "engste_breite_mm": 1.47,
+  "erwaermung_IPC2221_K": 0.7,
+  "stromdichte_max_A_mm": 1.0,
+  "max_bei": [
+   25.8,
+   30.4
+  ],
+  "max_via_strom_A": 1.0,
+  "vias": 14
+ },
+ {
+  "fall": "DMM P1 Eingang",
+  "netz": "PROBE1",
+  "strom_A": 1.0,
+  "abfall_mV": 7.96,
+  "widerstand_mOhm": 7.962,
+  "engste_breite_mm": null,
+  "erwaermung_IPC2221_K": null,
+  "stromdichte_max_A_mm": 3.33,
+  "max_bei": [
+   62.3,
+   9.3
+  ],
+  "max_via_strom_A": 0.0,
+  "vias": 0
+ },
+ {
+  "fall": "DMM P1 K1 nach K2",
+  "netz": "P1_A",
+  "strom_A": 1.0,
+  "abfall_mV": 26.86,
+  "widerstand_mOhm": 26.862,
+  "engste_breite_mm": 0.53,
+  "erwaermung_IPC2221_K": 3.9,
+  "stromdichte_max_A_mm": 4.8,
+  "max_bei": [
+   65.2,
+   11.1
+  ],
+  "max_via_strom_A": 0.0,
+  "vias": 0
+ },
+ {
+  "fall": "DMM P1 K2 nach K3",
+  "netz": "P1_D",
+  "strom_A": 1.0,
+  "abfall_mV": 1.3,
+  "widerstand_mOhm": 1.298,
+  "engste_breite_mm": 8.07,
+  "erwaermung_IPC2221_K": 0.0,
+  "stromdichte_max_A_mm": 1.6,
+  "max_bei": [
+   68.5,
+   22.7
+  ],
+  "max_via_strom_A": 0.0,
+  "vias": 2
+ },
+ {
+  "fall": "DMM P2 HI Sammelleitung",
+  "netz": "DMM_HI_P",
+  "strom_A": 1.0,
+  "abfall_mV": 34.39,
+  "widerstand_mOhm": 34.386,
+  "engste_breite_mm": 1.23,
+  "erwaermung_IPC2221_K": 1.0,
+  "stromdichte_max_A_mm": 1.03,
+  "max_bei": [
+   21.4,
+   25.6
+  ],
+  "max_via_strom_A": 1.0,
+  "vias": 10
+ },
+ {
+  "fall": "DMM P2 LO Sammelleitung",
+  "netz": "DMM_LO_P",
+  "strom_A": 1.0,
+  "abfall_mV": 36.3,
+  "widerstand_mOhm": 36.297,
+  "engste_breite_mm": 1.46,
+  "erwaermung_IPC2221_K": 0.7,
+  "stromdichte_max_A_mm": 1.03,
+  "max_bei": [
+   82.7,
+   19.8
+  ],
+  "max_via_strom_A": 1.0,
+  "vias": 14
+ },
+ {
+  "fall": "DMM P2 Eingang",
+  "netz": "PROBE2",
+  "strom_A": 1.0,
+  "abfall_mV": 7.96,
+  "widerstand_mOhm": 7.962,
+  "engste_breite_mm": null,
+  "erwaermung_IPC2221_K": null,
+  "stromdichte_max_A_mm": 3.33,
+  "max_bei": [
+   98.8,
+   9.3
+  ],
+  "max_via_strom_A": 0.0,
+  "vias": 0
+ },
+ {
+  "fall": "DMM P2 K1 nach K2",
+  "netz": "P2_A",
+  "strom_A": 1.0,
+  "abfall_mV": 23.36,
+  "widerstand_mOhm": 23.357,
+  "engste_breite_mm": 1.6,
+  "erwaermung_IPC2221_K": 0.6,
+  "stromdichte_max_A_mm": 4.8,
+  "max_bei": [
+   101.8,
+   21.1
+  ],
+  "max_via_strom_A": 0.0,
+  "vias": 0
+ },
+ {
+  "fall": "DMM P2 K2 nach K3",
+  "netz": "P2_D",
+  "strom_A": 1.0,
+  "abfall_mV": 6.72,
+  "widerstand_mOhm": 6.72,
+  "engste_breite_mm": 0.91,
+  "erwaermung_IPC2221_K": 1.6,
+  "stromdichte_max_A_mm": 1.57,
+  "max_bei": [
+   106.6,
+   28.6
+  ],
+  "max_via_strom_A": 1.0,
+  "vias": 2
+ },
+ {
+  "fall": "DMM P3 HI Sammelleitung",
+  "netz": "DMM_HI_P",
+  "strom_A": 1.0,
+  "abfall_mV": 45.48,
+  "widerstand_mOhm": 45.475,
+  "engste_breite_mm": 1.5,
+  "erwaermung_IPC2221_K": 0.7,
+  "stromdichte_max_A_mm": 1.05,
+  "max_bei": [
+   21.4,
+   25.6
+  ],
+  "max_via_strom_A": 1.0,
+  "vias": 10
+ },
+ {
+  "fall": "DMM P3 LO Sammelleitung",
+  "netz": "DMM_LO_P",
+  "strom_A": 1.0,
+  "abfall_mV": 50.27,
+  "widerstand_mOhm": 50.274,
+  "engste_breite_mm": 1.35,
+  "erwaermung_IPC2221_K": 0.8,
+  "stromdichte_max_A_mm": 1.08,
+  "max_bei": [
+   113.7,
+   37.2
+  ],
+  "max_via_strom_A": 1.0,
+  "vias": 14
+ },
+ {
+  "fall": "DMM P3 Eingang",
+  "netz": "PROBE3",
+  "strom_A": 1.0,
+  "abfall_mV": 7.96,
+  "widerstand_mOhm": 7.962,
+  "engste_breite_mm": null,
+  "erwaermung_IPC2221_K": null,
+  "stromdichte_max_A_mm": 3.33,
+  "max_bei": [
+   135.3,
+   9.3
+  ],
+  "max_via_strom_A": 0.0,
+  "vias": 0
+ },
+ {
+  "fall": "DMM P3 K1 nach K2",
+  "netz": "P3_A",
+  "strom_A": 1.0,
+  "abfall_mV": 18.52,
+  "widerstand_mOhm": 18.524,
+  "engste_breite_mm": 1.6,
+  "erwaermung_IPC2221_K": 0.6,
+  "stromdichte_max_A_mm": 4.8,
+  "max_bei": [
+   136.6,
+   19.5
+  ],
+  "max_via_strom_A": 0.0,
+  "vias": 0
+ },
+ {
+  "fall": "DMM P3 K2 nach K3",
+  "netz": "P3_D",
+  "strom_A": 1.0,
+  "abfall_mV": 11.15,
+  "widerstand_mOhm": 11.151,
+  "engste_breite_mm": 0.9,
+  "erwaermung_IPC2221_K": 1.6,
+  "stromdichte_max_A_mm": 1.55,
+  "max_bei": [
+   139.1,
+   34.2
+  ],
+  "max_via_strom_A": 1.0,
+  "vias": 2
+ },
+ {
+  "fall": "DMM P3 K_SHI/SLO nach K3",
+  "netz": "P3_E",
+  "strom_A": 1.0,
+  "abfall_mV": 6.58,
+  "widerstand_mOhm": 6.581,
+  "engste_breite_mm": 0.9,
+  "erwaermung_IPC2221_K": 1.6,
+  "stromdichte_max_A_mm": 1.56,
+  "max_bei": [
+   130.4,
+   49.7
+  ],
+  "max_via_strom_A": 0.0,
+  "vias": 0
+ },
+ {
+  "fall": "DMM P4 HI Sammelleitung",
+  "netz": "DMM_HI_P",
+  "strom_A": 1.0,
+  "abfall_mV": 65.04,
+  "widerstand_mOhm": 65.036,
+  "engste_breite_mm": 1.05,
+  "erwaermung_IPC2221_K": 1.3,
+  "stromdichte_max_A_mm": 1.13,
+  "max_bei": [
+   144.9,
+   41.2
+  ],
+  "max_via_strom_A": 1.0,
+  "vias": 10
+ },
+ {
+  "fall": "DMM P4 LO Sammelleitung",
+  "netz": "DMM_LO_P",
+  "strom_A": 1.0,
+  "abfall_mV": 76.34,
+  "widerstand_mOhm": 76.342,
+  "engste_breite_mm": 0.9,
+  "erwaermung_IPC2221_K": 1.6,
+  "stromdichte_max_A_mm": 1.25,
+  "max_bei": [
+   159.8,
+   43.2
+  ],
+  "max_via_strom_A": 1.0,
+  "vias": 14
+ },
+ {
+  "fall": "DMM P4 Eingang",
+  "netz": "PROBE4",
+  "strom_A": 1.0,
+  "abfall_mV": 7.96,
+  "widerstand_mOhm": 7.962,
+  "engste_breite_mm": null,
+  "erwaermung_IPC2221_K": null,
+  "stromdichte_max_A_mm": 3.33,
+  "max_bei": [
+   173.3,
+   9.3
+  ],
+  "max_via_strom_A": 0.0,
+  "vias": 0
+ },
+ {
+  "fall": "DMM P4 K1 nach K2",
+  "netz": "P4_A",
+  "strom_A": 1.0,
+  "abfall_mV": 23.07,
+  "widerstand_mOhm": 23.073,
+  "engste_breite_mm": 1.58,
+  "erwaermung_IPC2221_K": 0.6,
+  "stromdichte_max_A_mm": 4.8,
+  "max_bei": [
+   176.3,
+   21.3
+  ],
+  "max_via_strom_A": 0.0,
+  "vias": 0
+ },
+ {
+  "fall": "DMM P4 K2 nach K3",
+  "netz": "P4_D",
+  "strom_A": 1.0,
+  "abfall_mV": 6.91,
+  "widerstand_mOhm": 6.912,
+  "engste_breite_mm": 0.89,
+  "erwaermung_IPC2221_K": 1.7,
+  "stromdichte_max_A_mm": 1.32,
+  "max_bei": [
+   172.0,
+   22.3
+  ],
+  "max_via_strom_A": 1.0,
+  "vias": 2
+ },
+ {
+  "fall": "DMM P4 K_SHI/SLO nach K3",
+  "netz": "P4_E",
+  "strom_A": 1.0,
+  "abfall_mV": 1.0,
+  "widerstand_mOhm": 0.997,
+  "engste_breite_mm": 44.18,
+  "erwaermung_IPC2221_K": 0.0,
+  "stromdichte_max_A_mm": 1.02,
+  "max_bei": [
+   164.4,
+   31.7
+  ],
+  "max_via_strom_A": 0.0,
+  "vias": 0
+ },
+ {
+  "fall": "DMM HI Buchse",
+  "netz": "DMM_HI",
+  "strom_A": 1.0,
+  "abfall_mV": 9.51,
+  "widerstand_mOhm": 9.512,
+  "engste_breite_mm": 0.88,
+  "erwaermung_IPC2221_K": 1.7,
+  "stromdichte_max_A_mm": 1.57,
+  "max_bei": [
+   9.1,
+   13.2
+  ],
+  "max_via_strom_A": 0.0,
+  "vias": 0
+ },
+ {
+  "fall": "DMM LO Buchse",
+  "netz": "DMM_LO",
+  "strom_A": 1.0,
+  "abfall_mV": 9.81,
+  "widerstand_mOhm": 9.815,
+  "engste_breite_mm": 0.88,
+  "erwaermung_IPC2221_K": 1.7,
+  "stromdichte_max_A_mm": 1.58,
+  "max_bei": [
+   15.7,
+   28.8
+  ],
+  "max_via_strom_A": 0.0,
+  "vias": 0
+ }
+]

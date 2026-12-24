@@ -1,0 +1,120 @@
+{
+ "source_sha256": "56e7bf4d02c4ffa5782e6ea0b54888e17d9a7fa87f9258e7cfc00a4ad8674c3f",
+ "step": "l3-fuellung",
+ "nets": [
+  "GND",
+  "PGND",
+  "GND24"
+ ],
+ "pose_changes": [],
+ "adjustments": [],
+ "zones": [
+  {
+   "net": "PGND",
+   "name": "PGND_3"
+  },
+  {
+   "net": "GND",
+   "name": "GND_3"
+  },
+  {
+   "net": "GND24",
+   "name": "GND24_3"
+  }
+ ],
+ "note": "Restflaeche auf L3 mit GND, PGND, GND24",
+ "refilled_foreign_zones": [
+  {
+   "name": "+5V_3",
+   "fill_diff_mm2": 0.2112789799202223
+  },
+  {
+   "name": "KUEHL_DMM_HI_P_B2",
+   "fill_diff_mm2": 10.60991849672532
+  },
+  {
+   "name": "KUEHL_DMM_HI_P_F1",
+   "fill_diff_mm2": 1.3478577783399661
+  },
+  {
+   "name": "KUEHL_DMM_HI_P_F2",
+   "fill_diff_mm2": 1.1997345161516373
+  },
+  {
+   "name": "KUEHL_DMM_LO_P_B1",
+   "fill_diff_mm2": 6.228552796863156
+  },
+  {
+   "name": "KUEHL_DMM_LO_P_F1",
+   "fill_diff_mm2": 0.0037869840462758327
+  },
+  {
+   "name": "KUEHL_DMM_LO_P_F5",
+   "fill_diff_mm2": 0.017518114109206853
+  },
+  {
+   "name": "PA_M_B0",
+   "fill_diff_mm2": 0.020290680624390517
+  },
+  {
+   "name": "PA_M_F0",
+   "fill_diff_mm2": 0.022108941041296768
+  },
+  {
+   "name": "PA_OUT_B0",
+   "fill_diff_mm2": 0.00558475028996068
+  },
+  {
+   "name": "PA_OUT_F0",
+   "fill_diff_mm2": 0.007082507569185364
+  },
+  {
+   "name": "PB_F_F0",
+   "fill_diff_mm2": 0.16134898302267703
+  },
+  {
+   "name": "PB_M_F0",
+   "fill_diff_mm2": 0.024501299157244767
+  },
+  {
+   "name": "PB_S_F0",
+   "fill_diff_mm2": 0.0058246470024907945
+  },
+  {
+   "name": "PB_S_F1",
+   "fill_diff_mm2": 0.13583203351007597
+  },
+  {
+   "name": "KUEHL_DIG2_B",
+   "fill_diff_mm2": 0.05833256424982316
+  },
+  {
+   "name": "KUEHL_DIG2_L_B",
+   "fill_diff_mm2": 0.06443943080472646
+  },
+  {
+   "name": "KUEHL_DIG3_F",
+   "fill_diff_mm2": 0.030983004823560787
+  },
+  {
+   "name": "KUEHL_DIG3_L_F",
+   "fill_diff_mm2": 0.026155829782022195
+  },
+  {
+   "name": "KUEHL_DIG4_B",
+   "fill_diff_mm2": 0.04788184363931979
+  },
+  {
+   "name": "KUEHL_DIG4_L_B",
+   "fill_diff_mm2": 0.034464127006689944
+  },
+  {
+   "name": "V24_FU_F0",
+   "fill_diff_mm2": 0.003951745081584846
+  },
+  {
+   "name": "VCOIL_3",
+   "fill_diff_mm2": 0.4678612833896144
+  }
+ ]
+}

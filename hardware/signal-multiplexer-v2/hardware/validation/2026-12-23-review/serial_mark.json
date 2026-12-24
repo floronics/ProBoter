@@ -1,0 +1,38 @@
+{
+  "check": "jlcpcb_serial_mark",
+  "board": "mux-v2.kicad_pcb",
+  "board_sha256": "458daf343b7d079c5685a363a17e8883d55014fdda9003c4aee36398656b38c8",
+  "verdict": "fail",
+  "placeholders": [
+    {
+      "size_mm": 8.0,
+      "side": "front",
+      "center_mm": [
+        230.0,
+        146.0
+      ]
+    }
+  ],
+  "errors": [
+    "placeholder at 230.0, 146.0: via at 227.3, 142.0",
+    "placeholder at 230.0, 146.0: via at 227.3, 145.0",
+    "placeholder at 230.0, 146.0: via at 227.3, 148.0",
+    "placeholder at 230.0, 146.0: via at 227.3, 151.0",
+    "placeholder at 230.0, 146.0: via at 231.9, 142.4",
+    "placeholder at 230.0, 146.0: via at 231.9, 145.4",
+    "placeholder at 230.0, 146.0: via at 231.9, 148.4",
+    "placeholder at 230.0, 146.0: via at 231.9, 151.4"
+  ],
+  "notes": [
+    "silkscreen square at 56.5, 34.2 plots 7.94 x 7.94 mm including line width, no JLCPCB size (5.0, 8.0, 10.0)",
+    "silkscreen square at 138.7, 34.2 plots 7.94 x 7.94 mm including line width, no JLCPCB size (5.0, 8.0, 10.0)",
+    "silkscreen square at 88.7, 34.2 plots 7.94 x 7.94 mm including line width, no JLCPCB size (5.0, 8.0, 10.0)",
+    "silkscreen square at 175.2, 34.2 plots 7.94 x 7.94 mm including line width, no JLCPCB size (5.0, 8.0, 10.0)",
+    "silkscreen square at 161.7, 34.2 plots 7.94 x 7.94 mm including line width, no JLCPCB size (5.0, 8.0, 10.0)",
+    "silkscreen square at 125.2, 34.2 plots 7.94 x 7.94 mm including line width, no JLCPCB size (5.0, 8.0, 10.0)",
+    "silkscreen square at 199.7, 34.2 plots 7.94 x 7.94 mm including line width, no JLCPCB size (5.0, 8.0, 10.0)",
+    "silkscreen square at 213.2, 34.2 plots 7.94 x 7.94 mm including line width, no JLCPCB size (5.0, 8.0, 10.0)",
+    "silkscreen square at 102.2, 34.2 plots 7.94 x 7.94 mm including line width, no JLCPCB size (5.0, 8.0, 10.0)"
+  ],
+  "limitation": "Checks the placeholder in the board file only. The order options and JLCPCB's production file (layer qrt/qrb) must be checked separately; without the option JLCPCB prints no mark."
+}

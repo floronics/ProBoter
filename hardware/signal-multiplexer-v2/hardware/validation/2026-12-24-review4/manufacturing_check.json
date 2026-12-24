@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "errors": [],
+  "incomplete": [],
+  "warnings": [
+    "Cost preference is provisional; no lowest-price guarantee"
+  ],
+  "limitation": "Checks manifest consistency and evidence hashes; does not solve impedance, inspect PCB geometry, validate evidence truth, or replace human source review/KiCad DRC."
+}

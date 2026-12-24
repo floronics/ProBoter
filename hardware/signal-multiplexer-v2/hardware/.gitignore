@@ -1,0 +1,28 @@
+# KiCad local and generated files
+*-backups/
+_autosave-*
+*.lck
+~*.lck
+*.kicad_prl
+fp-info-cache
+*.bak
+.history/
+
+# Generated output; fabrication packages are attached to GitHub releases
+production/
+
+# kicad-happy analysis runs (keep only the manifest)
+analysis/*
+!analysis/manifest.json
+
+# Techtree caches, candidates and local tool environments
+.techtree-context/
+.tools/
+
+# Python
+__pycache__/
+*.pyc
+
+# Fremde Datenblätter (Quelle und Prüfsumme in design/datenblaetter.csv) und gepinnter Werkzeug-Klon
+datasheets/
+tools/KiCadRoutingTools/

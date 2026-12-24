@@ -1,0 +1,128 @@
+{
+ "source_sha256": "0842e168d7d0b1d463abcab0fdf8386cce70dc8fa43d4ecb6fae9ff5aa57f24c",
+ "step": "passermarken-druck",
+ "nets": [
+  "GND",
+  "PGND"
+ ],
+ "pose_changes": [
+  {
+   "ref": "FID1",
+   "reason": "Passermarke neu"
+  },
+  {
+   "ref": "FID2",
+   "reason": "Passermarke neu"
+  },
+  {
+   "ref": "FID3",
+   "reason": "Passermarke neu"
+  }
+ ],
+ "adjustments": [],
+ "zones": [
+  {
+   "net": "GND",
+   "name": "GND_F"
+  },
+  {
+   "net": "PGND",
+   "name": "PGND_3"
+  }
+ ],
+ "note": "Drei Passermarken (board only), Pinlisten HEAD, Polaritaet ZUSATZ-C, PGND-Fuellung auf L3 mit 3 mm Abstand zur GND-Leitung nach H3",
+ "refilled_foreign_zones": [
+  {
+   "name": "+5V_3",
+   "fill_diff_mm2": 0.211
+  },
+  {
+   "name": "KUEHL_DMM_HI_P_B2",
+   "fill_diff_mm2": 10.61
+  },
+  {
+   "name": "KUEHL_DMM_LO_P_F5",
+   "fill_diff_mm2": 0.018
+  },
+  {
+   "name": "PA_F_B0",
+   "fill_diff_mm2": 0.129
+  },
+  {
+   "name": "PA_M_B0",
+   "fill_diff_mm2": 0.02
+  },
+  {
+   "name": "PA_M_F0",
+   "fill_diff_mm2": 0.022
+  },
+  {
+   "name": "PA_OUT_B0",
+   "fill_diff_mm2": 0.006
+  },
+  {
+   "name": "PA_OUT_F0",
+   "fill_diff_mm2": 0.007
+  },
+  {
+   "name": "PA_S_B2",
+   "fill_diff_mm2": 0.139
+  },
+  {
+   "name": "PA_SW_F0",
+   "fill_diff_mm2": 0.009
+  },
+  {
+   "name": "PB_F_B0",
+   "fill_diff_mm2": 0.129
+  },
+  {
+   "name": "PB_F_F0",
+   "fill_diff_mm2": 0.161
+  },
+  {
+   "name": "PB_M_B0",
+   "fill_diff_mm2": 0.022
+  },
+  {
+   "name": "PB_OUT_B0",
+   "fill_diff_mm2": 0.021
+  },
+  {
+   "name": "PB_S_B2",
+   "fill_diff_mm2": 0.144
+  },
+  {
+   "name": "PB_S_F1",
+   "fill_diff_mm2": 0.136
+  },
+  {
+   "name": "PB_SW_F0",
+   "fill_diff_mm2": 0.011
+  },
+  {
+   "name": "KUEHL_DIG1_B",
+   "fill_diff_mm2": 0.047
+  },
+  {
+   "name": "KUEHL_DIG1_L_B",
+   "fill_diff_mm2": 0.047
+  },
+  {
+   "name": "KUEHL_DIG2_B",
+   "fill_diff_mm2": 0.058
+  },
+  {
+   "name": "KUEHL_DIG2_L_B",
+   "fill_diff_mm2": 0.064
+  },
+  {
+   "name": "GND24_F",
+   "fill_diff_mm2": 0.0
+  },
+  {
+   "name": "VCOIL_3",
+   "fill_diff_mm2": 0.468
+  }
+ ]
+}

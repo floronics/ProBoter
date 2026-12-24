@@ -1,0 +1,116 @@
+﻿LCSC;MPN;Wert;Menge;Bestand;Reichweite_Platinen;Kategorie;Hersteller;Refs;Datenblatt
+C496551;BWSMA-KWE-Z001;PROBE 1;1;136245;136245;Extended;BAT WIRELESS;J101;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756480486900547584
+C496551;BWSMA-KWE-Z001;SCOPE CH1;1;136245;136245;Extended;BAT WIRELESS;J102;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756480486900547584
+C37815;XH-4A;HEAD 1;1;355357;355357;Extended;BOOMELE Boom Precision Elec;J103;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756930599405924352
+C47190;G6K-2F-Y-TR DC5;G6K-2F-Y DC5;28;70834;2529;Extended;Omron Electronics;K101 K102 K103 K104 K105 K201 K202 K203 K204 K205 K301 K302 K303 K304 K305 K306 K401 K402 K403 K404 K405 K406 K501 K502 K503 K504 K505 K506;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8582894195225079808
+C534558;BSP149H6327;BSP149;8;340;42;Extended;Infineon Technologies;Q101 Q102 Q201 Q202 Q301 Q302 Q401 Q402;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588885294590803968
+C408389;BAT54S;BAT54S;4;811876;202969;Extended;MDD Microdiode Semiconductor;D101 D201 D301 D401;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588897220602548224
+C145516;BAV199LT1G;BAV199;4;420729;105182;Extended;onsemi;D102 D202 D302 D402;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588880678495145984
+C10426;SN74LVC1G3157DBVR;SN74LVC1G3157;5;252661;50532;Extended;Texas Instruments;U101 U201 U301 U401 U503;https://www.ti.com/cn/lit/gpn/sn74lvc1g3157
+C23185;0603WAF499JT5E;49R9;11;1959192;178108;Basic;UNI ROYAL Uniroyal Elec;R101 R201 R301 R401 R507 R604 R704 R1203 R1204 R1205 R1206;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706274084278272
+C22787;0603WAF1200T5E;120R;4;2213870;553467;Basic;UNI ROYAL Uniroyal Elec;R102 R202 R302 R402;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706116978507776
+C22775;0603WAF1000T5E;100R;8;11248464;1406058;Basic;UNI ROYAL Uniroyal Elec;R104 R105 R204 R205 R304 R305 R404 R405;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706114222985216
+C114942;RC1206FR-0722KL;22k 1206;4;91554;22888;Extended;YAGEO;R103 R203 R303 R403;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8755598883148054528
+C23162;0603WAF4701T5E;4k7;11;19500720;1772792;Basic;UNI ROYAL Uniroyal Elec;R106 R206 R306 R406 R514 R903 R1002 R1003 R1004 R1005 R1019;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706251506339840
+C21190;0603WAF1001T5E;1k;20;24277749;1213887;Basic;UNI ROYAL Uniroyal Elec;R107 R207 R307 R407 R501 R512 R513 R609 R610 R617 R618 R709 R710 R717 R718 R801 R901 R1001 R1014 R1015;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706098733010944
+C25804;0603WAF1002T5E;10k;18;32380385;1798910;Basic;UNI ROYAL Uniroyal Elec;R108 R208 R308 R408 R509 R510 R613 R713 R802 R1009 R1010 R1012 R1016 R1017 R1020 R1021 R1022 R1210;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706381320323072
+C14663;CC0603KRX7R9BB104;100n;38;50349394;1324984;Basic;YAGEO;C101 C103 C201 C203 C301 C303 C401 C403 C508 C510 C511 C512 C513 C515 C603 C703 C908 C910 C911 C1002 C1003 C1004 C1005 C1006 C1007 C1012 C1101 C1102 C1103 C1104 C1105 C1106 C1205 C1206 C1207 C1208 C1209 C1216;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8667086713681608704
+C57112;0603B103K500NT;10n;8;5976362;747045;Basic;FH Guangdong Fenghua Advanced Tech;C102 C202 C302 C402 C1008 C1009 C1204 C1212;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8770989338718937088
+C496551;BWSMA-KWE-Z001;PROBE 2;1;136245;136245;Extended;BAT WIRELESS;J201;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756480486900547584
+C496551;BWSMA-KWE-Z001;SCOPE CH2;1;136245;136245;Extended;BAT WIRELESS;J202;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756480486900547584
+C37815;XH-4A;HEAD 2;1;355357;355357;Extended;BOOMELE Boom Precision Elec;J203;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756930599405924352
+C496551;BWSMA-KWE-Z001;PROBE 3;1;136245;136245;Extended;BAT WIRELESS;J301;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756480486900547584
+C496551;BWSMA-KWE-Z001;SCOPE CH3;1;136245;136245;Extended;BAT WIRELESS;J302;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756480486900547584
+C37815;XH-4A;HEAD 3;1;355357;355357;Extended;BOOMELE Boom Precision Elec;J303;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756930599405924352
+C496551;BWSMA-KWE-Z001;PROBE 4;1;136245;136245;Extended;BAT WIRELESS;J401;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756480486900547584
+C496551;BWSMA-KWE-Z001;SCOPE CH4;1;136245;136245;Extended;BAT WIRELESS;J402;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756480486900547584
+C37815;XH-4A;HEAD 4;1;355357;355357;Extended;BOOMELE Boom Precision Elec;J403;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756930599405924352
+C42377749;WJ500V-5.08-04P-14-00A;DMM;1;5390;5390;Extended;;J501;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8604436983737565184
+C8465;WJ500V-5.08-2P;DUT-GND;1;248579;248579;Extended;Ningbo Kangnex Elec;J502;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588887098661752832
+C496551;BWSMA-KWE-Z001;GEN IN;1;136245;136245;Extended;BAT WIRELESS;J503;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756480486900547584
+C207187;RF1334-000;PTC 0,14 A 60 V;2;994;497;Extended;Littelfuse;F501 F502;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588901695618867201
+C18199137;ES1JW;ES1JW;4;454674;113668;Extended;hongjiacheng;D501 D502 D503 D504;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8755881613584809984
+C42371539;SMCJ12A;SMCJ12A;1;8944;8944;Extended;hongjiacheng;D505;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8762356823909515264
+C130011;OPA2365AIDR;OPA2365;1;6255;6255;Extended;Texas Instruments;U501;https://www.ti.com/cn/lit/gpn/opa2365
+C2500;BAV99,215;BAV99;1;1125349;1125349;Basic;Nexperia;D506;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707661589811200
+C28233;CL21B104KCFNNNE;100n/100V;3;1179272;393090;Basic;Samsung Electro Mechanics;C501 C602 C702;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178643478892544
+C25803;0603WAF1003T5E;100k;4;19748113;4937028;Basic;UNI ROYAL Uniroyal Elec;R502 R508 R619 R719;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706350726930432
+C13167;0603WAF2701T5E;2k7;2;1074013;537006;Basic;UNI ROYAL Uniroyal Elec;R503 R505;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706169801297920
+C23025;0603WAF3000T5E;300R;2;3299094;1649547;Basic;UNI ROYAL Uniroyal Elec;R504 R506;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706209135480832
+C1653;CL10C220JB8NNNC;22p;2;1920262;960131;Basic;Samsung Electro Mechanics;C502 C504;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707043277824000
+C45783;CL21A226MAQNNNE;22u/25V;6;3360923;560153;Basic;Samsung Electro Mechanics;C503 C505 C907 C909 C1001 C1107;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706866429190144
+C15849;CL10A105KB8NNNC;1u;3;9868521;3289507;Basic;Samsung Electro Mechanics;C506 C1010 C1011;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8556213788459761664
+C96446;CL10A106MA8NRNC;10u;5;4819523;963904;Basic;Samsung Electro Mechanics;C507 C509 C514 C1210 C1217;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8568525238768373760
+C1002;GZ1608D601TF;600R@100MHz;2;717275;358637;Basic;Sunlord;FB501 FB1201;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579709915071365120
+C398355;TLV9062IDR;TLV9062;1;164086;164086;Extended;Texas Instruments;U502;https://www.ti.com/cn/lit/gpn/tlv9061
+C22790;0603WAF1202T5E;12k;1;1020565;1020565;Basic;UNI ROYAL Uniroyal Elec;R511;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706119813992448
+C22859;0603WAF100JT5E;10R;2;6134273;3067136;Basic;UNI ROYAL Uniroyal Elec;R515 R1207;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706149802991616
+C431092;XT30PW-M30.G.Y;PSU-A IN 8 V / 5 A;1;62641;62641;Extended;Changzhou Amass Elec;J601;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8771014967510482944
+C8465;WJ500V-5.08-2P;ZUSATZ-C;2;248579;124289;Extended;Ningbo Kangnex Elec;J602 J702;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588887098661752832
+C108769;XT30UPB-F30.G.Y;DUT A OUT;1;44621;44621;Extended;Changzhou Amass Elec;J603;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8778957417743450112
+C182978;24E1630A;6,3 A T;1;10443;10443;Extended;Shenzhen lanson Elec;F601;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588903730556755968
+C438109;SMCJ33A;SMCJ33A;5;26914;5382;Extended;Shandong Jingdao Microelectronics;D601 D602 D701 D702 D801;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588906772324737024
+C47344169;ERG50V1000M13X25;1000u/50V;2;36596;18298;Extended;jieerrui;C601 C701;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756669624627154944
+C17949;1206W4F2401T5E;2,4k 1206;4;42526;10631;Extended;UNI ROYAL Uniroyal Elec;R601 R602 R701 R702;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586177327391129600
+C116963;G5LE-14 DC5;G5LE-14 DC5;5;1565;313;Extended;;K601 K602 K701 K702 K801;
+C538034;IRFS7537TRLPBF;IRFS7537;2;1502;751;Extended;Infineon Technologies;Q601 Q701;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588885471410077696
+C20917;AO3400A;AO3400A;4;757862;189465;Basic;Alpha Omega Semicon;Q602 Q702 Q1001 Q1002;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8550723985357750272
+C53444;MMBT3906LT1G;MMBT3906;2;970249;485124;Extended;onsemi;Q603 Q703;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586176242927718400
+C46961753;RE2512F3R010;10m 1% 3W;2;147729;73864;Extended;jieerrui;R603 R703;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756570889167085568
+C93965;INA240A1PWR;INA240A1PWR;2;2253;1126;Extended;Texas Instruments;U601 U701;https://www.ti.com/cn/lit/ds/symlink/ina240.pdf
+C309661;RT1206BRD0710RL;10R 0,1%;8;210367;26295;Extended;YAGEO;R605 R606 R607 R608 R705 R706 R707 R708;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8755711769996206080
+C64933;S10MC;S10MC;4;147807;36951;Extended;MDD Microdiode Semiconductor;D603 D604 D703 D704;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588880417881526272
+C7465188;B0512S-1WR3;B0512S-1WR3;2;12450;6225;Extended;EVISUN;U602 U702;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590904450456502272
+C19666;CL10A475KO8NNNC;4u7;3;2948420;982806;Basic;Samsung Electro Mechanics;C604 C704 C1203;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707103462166528
+C19110;CL21B225KAFNNNE;2u2/25V;2;49489;24744;Extended;Samsung Electro Mechanics;C605 C705;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178606049058816
+C17891;1206W4F1201T5E;1,2k 1206;2;76456;38228;Extended;UNI ROYAL Uniroyal Elec;R611 R711;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586177502268575745
+C173427;BZT52C15;BZT52C15;6;214509;35751;Extended;MDD Microdiode Semiconductor;D605 D606 D612 D705 D706 D712;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756679563559100416
+C109227;LTV-817S-TA1-C;LTV-817S;2;214560;107280;Basic;Lite On;U603 U703;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588884725767278592
+C23228;0603WAF6800T5E;680R;2;2203364;1101682;Basic;UNI ROYAL Uniroyal Elec;R612 R712;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706305709604864
+C25810;0603WAF1802T5E;18k;3;754505;251501;Basic;UNI ROYAL Uniroyal Elec;R614 R714 R1011;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706359178317824
+C23189;0603WAF5601T5E;5k6;2;1026969;513484;Basic;UNI ROYAL Uniroyal Elec;R615 R715;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706279811399680
+C4190;0603WAF2201T5E;2k2;2;6762276;3381138;Basic;UNI ROYAL Uniroyal Elec;R616 R716;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706158415659008
+C2286;KT-0603R;rot;7;7858146;1122592;Basic;Hubei KENTO Elec;D607 D608 D707 D708 D802 D905 D1002;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8763907065070653440
+C81598;1N4148W;1N4148W;9;4633707;514856;Basic;ST Semtech;D609 D610 D611 D613 D709 D710 D711 D713 D803;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586176324172468224
+C431092;XT30PW-M30.G.Y;PSU-B IN 30 V / 2 A;1;62641;62641;Extended;Changzhou Amass Elec;J701;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8771014967510482944
+C108769;XT30UPB-F30.G.Y;DUT B OUT;1;44621;44621;Extended;Changzhou Amass Elec;J703;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8778957417743450112
+C178986;045202.5MRL;2,5 A T;1;3918;3918;Extended;Littelfuse;F701;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588884008910663680
+C431092;XT30PW-M30.G.Y;DUT OUT 30 V / 8 A;1;62641;62641;Extended;Changzhou Amass Elec;J801;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8771014967510482944
+C108769;XT30UPB-F30.G.Y;LAST;1;44621;44621;Extended;Changzhou Amass Elec;J802;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8778957417743450112
+C151123;0452012.MRL;12 A T;1;5397;5397;Extended;Littelfuse;F801;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588893468442050560
+C8465;WJ500V-5.08-2P;24 V IN;1;248579;248579;Extended;Ningbo Kangnex Elec;J901;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588887098661752832
+C8465;WJ500V-5.08-2P;NOT-HALT (Oeffner);1;248579;248579;Extended;Ningbo Kangnex Elec;J902;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588887098661752832
+C136382;JFC2410-1200TS;2 A T;1;12965;12965;Extended;Shenzhen JDT Fuse;F901;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588899545602670592
+C720075;JK-nSMD050-30;PTC 0,5 A 30 V;1;532067;532067;Extended;Jinrui Electronic Materials Co;F902;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588894545693696000
+C22452;SS54;SS54;1;2182272;2182272;Basic;MDD Microdiode Semiconductor;D901;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707587489042432
+C113997;SMBJ28A;SMBJ28A;1;95561;95561;Extended;MDD Microdiode Semiconductor;D902;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757911836840865792
+C13585;CL31A106KBHNNNE;10u/50V;2;2368794;1184397;Basic;Samsung Electro Mechanics;C901 C903;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707359440130048
+C167223;FXL0630-100-M;10 uH;1;176945;176945;Extended;cjiang Changjiang Microelectronics Tech;L901;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8796426264812081152
+C47023117;RVT50V100M6X8;100u/50V;1;253255;253255;Extended;jieerrui;C902;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8761287164648927232
+C178596;EEEFT1H331AP;330u/50V;1;29782;29782;Extended;PANASONIC;C904;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8779058095682035712
+C7461411;URB2405YMD-20WR3;URB2405YMD-20WR3;1;385;385;Extended;DEXU Electronics;U901;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8785925211002339328
+C41018;1206B222K202NT;2n2/2kV;1;124369;124369;Extended;FH Guangdong Fenghua Advanced Tech;C905;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8770988659053215744
+C335982;RVT1A471M0607;470u/10V;1;404316;404316;Extended;ROQANG;C906;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756925468455526400
+C113952;SMAJ5.0A;SMAJ5.0A;1;535553;535553;Extended;MDD Microdiode Semiconductor;D903;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757911687574380544
+C8678;SS34;SS34;2;4004526;2002263;Basic;MDD Microdiode Semiconductor;D904 D1001;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586172667489079296
+C22978;0603WAF3301T5E;3k3;1;6068499;6068499;Basic;UNI ROYAL Uniroyal Elec;R902;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706198066577408
+C7499336;ZX-PM2.54-1-20PY;Pico 2 H, Pins 1-20;1;7760;7760;Extended;Megastar;J1001;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590907674383376384
+C7499336;ZX-PM2.54-1-20PY;Pico 2 H, Pins 21-40;1;7760;7760;Extended;Megastar;J1002;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590907674383376384
+C318884;TS-1187A-B-A-B;RESET;1;296384;296384;Basic;XKB Connection;SW1001;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8550724022091735041
+C842299;74AHCT125S14-13;74AHCT125;1;3602;3602;Extended;Diodes Incorporated;U1002;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588925966748438528
+C626764;MCP3208T-CI/SL;MCP3208;1;1137;1137;Extended;Microchip Tech;U1003;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8589804778181332992
+C7955;LM393DR2G;LM393;1;212935;212935;Basic;onsemi;U1004;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579709014340796416
+C27597;74HC74D,653;74HC74D;2;28070;14035;Extended;Nexperia;U1005 U1006;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586176009054408704
+C23140;0603WAF330JT5E;33R;3;5071564;1690521;Basic;UNI ROYAL Uniroyal Elec;R1006 R1007 R1008;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706226143518720
+C8218;0603WAF2000T5E;200R;1;2315348;2315348;Basic;UNI ROYAL Uniroyal Elec;R1013;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706087299203072
+C7094;TPIC6B595DWR;TPIC6B595DWR;6;6171;1028;Extended;Texas Instruments;U1101 U1102 U1103 U1104 U1105 U1106;https://www.ti.com/cn/lit/gpn/tpic6b595
+C32843;W5500;W5500;1;15254;15254;Extended;WIZNET;U1201;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579709494731071488
+C12074;HR911105A;LAN;1;70326;70326;Extended;HANRUN Zhongshan HanRun Elec;J1201;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8555169223118733312
+C9006;X322525MOB4SI;25 MHz;1;216729;216729;Basic;YXC Crystal Oscillators;Y1201;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756945091237679104
+C1647;CL10C180JB8NNNC;18p;2;359438;179719;Basic;Samsung Electro Mechanics;C1201 C1202;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707035346395136
+C22935;0603WAF1004T5E;1M;1;5647551;5647551;Basic;UNI ROYAL Uniroyal Elec;R1201;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706152755920896
+C22865;0603WAF1242T5E;12,4k 1%;1;197830;197830;Extended;UNI ROYAL Uniroyal Elec;R1202;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178068789022720
+C21122;CL10B223KB8NNNC;22n;1;937591;937591;Basic;Samsung Electro Mechanics;C1211;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706997379829760
+C1631;0603B682K500NT;6n8;2;155006;77503;Basic;FH Guangdong Fenghua Advanced Tech;C1213 C1214;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8770988003106013184
+C23138;0603WAF3300T5E;330R;2;3527043;1763521;Basic;UNI ROYAL Uniroyal Elec;R1208 R1209;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706223213461504
+C9196;1206B102K202NT;1n/2kV;1;2425006;2425006;Basic;FH Guangdong Fenghua Advanced Tech;C1215;https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8770991935534313472

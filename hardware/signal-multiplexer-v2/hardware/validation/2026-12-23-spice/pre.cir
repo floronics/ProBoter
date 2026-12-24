@@ -1,0 +1,44 @@
+* preamp x100
+.subckt opa p n o
+R1 p n 1e12
+C1 p n 6p
+G1 0 x p n 1
+R2 x 0 1e5
+C2 x 0 {1/(2*3.14159265*50e6)}
+E1 oi 0 x 0 1
+Ro oi o 30
+.ends
+Vin in 0 dc 0 ac 1
+Rs in a 50
+Cin a b 100n
+R1 b c 1k
+Rb c vm 100k
+Cd c 0 4p
+Vm vm 0 2.5
+X1 c f1 o1 opa
+Rf1 o1 f1 18k
+Cf1 o1 f1 4.7p
+Rg1 f1 g1 2k
+Cg1 g1 0 10u
+Cs1 f1 0 3p
+X2 o1 f2 o2 opa
+Rf2 o2 f2 18k
+Cf2 o2 f2 4.7p
+Rg2 f2 g2 2k
+Cg2 g2 0 10u
+Cs2 f2 0 3p
+Co o2 o3 1u
+Ro o3 out 49.9
+Rl out 0 1meg
+Cl out 0 400p
+.control
+ac dec 50 1 100meg
+let g=db(v(out))
+meas ac gmid find g at=10k
+let gm=vm(out)
+meas ac pk max gm
+let tgt=g-39
+meas ac fhi when g=37 fall=last
+meas ac flo when g=37 rise=1
+.endc
+.end

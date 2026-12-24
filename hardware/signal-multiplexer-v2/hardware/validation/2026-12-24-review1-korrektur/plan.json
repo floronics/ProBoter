@@ -1,0 +1,665 @@
+{
+ "source_sha256": "458daf343b7d079c5685a363a17e8883d55014fdda9003c4aee36398656b38c8",
+ "step": "review1-korrektur",
+ "nets": [
+  "/BYP_EN_A",
+  "/BYP_EN_B",
+  "/LAN/LAN_TCT",
+  "/Leistungspfad A/PA_M",
+  "/Leistungspfad A/PA_OUT",
+  "/Leistungspfad B/PB_M",
+  "/Leistungspfad B/PB_OUT",
+  "/Steuerung/BYP_RD_A",
+  "/Steuerung/BYP_RD_B",
+  "GND",
+  "GND24",
+  "Net-(J1201-Pad11)",
+  "PGND",
+  "SHIELD_LAN"
+ ],
+ "pose_changes": [
+  {
+   "ref": "C1215",
+   "reason": "F-04: Schirmkondensator direkt an die Schirmpads der RJ45-Buchse"
+  },
+  {
+   "ref": "R1021",
+   "reason": "F-14: neu, 10 kOhm in Reihe zu GP26"
+  },
+  {
+   "ref": "R1022",
+   "reason": "F-14: neu, 10 kOhm in Reihe zu GP27"
+  }
+ ],
+ "adjustments": [
+  {
+   "net": "/BYP_EN_A",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/BYP_EN_A",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/BYP_EN_A",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/BYP_EN_A",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/BYP_EN_A",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/BYP_EN_A",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/BYP_EN_B",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/BYP_EN_B",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_TCT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_TCT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_TCT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_TCT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad A/PA_M",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad A/PA_M",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad A/PA_M",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad A/PA_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad A/PA_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad A/PA_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad A/PA_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad B/PB_M",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad B/PB_M",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad B/PB_M",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad B/PB_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad B/PB_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad B/PB_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad B/PB_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "Net-(J1201-Pad11)",
+   "reason": "siehe note"
+  },
+  {
+   "net": "Net-(J1201-Pad11)",
+   "reason": "siehe note"
+  },
+  {
+   "net": "Net-(J1201-Pad11)",
+   "reason": "siehe note"
+  },
+  {
+   "net": "Net-(J1201-Pad11)",
+   "reason": "siehe note"
+  },
+  {
+   "net": "Net-(J1201-Pad11)",
+   "reason": "siehe note"
+  },
+  {
+   "net": "Net-(J1201-Pad11)",
+   "reason": "siehe note"
+  },
+  {
+   "net": "SHIELD_LAN",
+   "reason": "siehe note"
+  },
+  {
+   "net": "SHIELD_LAN",
+   "reason": "siehe note"
+  },
+  {
+   "net": "SHIELD_LAN",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/BYP_EN_A",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/BYP_EN_A",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/LAN/LAN_TCT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "/Leistungspfad A/PA_OUT",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND24",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND24",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND24",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND24",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND24",
+   "reason": "siehe note"
+  },
+  {
+   "net": "GND24",
+   "reason": "siehe note"
+  },
+  {
+   "net": "Net-(J1201-Pad11)",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "PGND",
+   "reason": "siehe note"
+  },
+  {
+   "net": "SHIELD_LAN",
+   "reason": "siehe note"
+  }
+ ],
+ "zones": [
+  {
+   "net": "/Leistungspfad A/PA_OUT",
+   "name": "PA_OUT_B0"
+  },
+  {
+   "net": "/Leistungspfad A/PA_OUT",
+   "name": "PA_OUT_B1"
+  },
+  {
+   "net": "/Leistungspfad A/PA_OUT",
+   "name": "PA_OUT_F2"
+  },
+  {
+   "net": "/Leistungspfad B/PB_M",
+   "name": "PB_M_B0"
+  },
+  {
+   "net": "/Leistungspfad B/PB_M",
+   "name": "PB_M_F0"
+  },
+  {
+   "net": "/Leistungspfad B/PB_OUT",
+   "name": "PB_OUT_B0"
+  },
+  {
+   "net": "/Leistungspfad B/PB_OUT",
+   "name": "PB_OUT_B1"
+  },
+  {
+   "net": "/Leistungspfad B/PB_OUT",
+   "name": "PB_OUT_F0"
+  },
+  {
+   "net": "/Leistungspfad B/PB_OUT",
+   "name": "PB_OUT_F2"
+  },
+  {
+   "net": "GND",
+   "name": "GND_1"
+  },
+  {
+   "net": "GND",
+   "name": "GND_3"
+  },
+  {
+   "net": "GND",
+   "name": "GND_B"
+  },
+  {
+   "net": "GND",
+   "name": "GND_F"
+  },
+  {
+   "net": "GND24",
+   "name": "GND24_1"
+  },
+  {
+   "net": "GND24",
+   "name": "GND24_3"
+  },
+  {
+   "net": "GND24",
+   "name": "GND24_B"
+  },
+  {
+   "net": "GND24",
+   "name": "GND24_F"
+  },
+  {
+   "net": "PGND",
+   "name": "PGND_1"
+  },
+  {
+   "net": "PGND",
+   "name": "PGND_3"
+  },
+  {
+   "net": "PGND",
+   "name": "PGND_B"
+  },
+  {
+   "net": "PGND",
+   "name": "PGND_F"
+  }
+ ],
+ "refilled_foreign_zones": [
+  {
+   "name": "+5V_3",
+   "fill_diff_mm2": 1.8094887531651027
+  },
+  {
+   "name": "KUEHL_DMM_HI_P_B2",
+   "fill_diff_mm2": 10.60991882041062
+  },
+  {
+   "name": "KUEHL_DMM_LO_P_F1",
+   "fill_diff_mm2": 0.0037869840462758293
+  },
+  {
+   "name": "LD_F_B0",
+   "fill_diff_mm2": 0.005450428575672902
+  },
+  {
+   "name": "LD_F_F0",
+   "fill_diff_mm2": 0.005450428575672902
+  },
+  {
+   "name": "LD_OUT_B0",
+   "fill_diff_mm2": 0.010109240273736586
+  },
+  {
+   "name": "LD_OUT_F0",
+   "fill_diff_mm2": 0.010109240273736586
+  },
+  {
+   "name": "PA_F_B0",
+   "fill_diff_mm2": 0.3249177539053567
+  },
+  {
+   "name": "PA_F_F0",
+   "fill_diff_mm2": 0.32491768268139165
+  },
+  {
+   "name": "PA_IN_F0",
+   "fill_diff_mm2": 0.006929071042380379
+  },
+  {
+   "name": "PA_S_F0",
+   "fill_diff_mm2": 0.003598511292072351
+  },
+  {
+   "name": "PA_SW_B0",
+   "fill_diff_mm2": 0.009258063940907392
+  },
+  {
+   "name": "PA_SW_F0",
+   "fill_diff_mm2": 0.009258063940907307
+  },
+  {
+   "name": "PB_F_B0",
+   "fill_diff_mm2": 0.1285045546368931
+  },
+  {
+   "name": "PB_F_F0",
+   "fill_diff_mm2": 0.16134895557842435
+  },
+  {
+   "name": "PB_S_B2",
+   "fill_diff_mm2": 0.14371986683679236
+  },
+  {
+   "name": "PB_S_F0",
+   "fill_diff_mm2": 0.005824647002490791
+  },
+  {
+   "name": "PB_S_F1",
+   "fill_diff_mm2": 0.13583203351007597
+  },
+  {
+   "name": "PB_SW_B0",
+   "fill_diff_mm2": 0.011200077135964095
+  },
+  {
+   "name": "PB_SW_F0",
+   "fill_diff_mm2": 0.011200080494073318
+  },
+  {
+   "name": "KUEHL_DIG1_B",
+   "fill_diff_mm2": 0.04660551007023295
+  },
+  {
+   "name": "KUEHL_DIG1_L_B",
+   "fill_diff_mm2": 3.6991441796455264
+  },
+  {
+   "name": "KUEHL_DIG1_L_F",
+   "fill_diff_mm2": 1.1441259593913589
+  },
+  {
+   "name": "KUEHL_DIG2_B",
+   "fill_diff_mm2": 0.05833650612402506
+  },
+  {
+   "name": "KUEHL_DIG2_L_B",
+   "fill_diff_mm2": 0.06443957362754187
+  },
+  {
+   "name": "KUEHL_DIG3_F",
+   "fill_diff_mm2": 0.0001028747306617728
+  },
+  {
+   "name": "KUEHL_DIG3_L_B",
+   "fill_diff_mm2": 0.0002388651729158604
+  },
+  {
+   "name": "KUEHL_DIG3_L_F",
+   "fill_diff_mm2": 0.02616660974097852
+  },
+  {
+   "name": "KUEHL_DIG4_B",
+   "fill_diff_mm2": 1.1066476327654315e-05
+  },
+  {
+   "name": "KUEHL_DIG4_L_F",
+   "fill_diff_mm2": 0.02994892919808265
+  },
+  {
+   "name": "V24_FU_F0",
+   "fill_diff_mm2": 0.003951770939754743
+  },
+  {
+   "name": "VCOIL_3",
+   "fill_diff_mm2": 0.4677233899995258
+  }
+ ],
+ "note": "Korrekturen nach design/fehlerliste.md, Runde 1: F-01/F-02 Bohrungen (U602, U702, U901, XH-4A, XT30UPB-F, G5LE), F-03 GND-Vias aus dem Seriennummernfeld, F-04 kein Kupfer unter der RJ45-Buchse und Schirm mit 1,5 mm Abstand, F-05 R102 bis R402 120 Ohm und R103 bis R403 22 kOhm, F-07/F-08 Abstaende GND24 und PGND als DRC-Regel, F-12 Abgriff des 10-Ohm-Shunts, F-14 R1021/R1022, F-06/F-09/F-10/F-11/F-15/F-24 Bestueckungsdruck, F-16 Kern er 4,6"
+}

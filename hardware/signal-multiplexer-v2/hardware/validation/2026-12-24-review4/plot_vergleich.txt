@@ -1,0 +1,14 @@
+Fertigungsplot der Platine fe37f3d4 (Runde 3) gegen a647fafb (Runde 4), sha256 ohne Datum und Projektkennung (enthaelt jetzt Revision A), Zeilen sortiert
+gleich  mux-v2-B_Cu.gbl 895eadfe45620700
+gleich  mux-v2-B_Mask.gbs f901453f9d34e8d4
+gleich  mux-v2-B_Paste.gbp 73c59a6451512315
+anders  mux-v2-B_Silkscreen.gbo 0b4576b9ff8bb6dd 0e0d06cfb844f687
+gleich  mux-v2-Edge_Cuts.gm1 37a880b2217e451f
+gleich  mux-v2-F_Cu.gtl fa6c0eeb20a812d8
+gleich  mux-v2-F_Mask.gts 5c48f870aebeab22
+gleich  mux-v2-F_Paste.gtp 4e42bbbc2515b91c
+anders  mux-v2-F_Silkscreen.gto 3cd049176b2ca02d d3985905c0de8fdc
+gleich  mux-v2-In1_Cu.g1 f7e342299818dae1
+gleich  mux-v2-In2_Cu.g2 5b582ff790a8d81a
+gleich  mux-v2-NPTH.drl 1e2cff081fe2e28a
+gleich  mux-v2-PTH.drl b0d6eda2620527be

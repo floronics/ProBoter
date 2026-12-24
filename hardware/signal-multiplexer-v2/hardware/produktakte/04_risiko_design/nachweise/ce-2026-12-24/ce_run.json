@@ -1,0 +1,167 @@
+{
+  "project": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\mux-v2.kicad_pro",
+  "run_dir": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242",
+  "created": "2026-12-24_014242",
+  "git": {
+    "commit": "d4b36e12b2433612dddb8053974ca1ae612fdda4",
+    "dirty": false
+  },
+  "parameters": {
+    "klasse": "a",
+    "ambient_c": 40.0,
+    "monte_carlo": 100,
+    "spice_enhanced_emc": true
+  },
+  "sources": {
+    "mux-v2.kicad_sch": "sha256:66785a1484bf8233b6cba03e321841d87f5965ced695e8e83bbbd63b81268f0e",
+    "mux-v2.kicad_pcb": "sha256:6ae44d8236e46836370931c9a3cb12b387000c80ba25052100b013f274ad0097"
+  },
+  "skills": {
+    "kicad": "C:\\Users\\luisk\\tools\\kicad-happy\\skills\\kicad",
+    "spice": "C:\\Users\\luisk\\tools\\kicad-happy\\skills\\spice",
+    "emc": "C:\\Users\\luisk\\tools\\kicad-happy\\skills\\emc"
+  },
+  "versions": {
+    "kicad-happy:kicad": "v3",
+    "kicad-happy:spice": "v3",
+    "kicad-happy:emc": "v3",
+    "ngspice": "46",
+    "kicad": "10.0.3"
+  },
+  "steps": [
+    {
+      "step": "schematic",
+      "ok": true,
+      "exit_code": 0,
+      "seconds": 0.8,
+      "log": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\logs\\schematic.log",
+      "cmd": [
+        "C:\\Users\\luisk\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+        "C:\\Users\\luisk\\tools\\kicad-happy\\skills\\kicad\\scripts\\analyze_schematic.py",
+        "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\mux-v2.kicad_sch",
+        "--output",
+        "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\schematic.json"
+      ]
+    },
+    {
+      "step": "pcb",
+      "ok": true,
+      "exit_code": 0,
+      "seconds": 15.5,
+      "log": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\logs\\pcb.log",
+      "cmd": [
+        "C:\\Users\\luisk\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+        "C:\\Users\\luisk\\tools\\kicad-happy\\skills\\kicad\\scripts\\analyze_pcb.py",
+        "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\mux-v2.kicad_pcb",
+        "--full",
+        "--output",
+        "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\pcb.json"
+      ]
+    },
+    {
+      "step": "spice",
+      "ok": true,
+      "exit_code": 0,
+      "seconds": 652.9,
+      "log": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\logs\\spice.log",
+      "cmd": [
+        "C:\\Users\\luisk\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+        "C:\\Users\\luisk\\tools\\kicad-happy\\skills\\spice\\scripts\\simulate_subcircuits.py",
+        "--schematic",
+        "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\schematic.json",
+        "--output",
+        "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\spice.json",
+        "--workdir",
+        "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\spice_work",
+        "--monte-carlo",
+        "100",
+        "--mc-distribution",
+        "uniform",
+        "--mc-seed",
+        "1"
+      ]
+    },
+    {
+      "step": "thermal",
+      "ok": true,
+      "exit_code": 0,
+      "seconds": 0.7,
+      "log": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\logs\\thermal.log",
+      "cmd": [
+        "C:\\Users\\luisk\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+        "C:\\Users\\luisk\\tools\\kicad-happy\\skills\\kicad\\scripts\\analyze_thermal.py",
+        "--schematic",
+        "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\schematic.json",
+        "--pcb",
+        "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\pcb.json",
+        "--ambient",
+        "40.0",
+        "--output",
+        "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\thermal.json"
+      ]
+    },
+    {
+      "step": "cross",
+      "ok": true,
+      "exit_code": 0,
+      "seconds": 0.7,
+      "log": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\logs\\cross.log",
+      "cmd": [
+        "C:\\Users\\luisk\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+        "C:\\Users\\luisk\\tools\\kicad-happy\\skills\\kicad\\scripts\\cross_analysis.py",
+        "--schematic",
+        "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\schematic.json",
+        "--pcb",
+        "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\pcb.json",
+        "--output",
+        "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\cross.json"
+      ]
+    },
+    {
+      "step": "emc",
+      "ok": true,
+      "exit_code": 0,
+      "seconds": 1.4,
+      "log": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\logs\\emc.log",
+      "cmd": [
+        "C:\\Users\\luisk\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+        "C:\\Users\\luisk\\tools\\kicad-happy\\skills\\emc\\scripts\\analyze_emc.py",
+        "--schematic",
+        "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\schematic.json",
+        "--pcb",
+        "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\pcb.json",
+        "--market",
+        "eu",
+        "--standard",
+        "cispr-class-a",
+        "--output",
+        "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\emc.json",
+        "--spice-enhanced"
+      ]
+    },
+    {
+      "step": "geometry",
+      "ok": true,
+      "exit_code": 0,
+      "seconds": 10.5,
+      "log": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\logs\\geometry.log",
+      "cmd": [
+        "C:\\Users\\luisk\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+        "C:\\Users\\luisk\\Documents\\GitHub\\produktqualifikation\\skills\\produktqualifikation-elektronik\\scripts\\geometry_check.py",
+        "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\mux-v2.kicad_pcb",
+        "--output",
+        "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\geometry.json"
+      ]
+    }
+  ],
+  "outputs": {
+    "schematic": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\schematic.json",
+    "pcb": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\pcb.json",
+    "spice": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\spice.json",
+    "thermal": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\thermal.json",
+    "emc": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\emc.json",
+    "cross": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\cross.json",
+    "geometry": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review3\\mux-v2\\analysis\\ce-2026-12-24_014242\\geometry.json"
+  },
+  "ok": true
+}

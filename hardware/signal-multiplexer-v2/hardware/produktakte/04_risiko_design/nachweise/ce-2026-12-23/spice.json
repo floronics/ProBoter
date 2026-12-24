@@ -1,0 +1,4156 @@
+{
+  "analyzer_type": "spice",
+  "schema_version": "1.4.0",
+  "summary": {
+    "total": 63,
+    "total_findings": 1,
+    "pass": 46,
+    "warn": 1,
+    "fail": 0,
+    "skip": 0,
+    "info": 16,
+    "by_severity": {
+      "error": 0,
+      "warning": 1,
+      "info": 62
+    }
+  },
+  "findings": [
+    {
+      "detector": "simulate_subcircuits",
+      "rule_id": "SP-WARN",
+      "severity": "warning",
+      "confidence": "deterministic",
+      "evidence_source": "heuristic_rule",
+      "category": "simulation",
+      "summary": "decoupling C1215 \u2014 SPICE measured values need review",
+      "description": "SPICE simulation of decoupling (C1215) measured values need review. Expected: \u2014. Simulated: z_min_ohms=1.308, z_at_1MHz_ohms=159.151, z_at_100kHz_ohms=1591.55. Delta: no numeric delta.",
+      "components": [
+        "C1215"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Review the expected vs simulated values; confirm component values match the datasheet reference design, and that parasitics are modelled where they affect the result.",
+      "report_context": {
+        "section": "SPICE Simulation",
+        "impact": "Simulation results warrant review",
+        "standard_ref": ""
+      },
+      "expected": {},
+      "simulated": {
+        "z_min_ohms": 1.308,
+        "z_at_1MHz_ohms": 159.151,
+        "z_at_100kHz_ohms": 1591.55
+      },
+      "delta": {}
+    }
+  ],
+  "simulation_results": [
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R1014",
+        "C1008"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 15915.49,
+        "type": "low-pass"
+      },
+      "simulated": {
+        "cutoff_hz": 15877.7,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R1014_C1008.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R1014_C1008.log",
+      "elapsed_s": 0.202,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R1014",
+            "type": "resistor",
+            "nominal": 1000.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C1008",
+            "type": "capacitor",
+            "nominal": 1e-08,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 15877.7,
+            "mean": 15997.212,
+            "std": 1046.094389,
+            "min": 13982.9,
+            "max": 18477.8,
+            "p3sigma_lo": 12858.928833,
+            "p3sigma_hi": 19135.495167,
+            "spread_pct": 28.3
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C1008",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 75.5,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R1014",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 24.5,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R1014/C1008"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R1015",
+        "C1009"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 15915.49,
+        "type": "low-pass"
+      },
+      "simulated": {
+        "cutoff_hz": 15877.7,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R1015_C1009.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R1015_C1009.log",
+      "elapsed_s": 0.148,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R1015",
+            "type": "resistor",
+            "nominal": 1000.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C1009",
+            "type": "capacitor",
+            "nominal": 1e-08,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 15877.7,
+            "mean": 16044.007,
+            "std": 1070.530871,
+            "min": 13941.9,
+            "max": 18449.6,
+            "p3sigma_lo": 12832.414388,
+            "p3sigma_hi": 19255.599612,
+            "spread_pct": 28.4
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C1009",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 75.9,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R1015",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 24.1,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R1015/C1009"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R1016",
+        "C1010"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 15.92,
+        "type": "low-pass"
+      },
+      "simulated": {
+        "cutoff_hz": 15.8777,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R1016_C1010.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R1016_C1010.log",
+      "elapsed_s": 0.151,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R1016",
+            "type": "resistor",
+            "nominal": 10000.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C1010",
+            "type": "capacitor",
+            "nominal": 1e-06,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 15.8777,
+            "mean": 15.732255,
+            "std": 0.976488,
+            "min": 14.0705,
+            "max": 18.1881,
+            "p3sigma_lo": 12.802791,
+            "p3sigma_hi": 18.661719,
+            "spread_pct": 25.9
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C1010",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 79.5,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R1016",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 20.5,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R1016/C1010"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R1017",
+        "C1011"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 15.92,
+        "type": "low-pass"
+      },
+      "simulated": {
+        "cutoff_hz": 15.8777,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R1017_C1011.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R1017_C1011.log",
+      "elapsed_s": 0.162,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R1017",
+            "type": "resistor",
+            "nominal": 10000.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C1011",
+            "type": "capacitor",
+            "nominal": 1e-06,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 15.8777,
+            "mean": 15.887259,
+            "std": 1.086192,
+            "min": 13.9151,
+            "max": 18.2825,
+            "p3sigma_lo": 12.628682,
+            "p3sigma_hi": 19.145836,
+            "spread_pct": 27.5
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C1011",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 84.0,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R1017",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 16.0,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R1017/C1011"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R107",
+        "C102"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 15915.49,
+        "type": "low-pass"
+      },
+      "simulated": {
+        "cutoff_hz": 15877.7,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R107_C102.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R107_C102.log",
+      "elapsed_s": 0.151,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R107",
+            "type": "resistor",
+            "nominal": 1000.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C102",
+            "type": "capacitor",
+            "nominal": 1e-08,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 15877.7,
+            "mean": 15767.676,
+            "std": 1023.556325,
+            "min": 13915.1,
+            "max": 18125.2,
+            "p3sigma_lo": 12697.007025,
+            "p3sigma_hi": 18838.344975,
+            "spread_pct": 26.5
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C102",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 76.6,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R107",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 23.4,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R107/C102"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R108",
+        "C103"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 159.15,
+        "type": "low-pass"
+      },
+      "simulated": {
+        "cutoff_hz": 158.778,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R108_C103.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R108_C103.log",
+      "elapsed_s": 0.138,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R108",
+            "type": "resistor",
+            "nominal": 10000.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C103",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 158.778,
+            "mean": 159.81299,
+            "std": 10.243876,
+            "min": 142.02,
+            "max": 184.805,
+            "p3sigma_lo": 129.081363,
+            "p3sigma_hi": 190.544617,
+            "spread_pct": 26.9
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C103",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 73.8,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R108",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 26.2,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R108/C103"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R1207",
+        "C1211"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 723431.56,
+        "type": "low-pass"
+      },
+      "simulated": {
+        "cutoff_hz": 721716.0,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R1207_C1211.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R1207_C1211.log",
+      "elapsed_s": 0.151,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R1207",
+            "type": "resistor",
+            "nominal": 10.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C1211",
+            "type": "capacitor",
+            "nominal": 2.2000000000000002e-08,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 721716.0,
+            "mean": 720978.65,
+            "std": 45546.328751,
+            "min": 639108.0,
+            "max": 829509.0,
+            "p3sigma_lo": 584339.663746,
+            "p3sigma_hi": 857617.636254,
+            "spread_pct": 26.4
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C1211",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 79.8,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R1207",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 20.2,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R1207/C1211"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R1205",
+        "C1212"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 318947.78,
+        "type": "low-pass"
+      },
+      "simulated": {
+        "cutoff_hz": 318191.0,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R1205_C1212.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R1205_C1212.log",
+      "elapsed_s": 0.155,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R1205",
+            "type": "resistor",
+            "nominal": 49.9,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C1212",
+            "type": "capacitor",
+            "nominal": 1e-08,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 318191.0,
+            "mean": 318233.64,
+            "std": 20245.910758,
+            "min": 280143.0,
+            "max": 365549.0,
+            "p3sigma_lo": 257495.907726,
+            "p3sigma_hi": 378971.372274,
+            "spread_pct": 26.8
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C1212",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 84.5,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R1205",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 15.5,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R1205/C1212"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R1206",
+        "C1212"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 318947.78,
+        "type": "low-pass"
+      },
+      "simulated": {
+        "cutoff_hz": 318191.0,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R1206_C1212.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R1206_C1212.log",
+      "elapsed_s": 0.115,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R1206",
+            "type": "resistor",
+            "nominal": 49.9,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C1212",
+            "type": "capacitor",
+            "nominal": 1e-08,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 318191.0,
+            "mean": 322462.68,
+            "std": 21128.899514,
+            "min": 278542.0,
+            "max": 369218.0,
+            "p3sigma_lo": 259075.981457,
+            "p3sigma_hi": 385849.378543,
+            "spread_pct": 28.5
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C1212",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 72.5,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R1206",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 27.5,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R1206/C1212"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R1205",
+        "C1213"
+      ],
+      "filter_type": "RC-network",
+      "expected": {
+        "cutoff_hz": 469040.86,
+        "type": "RC-network"
+      },
+      "simulated": {
+        "cutoff_hz": 467928.0,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R1205_C1213.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R1205_C1213.log",
+      "elapsed_s": 0.181,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R1205",
+            "type": "resistor",
+            "nominal": 49.9,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C1213",
+            "type": "capacitor",
+            "nominal": 6.8000000000000005e-09,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 467928.0,
+            "mean": 470731.82,
+            "std": 30484.462353,
+            "min": 406125.0,
+            "max": 538905.0,
+            "p3sigma_lo": 379278.432941,
+            "p3sigma_hi": 562185.207059,
+            "spread_pct": 28.4
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C1213",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 76.2,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R1205",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 23.8,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R1205/C1213"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R1206",
+        "C1214"
+      ],
+      "filter_type": "RC-network",
+      "expected": {
+        "cutoff_hz": 469040.86,
+        "type": "RC-network"
+      },
+      "simulated": {
+        "cutoff_hz": 467928.0,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R1206_C1214.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R1206_C1214.log",
+      "elapsed_s": 0.118,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R1206",
+            "type": "resistor",
+            "nominal": 49.9,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C1214",
+            "type": "capacitor",
+            "nominal": 6.8000000000000005e-09,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 467928.0,
+            "mean": 474468.84,
+            "std": 30068.127793,
+            "min": 410515.0,
+            "max": 531506.0,
+            "p3sigma_lo": 384264.45662,
+            "p3sigma_hi": 564673.22338,
+            "spread_pct": 25.9
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C1214",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 82.3,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R1206",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 17.7,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R1206/C1214"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R207",
+        "C202"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 15915.49,
+        "type": "low-pass"
+      },
+      "simulated": {
+        "cutoff_hz": 15877.7,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R207_C202.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R207_C202.log",
+      "elapsed_s": 0.115,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R207",
+            "type": "resistor",
+            "nominal": 1000.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C202",
+            "type": "capacitor",
+            "nominal": 1e-08,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 15877.7,
+            "mean": 15826.432,
+            "std": 1026.994711,
+            "min": 14001.5,
+            "max": 18246.2,
+            "p3sigma_lo": 12745.447866,
+            "p3sigma_hi": 18907.416134,
+            "spread_pct": 26.7
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C202",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 78.9,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R207",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 21.1,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R207/C202"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R208",
+        "C203"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 159.15,
+        "type": "low-pass"
+      },
+      "simulated": {
+        "cutoff_hz": 158.778,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R208_C203.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R208_C203.log",
+      "elapsed_s": 0.111,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R208",
+            "type": "resistor",
+            "nominal": 10000.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C203",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 158.778,
+            "mean": 161.57132,
+            "std": 11.100612,
+            "min": 140.291,
+            "max": 181.936,
+            "p3sigma_lo": 128.269484,
+            "p3sigma_hi": 194.873156,
+            "spread_pct": 26.2
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C203",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 80.1,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R208",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 19.9,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R208/C203"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R307",
+        "C302"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 15915.49,
+        "type": "low-pass"
+      },
+      "simulated": {
+        "cutoff_hz": 15877.7,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R307_C302.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R307_C302.log",
+      "elapsed_s": 0.116,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R307",
+            "type": "resistor",
+            "nominal": 1000.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C302",
+            "type": "capacitor",
+            "nominal": 1e-08,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 15877.7,
+            "mean": 15915.946,
+            "std": 973.84034,
+            "min": 14167.7,
+            "max": 18384.3,
+            "p3sigma_lo": 12994.424981,
+            "p3sigma_hi": 18837.467019,
+            "spread_pct": 26.6
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C302",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 87.9,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R307",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 12.1,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R307/C302"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R308",
+        "C303"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 159.15,
+        "type": "low-pass"
+      },
+      "simulated": {
+        "cutoff_hz": 158.778,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R308_C303.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R308_C303.log",
+      "elapsed_s": 0.122,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R308",
+            "type": "resistor",
+            "nominal": 10000.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C303",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 158.778,
+            "mean": 157.92913,
+            "std": 10.686781,
+            "min": 139.761,
+            "max": 182.003,
+            "p3sigma_lo": 125.868788,
+            "p3sigma_hi": 189.989472,
+            "spread_pct": 26.6
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C303",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 75.4,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R308",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 24.6,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R308/C303"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R407",
+        "C402"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 15915.49,
+        "type": "low-pass"
+      },
+      "simulated": {
+        "cutoff_hz": 15877.7,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R407_C402.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R407_C402.log",
+      "elapsed_s": 0.114,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R407",
+            "type": "resistor",
+            "nominal": 1000.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C402",
+            "type": "capacitor",
+            "nominal": 1e-08,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 15877.7,
+            "mean": 16038.259,
+            "std": 1097.769686,
+            "min": 13865.8,
+            "max": 18518.9,
+            "p3sigma_lo": 12744.949942,
+            "p3sigma_hi": 19331.568058,
+            "spread_pct": 29.3
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C402",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 75.6,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R407",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 24.4,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R407/C402"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R408",
+        "C403"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 159.15,
+        "type": "low-pass"
+      },
+      "simulated": {
+        "cutoff_hz": 158.778,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R408_C403.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R408_C403.log",
+      "elapsed_s": 0.114,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R408",
+            "type": "resistor",
+            "nominal": 10000.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C403",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 158.778,
+            "mean": 160.73603,
+            "std": 10.285348,
+            "min": 138.115,
+            "max": 179.806,
+            "p3sigma_lo": 129.879985,
+            "p3sigma_hi": 191.592075,
+            "spread_pct": 26.3
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C403",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 86.8,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R408",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 13.2,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R408/C403"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R501",
+        "C501"
+      ],
+      "filter_type": "RC-network",
+      "expected": {
+        "cutoff_hz": 1591.55,
+        "type": "RC-network"
+      },
+      "simulated": {
+        "cutoff_hz": 1587.77,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R501_C501.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R501_C501.log",
+      "elapsed_s": 0.124,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R501",
+            "type": "resistor",
+            "nominal": 1000.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C501",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 1587.77,
+            "mean": 1599.2387,
+            "std": 109.351482,
+            "min": 1398.15,
+            "max": 1839.57,
+            "p3sigma_lo": 1271.184253,
+            "p3sigma_hi": 1927.293147,
+            "spread_pct": 27.8
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C501",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 82.6,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R501",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 17.4,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R501/C501"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R504",
+        "C502"
+      ],
+      "filter_type": "RC-network",
+      "expected": {
+        "cutoff_hz": 24114385.32,
+        "type": "RC-network"
+      },
+      "simulated": {
+        "cutoff_hz": 24057200.0,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R504_C502.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R504_C502.log",
+      "elapsed_s": 0.109,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R504",
+            "type": "resistor",
+            "nominal": 300.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C502",
+            "type": "capacitor",
+            "nominal": 2.1999999999999998e-11,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 24057200.0,
+            "mean": 24096176.0,
+            "std": 1504531.899694,
+            "min": 21014700.0,
+            "max": 27719000.0,
+            "p3sigma_lo": 19582580.300919,
+            "p3sigma_hi": 28609771.699081,
+            "spread_pct": 27.9
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C502",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 84.4,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R504",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 15.6,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R504/C502"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R504",
+        "C503"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 24.11,
+        "type": "low-pass"
+      },
+      "simulated": {
+        "cutoff_hz": 24.0572,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R504_C503.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R504_C503.log",
+      "elapsed_s": 0.279,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R504",
+            "type": "resistor",
+            "nominal": 300.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C503",
+            "type": "capacitor",
+            "nominal": 2.2e-05,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 24.0572,
+            "mean": 24.280506,
+            "std": 1.520958,
+            "min": 20.9157,
+            "max": 27.9535,
+            "p3sigma_lo": 19.717631,
+            "p3sigma_hi": 28.843381,
+            "spread_pct": 29.3
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C503",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 93.0,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R504",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 7.0,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R504/C503"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R506",
+        "C504"
+      ],
+      "filter_type": "RC-network",
+      "expected": {
+        "cutoff_hz": 24114385.32,
+        "type": "RC-network"
+      },
+      "simulated": {
+        "cutoff_hz": 24057200.0,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R506_C504.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R506_C504.log",
+      "elapsed_s": 0.155,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R506",
+            "type": "resistor",
+            "nominal": 300.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C504",
+            "type": "capacitor",
+            "nominal": 2.1999999999999998e-11,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 24057200.0,
+            "mean": 23978397.0,
+            "std": 1602438.215166,
+            "min": 21050300.0,
+            "max": 27675400.0,
+            "p3sigma_lo": 19171082.354501,
+            "p3sigma_hi": 28785711.645499,
+            "spread_pct": 27.5
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C504",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 81.0,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R506",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 19.0,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R506/C504"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R506",
+        "C505"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 24.11,
+        "type": "low-pass"
+      },
+      "simulated": {
+        "cutoff_hz": 24.0572,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R506_C505.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R506_C505.log",
+      "elapsed_s": 0.162,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R506",
+            "type": "resistor",
+            "nominal": 300.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C505",
+            "type": "capacitor",
+            "nominal": 2.2e-05,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 24.0572,
+            "mean": 24.362234,
+            "std": 1.471786,
+            "min": 21.6268,
+            "max": 27.734,
+            "p3sigma_lo": 19.946876,
+            "p3sigma_hi": 28.777592,
+            "spread_pct": 25.4
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C505",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 89.1,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R506",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 10.9,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R506/C505"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R505",
+        "C506"
+      ],
+      "filter_type": "RC-network",
+      "expected": {
+        "cutoff_hz": 58.95,
+        "type": "RC-network"
+      },
+      "simulated": {
+        "cutoff_hz": 58.8065,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R505_C506.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R505_C506.log",
+      "elapsed_s": 0.176,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R505",
+            "type": "resistor",
+            "nominal": 2700.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C506",
+            "type": "capacitor",
+            "nominal": 1e-06,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 58.8065,
+            "mean": 60.164797,
+            "std": 4.447623,
+            "min": 51.3698,
+            "max": 68.5771,
+            "p3sigma_lo": 46.821928,
+            "p3sigma_hi": 73.507666,
+            "spread_pct": 29.3
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C506",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 63.8,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R505",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 36.2,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R505/C506"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R507",
+        "C506"
+      ],
+      "filter_type": "RC-network",
+      "expected": {
+        "cutoff_hz": 3189.48,
+        "type": "RC-network"
+      },
+      "simulated": {
+        "cutoff_hz": 3181.91,
+        "phase_at_fc_deg": -44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.24
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R507_C506.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R507_C506.log",
+      "elapsed_s": 0.148,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R507",
+            "type": "resistor",
+            "nominal": 49.9,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C506",
+            "type": "capacitor",
+            "nominal": 1e-06,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 3181.91,
+            "mean": 3159.7584,
+            "std": 196.7119,
+            "min": 2790.56,
+            "max": 3645.37,
+            "p3sigma_lo": 2569.6227,
+            "p3sigma_hi": 3749.8941,
+            "spread_pct": 26.9
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C506",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 87.1,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R507",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 12.9,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R507/C506"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R508",
+        "C506"
+      ],
+      "filter_type": "high-pass",
+      "expected": {
+        "cutoff_hz": 1.59,
+        "type": "high-pass"
+      },
+      "simulated": {
+        "cutoff_hz": 1.59549,
+        "phase_at_fc_deg": 44.93
+      },
+      "delta": {
+        "fc_error_pct": 0.25
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R508_C506.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\rc-filter_R508_C506.log",
+      "elapsed_s": 0.143,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R508",
+            "type": "resistor",
+            "nominal": 100000.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "C506",
+            "type": "capacitor",
+            "nominal": 1e-06,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "cutoff_hz": {
+            "nominal": 1.59549,
+            "mean": 1.590862,
+            "std": 0.10284,
+            "min": 1.39686,
+            "max": 1.8587,
+            "p3sigma_lo": 1.282343,
+            "p3sigma_hi": 1.899381,
+            "spread_pct": 28.9
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C506",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 71.9,
+            "metric": "cutoff_hz"
+          },
+          {
+            "ref": "R508",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 28.1,
+            "metric": "cutoff_hz"
+          }
+        ]
+      },
+      "reference": "R508/C506"
+    },
+    {
+      "subcircuit_type": "voltage_divider",
+      "components": [
+        "R1010",
+        "R1011"
+      ],
+      "expected": {
+        "ratio": 0.642857,
+        "vout_V": 2.1214280999999997
+      },
+      "simulated": {
+        "vout_V": 2.12143
+      },
+      "delta": {
+        "vout_error_pct": 0.0
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\voltage-divider_R1010_R1011.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\voltage-divider_R1010_R1011.log",
+      "elapsed_s": 0.166,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R1010",
+            "type": "resistor",
+            "nominal": 10000.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "R1011",
+            "type": "resistor",
+            "nominal": 18000.0,
+            "tolerance_pct": 5.0
+          }
+        ],
+        "statistics": {
+          "vout_V": {
+            "nominal": 2.12143,
+            "mean": 2.119988,
+            "std": 0.029549,
+            "min": 2.06445,
+            "max": 2.19121,
+            "p3sigma_lo": 2.031342,
+            "p3sigma_hi": 2.208634,
+            "spread_pct": 6.0
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "R1011",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 50.1,
+            "metric": "vout_V"
+          },
+          {
+            "ref": "R1010",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 49.9,
+            "metric": "vout_V"
+          }
+        ]
+      },
+      "reference": "R1010/R1011"
+    },
+    {
+      "subcircuit_type": "voltage_divider",
+      "components": [
+        "R1012",
+        "R1013"
+      ],
+      "expected": {
+        "ratio": 0.019608,
+        "vout_V": 0.09804
+      },
+      "simulated": {
+        "vout_V": 0.0980392
+      },
+      "delta": {
+        "vout_error_pct": 0.001
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\voltage-divider_R1012_R1013.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\voltage-divider_R1012_R1013.log",
+      "elapsed_s": 0.159,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R1012",
+            "type": "resistor",
+            "nominal": 10000.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "R1013",
+            "type": "resistor",
+            "nominal": 200.0,
+            "tolerance_pct": 5.0
+          }
+        ],
+        "statistics": {
+          "vout_V": {
+            "nominal": 0.0980392,
+            "mean": 0.09784,
+            "std": 0.004055,
+            "min": 0.089219,
+            "max": 0.106453,
+            "p3sigma_lo": 0.085675,
+            "p3sigma_hi": 0.110006,
+            "spread_pct": 17.6
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "R1012",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 52.4,
+            "metric": "vout_V"
+          },
+          {
+            "ref": "R1013",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 47.6,
+            "metric": "vout_V"
+          }
+        ]
+      },
+      "reference": "R1012/R1013"
+    },
+    {
+      "subcircuit_type": "voltage_divider",
+      "components": [
+        "R502",
+        "R510"
+      ],
+      "expected": {
+        "ratio": 0.090909,
+        "vout_V": 0.2999997
+      },
+      "simulated": {
+        "vout_V": 0.3
+      },
+      "delta": {
+        "vout_error_pct": 0.0
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\voltage-divider_R502_R510.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\voltage-divider_R502_R510.log",
+      "elapsed_s": 0.156,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R502",
+            "type": "resistor",
+            "nominal": 100000.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "R510",
+            "type": "resistor",
+            "nominal": 10000.0,
+            "tolerance_pct": 5.0
+          }
+        ],
+        "statistics": {
+          "vout_V": {
+            "nominal": 0.3,
+            "mean": 0.301036,
+            "std": 0.010805,
+            "min": 0.274971,
+            "max": 0.324118,
+            "p3sigma_lo": 0.268621,
+            "p3sigma_hi": 0.33345,
+            "spread_pct": 16.4
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "R502",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 56.6,
+            "metric": "vout_V"
+          },
+          {
+            "ref": "R510",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 43.4,
+            "metric": "vout_V"
+          }
+        ]
+      },
+      "reference": "R502/R510"
+    },
+    {
+      "subcircuit_type": "voltage_divider",
+      "components": [
+        "R509",
+        "R510"
+      ],
+      "expected": {
+        "ratio": 0.5,
+        "vout_V": 2.5
+      },
+      "simulated": {
+        "vout_V": 2.5
+      },
+      "delta": {
+        "vout_error_pct": 0.0
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\voltage-divider_R509_R510.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\voltage-divider_R509_R510.log",
+      "elapsed_s": 0.152,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R509",
+            "type": "resistor",
+            "nominal": 10000.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "R510",
+            "type": "resistor",
+            "nominal": 10000.0,
+            "tolerance_pct": 5.0
+          }
+        ],
+        "statistics": {
+          "vout_V": {
+            "nominal": 2.5,
+            "mean": 2.498129,
+            "std": 0.048904,
+            "min": 2.39215,
+            "max": 2.60765,
+            "p3sigma_lo": 2.351416,
+            "p3sigma_hi": 2.644842,
+            "spread_pct": 8.6
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "R510",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 52.5,
+            "metric": "vout_V"
+          },
+          {
+            "ref": "R509",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 47.5,
+            "metric": "vout_V"
+          }
+        ]
+      },
+      "reference": "R509/R510"
+    },
+    {
+      "subcircuit_type": "voltage_divider",
+      "components": [
+        "R511",
+        "R512"
+      ],
+      "expected": {
+        "ratio": 0.076923,
+        "vout_V": 0.2538459
+      },
+      "simulated": {
+        "vout_V": 0.253846
+      },
+      "delta": {
+        "vout_error_pct": 0.0
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\voltage-divider_R511_R512.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\voltage-divider_R511_R512.log",
+      "elapsed_s": 0.155,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R511",
+            "type": "resistor",
+            "nominal": 12000.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "R512",
+            "type": "resistor",
+            "nominal": 1000.0,
+            "tolerance_pct": 5.0
+          }
+        ],
+        "statistics": {
+          "vout_V": {
+            "nominal": 0.253846,
+            "mean": 0.254538,
+            "std": 0.010382,
+            "min": 0.232374,
+            "max": 0.27279,
+            "p3sigma_lo": 0.223391,
+            "p3sigma_hi": 0.285685,
+            "spread_pct": 15.9
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "R512",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 55.0,
+            "metric": "vout_V"
+          },
+          {
+            "ref": "R511",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 45.0,
+            "metric": "vout_V"
+          }
+        ]
+      },
+      "reference": "R511/R512"
+    },
+    {
+      "subcircuit_type": "voltage_divider",
+      "components": [
+        "R601",
+        "R602"
+      ],
+      "expected": {
+        "ratio": 0.5,
+        "vout_V": 1.65
+      },
+      "simulated": {
+        "vout_V": 1.65
+      },
+      "delta": {
+        "vout_error_pct": 0.0
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\voltage-divider_R601_R602.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\voltage-divider_R601_R602.log",
+      "elapsed_s": 0.149,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R601",
+            "type": "resistor",
+            "nominal": 2400.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "R602",
+            "type": "resistor",
+            "nominal": 2400.0,
+            "tolerance_pct": 5.0
+          }
+        ],
+        "statistics": {
+          "vout_V": {
+            "nominal": 1.65,
+            "mean": 1.650456,
+            "std": 0.033037,
+            "min": 1.56927,
+            "max": 1.72651,
+            "p3sigma_lo": 1.551346,
+            "p3sigma_hi": 1.749565,
+            "spread_pct": 9.5
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "R602",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 50.9,
+            "metric": "vout_V"
+          },
+          {
+            "ref": "R601",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 49.1,
+            "metric": "vout_V"
+          }
+        ]
+      },
+      "reference": "R601/R602"
+    },
+    {
+      "subcircuit_type": "voltage_divider",
+      "components": [
+        "R701",
+        "R702"
+      ],
+      "expected": {
+        "ratio": 0.5,
+        "vout_V": 1.65
+      },
+      "simulated": {
+        "vout_V": 1.65
+      },
+      "delta": {
+        "vout_error_pct": 0.0
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\voltage-divider_R701_R702.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\voltage-divider_R701_R702.log",
+      "elapsed_s": 0.139,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R701",
+            "type": "resistor",
+            "nominal": 2400.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "R702",
+            "type": "resistor",
+            "nominal": 2400.0,
+            "tolerance_pct": 5.0
+          }
+        ],
+        "statistics": {
+          "vout_V": {
+            "nominal": 1.65,
+            "mean": 1.651659,
+            "std": 0.033561,
+            "min": 1.57458,
+            "max": 1.72408,
+            "p3sigma_lo": 1.550977,
+            "p3sigma_hi": 1.752342,
+            "spread_pct": 9.1
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "R702",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 52.0,
+            "metric": "vout_V"
+          },
+          {
+            "ref": "R701",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 48.0,
+            "metric": "vout_V"
+          }
+        ]
+      },
+      "reference": "R701/R702"
+    },
+    {
+      "subcircuit_type": "voltage_divider",
+      "components": [
+        "R902",
+        "R903"
+      ],
+      "expected": {
+        "ratio": 0.5875,
+        "vout_V": 1.93875
+      },
+      "simulated": {
+        "vout_V": 1.93875
+      },
+      "delta": {
+        "vout_error_pct": 0.0
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\voltage-divider_R902_R903.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\voltage-divider_R902_R903.log",
+      "elapsed_s": 0.122,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R902",
+            "type": "resistor",
+            "nominal": 3300.0,
+            "tolerance_pct": 5.0
+          },
+          {
+            "ref": "R903",
+            "type": "resistor",
+            "nominal": 4700.0,
+            "tolerance_pct": 5.0
+          }
+        ],
+        "statistics": {
+          "vout_V": {
+            "nominal": 1.93875,
+            "mean": 1.937259,
+            "std": 0.032059,
+            "min": 1.86934,
+            "max": 2.01438,
+            "p3sigma_lo": 1.841083,
+            "p3sigma_hi": 2.033436,
+            "spread_pct": 7.5
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "R903",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 55.1,
+            "metric": "vout_V"
+          },
+          {
+            "ref": "R902",
+            "tolerance_pct": 5.0,
+            "contribution_pct": 44.9,
+            "metric": "vout_V"
+          }
+        ]
+      },
+      "reference": "R902/R903"
+    },
+    {
+      "subcircuit_type": "crystal_circuit",
+      "components": [
+        "Y1201"
+      ],
+      "expected": {
+        "frequency_hz": 25000000.0,
+        "load_capacitance_pF": 12.0
+      },
+      "simulated": {
+        "f_series_hz": 25002600.0,
+        "f_error_pct": 0.01,
+        "f_load_hz": 25020500.0,
+        "pulling_ppm": 715.9,
+        "motional_resistance_ohm": 30.0
+      },
+      "delta": {},
+      "model_note": "generic crystal equivalent circuit \u2014 actual Rm may differ",
+      "status": "info",
+      "note": "Series resonance measured; load resonance 25020500 Hz (+715.9 ppm) with load caps C1201, C1202",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\crystal-circuit_Y1201.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\crystal-circuit_Y1201.log",
+      "elapsed_s": 0.345,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "C1201",
+            "type": "capacitor",
+            "nominal": 1.8e-11,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C1202",
+            "type": "capacitor",
+            "nominal": 1.8e-11,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "pulling_ppm": {
+            "nominal": 715.9,
+            "mean": 717.98,
+            "std": 19.967489,
+            "min": 675.9,
+            "max": 763.9,
+            "p3sigma_lo": 658.077534,
+            "p3sigma_hi": 777.882466,
+            "spread_pct": 12.3
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C1201",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 50.0,
+            "metric": "pulling_ppm"
+          },
+          {
+            "ref": "C1202",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 50.0,
+            "metric": "pulling_ppm"
+          }
+        ]
+      },
+      "reference": "Y1201"
+    },
+    {
+      "subcircuit_type": "transistor_circuit",
+      "components": [
+        "Q101"
+      ],
+      "transistor_type": "mosfet",
+      "value": "BSP149",
+      "expected": {},
+      "simulated": {
+        "vth_V": 1.542,
+        "i_on_mA": 3.3
+      },
+      "delta": {},
+      "model_note": "generic NMOS model \u2014 real threshold depends on part",
+      "status": "info",
+      "note": "FET turns on in the generic model; not compared against the part",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q101.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q101.log",
+      "elapsed_s": 0.169,
+      "reference": "Q101"
+    },
+    {
+      "subcircuit_type": "transistor_circuit",
+      "components": [
+        "Q102"
+      ],
+      "transistor_type": "mosfet",
+      "value": "BSP149",
+      "expected": {},
+      "simulated": {
+        "vth_V": 1.542,
+        "i_on_mA": 3.3
+      },
+      "delta": {},
+      "model_note": "generic NMOS model \u2014 real threshold depends on part",
+      "status": "info",
+      "note": "FET turns on in the generic model; not compared against the part",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q102.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q102.log",
+      "elapsed_s": 0.164,
+      "reference": "Q102"
+    },
+    {
+      "subcircuit_type": "transistor_circuit",
+      "components": [
+        "Q201"
+      ],
+      "transistor_type": "mosfet",
+      "value": "BSP149",
+      "expected": {},
+      "simulated": {
+        "vth_V": 1.542,
+        "i_on_mA": 3.3
+      },
+      "delta": {},
+      "model_note": "generic NMOS model \u2014 real threshold depends on part",
+      "status": "info",
+      "note": "FET turns on in the generic model; not compared against the part",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q201.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q201.log",
+      "elapsed_s": 0.178,
+      "reference": "Q201"
+    },
+    {
+      "subcircuit_type": "transistor_circuit",
+      "components": [
+        "Q202"
+      ],
+      "transistor_type": "mosfet",
+      "value": "BSP149",
+      "expected": {},
+      "simulated": {
+        "vth_V": 1.542,
+        "i_on_mA": 3.3
+      },
+      "delta": {},
+      "model_note": "generic NMOS model \u2014 real threshold depends on part",
+      "status": "info",
+      "note": "FET turns on in the generic model; not compared against the part",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q202.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q202.log",
+      "elapsed_s": 0.161,
+      "reference": "Q202"
+    },
+    {
+      "subcircuit_type": "transistor_circuit",
+      "components": [
+        "Q301"
+      ],
+      "transistor_type": "mosfet",
+      "value": "BSP149",
+      "expected": {},
+      "simulated": {
+        "vth_V": 1.542,
+        "i_on_mA": 3.3
+      },
+      "delta": {},
+      "model_note": "generic NMOS model \u2014 real threshold depends on part",
+      "status": "info",
+      "note": "FET turns on in the generic model; not compared against the part",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q301.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q301.log",
+      "elapsed_s": 0.162,
+      "reference": "Q301"
+    },
+    {
+      "subcircuit_type": "transistor_circuit",
+      "components": [
+        "Q302"
+      ],
+      "transistor_type": "mosfet",
+      "value": "BSP149",
+      "expected": {},
+      "simulated": {
+        "vth_V": 1.542,
+        "i_on_mA": 3.3
+      },
+      "delta": {},
+      "model_note": "generic NMOS model \u2014 real threshold depends on part",
+      "status": "info",
+      "note": "FET turns on in the generic model; not compared against the part",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q302.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q302.log",
+      "elapsed_s": 0.167,
+      "reference": "Q302"
+    },
+    {
+      "subcircuit_type": "transistor_circuit",
+      "components": [
+        "Q401"
+      ],
+      "transistor_type": "mosfet",
+      "value": "BSP149",
+      "expected": {},
+      "simulated": {
+        "vth_V": 1.542,
+        "i_on_mA": 3.3
+      },
+      "delta": {},
+      "model_note": "generic NMOS model \u2014 real threshold depends on part",
+      "status": "info",
+      "note": "FET turns on in the generic model; not compared against the part",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q401.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q401.log",
+      "elapsed_s": 0.169,
+      "reference": "Q401"
+    },
+    {
+      "subcircuit_type": "transistor_circuit",
+      "components": [
+        "Q402"
+      ],
+      "transistor_type": "mosfet",
+      "value": "BSP149",
+      "expected": {},
+      "simulated": {
+        "vth_V": 1.542,
+        "i_on_mA": 3.3
+      },
+      "delta": {},
+      "model_note": "generic NMOS model \u2014 real threshold depends on part",
+      "status": "info",
+      "note": "FET turns on in the generic model; not compared against the part",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q402.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q402.log",
+      "elapsed_s": 0.176,
+      "reference": "Q402"
+    },
+    {
+      "subcircuit_type": "transistor_circuit",
+      "components": [
+        "Q601"
+      ],
+      "transistor_type": "mosfet",
+      "value": "IRFS7537",
+      "expected": {},
+      "simulated": {
+        "vth_V": 1.542,
+        "i_on_mA": 3.3
+      },
+      "delta": {},
+      "model_note": "generic NMOS model \u2014 real threshold depends on part",
+      "status": "info",
+      "note": "FET turns on in the generic model; not compared against the part",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q601.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q601.log",
+      "elapsed_s": 0.16,
+      "reference": "Q601"
+    },
+    {
+      "subcircuit_type": "transistor_circuit",
+      "components": [
+        "Q602"
+      ],
+      "transistor_type": "mosfet",
+      "value": "AO3400A",
+      "expected": {},
+      "simulated": {
+        "vth_V": 1.542,
+        "i_on_mA": 3.3
+      },
+      "delta": {},
+      "model_note": "generic NMOS model \u2014 real threshold depends on part",
+      "status": "info",
+      "note": "FET turns on in the generic model; not compared against the part",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q602.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q602.log",
+      "elapsed_s": 0.162,
+      "reference": "Q602"
+    },
+    {
+      "subcircuit_type": "transistor_circuit",
+      "components": [
+        "Q603"
+      ],
+      "transistor_type": "bjt",
+      "value": "MMBT3906",
+      "expected": {},
+      "simulated": {
+        "vbe_on_V": 0.654,
+        "ic_on_mA": 3.28
+      },
+      "delta": {},
+      "model_note": "generic NPN model \u2014 real threshold depends on part",
+      "status": "info",
+      "note": "BJT turns on in the generic model; not compared against the part",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q603.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q603.log",
+      "elapsed_s": 0.169,
+      "reference": "Q603"
+    },
+    {
+      "subcircuit_type": "transistor_circuit",
+      "components": [
+        "Q701"
+      ],
+      "transistor_type": "mosfet",
+      "value": "IRFS7537",
+      "expected": {},
+      "simulated": {
+        "vth_V": 1.542,
+        "i_on_mA": 3.3
+      },
+      "delta": {},
+      "model_note": "generic NMOS model \u2014 real threshold depends on part",
+      "status": "info",
+      "note": "FET turns on in the generic model; not compared against the part",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q701.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q701.log",
+      "elapsed_s": 0.153,
+      "reference": "Q701"
+    },
+    {
+      "subcircuit_type": "transistor_circuit",
+      "components": [
+        "Q702"
+      ],
+      "transistor_type": "mosfet",
+      "value": "AO3400A",
+      "expected": {},
+      "simulated": {
+        "vth_V": 1.542,
+        "i_on_mA": 3.3
+      },
+      "delta": {},
+      "model_note": "generic NMOS model \u2014 real threshold depends on part",
+      "status": "info",
+      "note": "FET turns on in the generic model; not compared against the part",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q702.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q702.log",
+      "elapsed_s": 0.148,
+      "reference": "Q702"
+    },
+    {
+      "subcircuit_type": "transistor_circuit",
+      "components": [
+        "Q703"
+      ],
+      "transistor_type": "bjt",
+      "value": "MMBT3906",
+      "expected": {},
+      "simulated": {
+        "vbe_on_V": 0.654,
+        "ic_on_mA": 3.28
+      },
+      "delta": {},
+      "model_note": "generic NPN model \u2014 real threshold depends on part",
+      "status": "info",
+      "note": "BJT turns on in the generic model; not compared against the part",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q703.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\transistor-circuit_Q703.log",
+      "elapsed_s": 0.155,
+      "reference": "Q703"
+    },
+    {
+      "subcircuit_type": "current_sense",
+      "components": [
+        "R603"
+      ],
+      "sense_resistor_ohms": 0.01,
+      "expected": {
+        "max_current_50mV_A": 5.0,
+        "max_current_100mV_A": 10.0
+      },
+      "simulated": {
+        "i_at_50mV_A": 5.0,
+        "i_at_100mV_A": 10.0
+      },
+      "delta": {
+        "error_50mV_pct": 0.0,
+        "error_100mV_pct": 0.0
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\current-sense_R603.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\current-sense_R603.log",
+      "elapsed_s": 0.152,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R603",
+            "type": "resistor",
+            "nominal": 0.01,
+            "tolerance_pct": 1.0
+          }
+        ],
+        "statistics": {
+          "i_at_100mV_A": {
+            "nominal": 10.0,
+            "mean": 10.004209,
+            "std": 0.053247,
+            "min": 9.9001,
+            "max": 10.0998,
+            "p3sigma_lo": 9.844469,
+            "p3sigma_hi": 10.163949,
+            "spread_pct": 2.0
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "R603",
+            "tolerance_pct": 1.0,
+            "contribution_pct": 100.0,
+            "metric": "i_at_100mV_A"
+          }
+        ]
+      },
+      "reference": "R603"
+    },
+    {
+      "subcircuit_type": "current_sense",
+      "components": [
+        "R703"
+      ],
+      "sense_resistor_ohms": 0.01,
+      "expected": {
+        "max_current_50mV_A": 5.0,
+        "max_current_100mV_A": 10.0
+      },
+      "simulated": {
+        "i_at_50mV_A": 5.0,
+        "i_at_100mV_A": 10.0
+      },
+      "delta": {
+        "error_50mV_pct": 0.0,
+        "error_100mV_pct": 0.0
+      },
+      "status": "pass",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\current-sense_R703.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\current-sense_R703.log",
+      "elapsed_s": 0.146,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "R703",
+            "type": "resistor",
+            "nominal": 0.01,
+            "tolerance_pct": 1.0
+          }
+        ],
+        "statistics": {
+          "i_at_100mV_A": {
+            "nominal": 10.0,
+            "mean": 9.989171,
+            "std": 0.060245,
+            "min": 9.9005,
+            "max": 10.0978,
+            "p3sigma_lo": 9.808436,
+            "p3sigma_hi": 10.169906,
+            "spread_pct": 2.0
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "R703",
+            "tolerance_pct": 1.0,
+            "contribution_pct": 100.0,
+            "metric": "i_at_100mV_A"
+          }
+        ]
+      },
+      "reference": "R703"
+    },
+    {
+      "subcircuit_type": "protection_device",
+      "components": [
+        "D902"
+      ],
+      "device_type": "diode",
+      "expected": {
+        "rail_voltage_V": 3.3
+      },
+      "simulated": {},
+      "delta": {},
+      "model_note": "generic diode model \u2014 real TVS has specific clamping characteristics",
+      "status": "pass",
+      "note": "Protection diode present \u2014 clamping voltage requires manufacturer model for accurate measurement",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\protection-device_idx2.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\protection-device_idx2.log",
+      "elapsed_s": 0.223,
+      "reference": "D902"
+    },
+    {
+      "subcircuit_type": "protection_device",
+      "components": [
+        "D903"
+      ],
+      "device_type": "diode",
+      "expected": {
+        "rail_voltage_V": 5.0
+      },
+      "simulated": {},
+      "delta": {},
+      "model_note": "generic diode model \u2014 real TVS has specific clamping characteristics",
+      "status": "pass",
+      "note": "Protection diode present \u2014 clamping voltage requires manufacturer model for accurate measurement",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\protection-device_idx3.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\protection-device_idx3.log",
+      "elapsed_s": 0.185,
+      "reference": "D903"
+    },
+    {
+      "subcircuit_type": "decoupling",
+      "components": [
+        "C1001"
+      ],
+      "rail": "VSYS",
+      "cap_count": 1,
+      "expected": {},
+      "simulated": {
+        "z_min_ohms": 0.0107,
+        "z_at_1MHz_ohms": 0.0108,
+        "z_at_100kHz_ohms": 0.0726
+      },
+      "delta": {},
+      "model_note": "generic ESR + parasitic L from self-resonant frequency",
+      "status": "pass",
+      "note": "Z=0.011\u03a9 at 1MHz",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\decoupling_C1001.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\decoupling_C1001.log",
+      "elapsed_s": 0.237,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "C1001",
+            "type": "capacitor",
+            "nominal": 2.2e-05,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "z_min_ohms": {
+            "nominal": 0.0107,
+            "mean": 0.0107,
+            "std": 0.0,
+            "min": 0.0107,
+            "max": 0.0107,
+            "p3sigma_lo": 0.0107,
+            "p3sigma_hi": 0.0107,
+            "spread_pct": 0.0
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C1001",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 0.0,
+            "metric": "z_min_ohms"
+          }
+        ]
+      },
+      "reference": "C1001"
+    },
+    {
+      "subcircuit_type": "decoupling",
+      "components": [
+        "C1217",
+        "C1216",
+        "C512",
+        "C1012",
+        "C1006"
+      ],
+      "rail": "+3V3",
+      "cap_count": 10,
+      "expected": {},
+      "simulated": {
+        "z_min_ohms": 0.026,
+        "z_at_1MHz_ohms": 0.0303,
+        "z_at_100kHz_ohms": 0.1484
+      },
+      "delta": {},
+      "model_note": "generic ESR + parasitic L from self-resonant frequency",
+      "status": "pass",
+      "note": "Z=0.030\u03a9 at 1MHz",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\decoupling_C1217_C1216_C512_C1012_C1006.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\decoupling_C1217_C1216_C512_C1012_C1006.log",
+      "elapsed_s": 0.205,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "C1217",
+            "type": "capacitor",
+            "nominal": 9.999999999999999e-06,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C1216",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C512",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C1012",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C1006",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C1002",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C101",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C401",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C301",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C201",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "z_min_ohms": {
+            "nominal": 0.026,
+            "mean": 0.026002,
+            "std": 0.0002,
+            "min": 0.0256,
+            "max": 0.0265,
+            "p3sigma_lo": 0.025402,
+            "p3sigma_hi": 0.026602,
+            "spread_pct": 3.5
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C1217",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 20.9,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C512",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 19.4,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C401",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 12.1,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C201",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 9.0,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C101",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 8.9,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C1006",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 7.2,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C1012",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 6.5,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C1216",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 5.6,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C1002",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 5.4,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C301",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 5.0,
+            "metric": "z_min_ohms"
+          }
+        ]
+      },
+      "reference": "C1217/C1216/C512/C1012/C1006"
+    },
+    {
+      "subcircuit_type": "decoupling",
+      "components": [
+        "C906",
+        "C908",
+        "C907",
+        "C513",
+        "C1105"
+      ],
+      "rail": "+5V",
+      "cap_count": 15,
+      "expected": {},
+      "simulated": {
+        "z_min_ohms": 0.0051,
+        "z_at_1MHz_ohms": 0.0051,
+        "z_at_100kHz_ohms": 0.032
+      },
+      "delta": {},
+      "model_note": "generic ESR + parasitic L from self-resonant frequency",
+      "status": "pass",
+      "note": "Z=0.005\u03a9 at 1MHz",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\decoupling_C906_C908_C907_C513_C1105.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\decoupling_C906_C908_C907_C513_C1105.log",
+      "elapsed_s": 0.207,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "C906",
+            "type": "capacitor",
+            "nominal": 0.00047,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C908",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C907",
+            "type": "capacitor",
+            "nominal": 2.2e-05,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C513",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C1105",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C1103",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C1106",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C1107",
+            "type": "capacitor",
+            "nominal": 2.2e-05,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C1104",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C1101",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C1102",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C703",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C1003",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C1005",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C603",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "z_min_ohms": {
+            "nominal": 0.0051,
+            "mean": 0.0051,
+            "std": 0.0,
+            "min": 0.0051,
+            "max": 0.0051,
+            "p3sigma_lo": 0.0051,
+            "p3sigma_hi": 0.0051,
+            "spread_pct": 0.0
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C906",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 0.0,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C908",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 0.0,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C907",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 0.0,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C513",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 0.0,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C1105",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 0.0,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C1103",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 0.0,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C1106",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 0.0,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C1107",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 0.0,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C1104",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 0.0,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C1101",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 0.0,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C1102",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 0.0,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C703",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 0.0,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C1003",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 0.0,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C1005",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 0.0,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C603",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 0.0,
+            "metric": "z_min_ohms"
+          }
+        ]
+      },
+      "reference": "C906/C908/C907/C513/C1105"
+    },
+    {
+      "subcircuit_type": "decoupling",
+      "components": [
+        "C514",
+        "C515",
+        "C1004"
+      ],
+      "rail": "+3V3A",
+      "cap_count": 3,
+      "expected": {},
+      "simulated": {
+        "z_min_ohms": 0.0307,
+        "f_at_zmin_hz": 2017290.0,
+        "z_at_1MHz_ohms": 0.0329,
+        "z_at_100kHz_ohms": 0.1587
+      },
+      "delta": {},
+      "model_note": "generic ESR + parasitic L from self-resonant frequency",
+      "status": "pass",
+      "note": "Z=0.033\u03a9 at 1MHz",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\decoupling_C514_C515_C1004.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\decoupling_C514_C515_C1004.log",
+      "elapsed_s": 0.17,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "C514",
+            "type": "capacitor",
+            "nominal": 9.999999999999999e-06,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C515",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C1004",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "z_min_ohms": {
+            "nominal": 0.0307,
+            "mean": 0.030747,
+            "std": 8.6e-05,
+            "min": 0.0305,
+            "max": 0.0309,
+            "p3sigma_lo": 0.03049,
+            "p3sigma_hi": 0.031004,
+            "spread_pct": 1.3
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C515",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 41.2,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C1004",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 31.9,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C514",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 26.9,
+            "metric": "z_min_ohms"
+          }
+        ]
+      },
+      "reference": "C514/C515/C1004"
+    },
+    {
+      "subcircuit_type": "decoupling",
+      "components": [
+        "C1207",
+        "C1208",
+        "C1210",
+        "C1206",
+        "C1205"
+      ],
+      "rail": "+3V3_LAN",
+      "cap_count": 6,
+      "expected": {},
+      "simulated": {
+        "z_min_ohms": 0.0292,
+        "z_at_1MHz_ohms": 0.0318,
+        "z_at_100kHz_ohms": 0.1541
+      },
+      "delta": {},
+      "model_note": "generic ESR + parasitic L from self-resonant frequency",
+      "status": "pass",
+      "note": "Z=0.032\u03a9 at 1MHz",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\decoupling_C1207_C1208_C1210_C1206_C1205.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\decoupling_C1207_C1208_C1210_C1206_C1205.log",
+      "elapsed_s": 0.184,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "C1207",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C1208",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C1210",
+            "type": "capacitor",
+            "nominal": 9.999999999999999e-06,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C1206",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C1205",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C1209",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "z_min_ohms": {
+            "nominal": 0.0292,
+            "mean": 0.029198,
+            "std": 0.000162,
+            "min": 0.0288,
+            "max": 0.0297,
+            "p3sigma_lo": 0.028712,
+            "p3sigma_hi": 0.029684,
+            "spread_pct": 3.1
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C1210",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 35.2,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C1206",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 20.5,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C1208",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 18.0,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C1205",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 11.7,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C1209",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 9.5,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C1207",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 5.2,
+            "metric": "z_min_ohms"
+          }
+        ]
+      },
+      "reference": "C1207/C1208/C1210/C1206/C1205"
+    },
+    {
+      "subcircuit_type": "decoupling",
+      "components": [
+        "C1215"
+      ],
+      "rail": "SHIELD_LAN",
+      "cap_count": 1,
+      "expected": {},
+      "simulated": {
+        "z_min_ohms": 1.308,
+        "z_at_1MHz_ohms": 159.151,
+        "z_at_100kHz_ohms": 1591.55
+      },
+      "delta": {},
+      "model_note": "generic ESR + parasitic L from self-resonant frequency",
+      "status": "warn",
+      "note": "Z=159.2\u03a9 at 1MHz \u2014 single bulk cap or high-value rail",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\decoupling_C1215.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\decoupling_C1215.log",
+      "elapsed_s": 0.24,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "C1215",
+            "type": "capacitor",
+            "nominal": 1e-09,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "z_min_ohms": {
+            "nominal": 1.308,
+            "mean": 1.319565,
+            "std": 0.06777,
+            "min": 1.2137,
+            "max": 1.434,
+            "p3sigma_lo": 1.116254,
+            "p3sigma_hi": 1.522876,
+            "spread_pct": 16.8
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C1215",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 100.0,
+            "metric": "z_min_ohms"
+          }
+        ]
+      },
+      "reference": "C1215"
+    },
+    {
+      "subcircuit_type": "decoupling",
+      "components": [
+        "C510",
+        "C509"
+      ],
+      "rail": "+5VA",
+      "cap_count": 2,
+      "expected": {},
+      "simulated": {
+        "z_min_ohms": 0.0312,
+        "f_at_zmin_hz": 1949810.0,
+        "z_at_1MHz_ohms": 0.0333,
+        "z_at_100kHz_ohms": 0.1602
+      },
+      "delta": {},
+      "model_note": "generic ESR + parasitic L from self-resonant frequency",
+      "status": "pass",
+      "note": "Z=0.033\u03a9 at 1MHz",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\decoupling_C510_C509.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\decoupling_C510_C509.log",
+      "elapsed_s": 0.171,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "C510",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C509",
+            "type": "capacitor",
+            "nominal": 9.999999999999999e-06,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "z_min_ohms": {
+            "nominal": 0.0312,
+            "mean": 0.031172,
+            "std": 5.1e-05,
+            "min": 0.0311,
+            "max": 0.0313,
+            "p3sigma_lo": 0.031018,
+            "p3sigma_hi": 0.031326,
+            "spread_pct": 0.6
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C510",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 79.8,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C509",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 20.2,
+            "metric": "z_min_ohms"
+          }
+        ]
+      },
+      "reference": "C510/C509"
+    },
+    {
+      "subcircuit_type": "decoupling",
+      "components": [
+        "C909",
+        "C910",
+        "C704",
+        "C604"
+      ],
+      "rail": "VCOIL",
+      "cap_count": 4,
+      "expected": {},
+      "simulated": {
+        "z_min_ohms": 0.0078,
+        "f_at_zmin_hz": 1148150.0,
+        "z_at_1MHz_ohms": 0.0079,
+        "z_at_100kHz_ohms": 0.0508
+      },
+      "delta": {},
+      "model_note": "generic ESR + parasitic L from self-resonant frequency",
+      "status": "pass",
+      "note": "Z=0.008\u03a9 at 1MHz",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\decoupling_C909_C910_C704_C604.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\decoupling_C909_C910_C704_C604.log",
+      "elapsed_s": 0.206,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "C909",
+            "type": "capacitor",
+            "nominal": 2.2e-05,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C910",
+            "type": "capacitor",
+            "nominal": 1.0000000000000001e-07,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C704",
+            "type": "capacitor",
+            "nominal": 4.7e-06,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C604",
+            "type": "capacitor",
+            "nominal": 4.7e-06,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "z_min_ohms": {
+            "nominal": 0.0078,
+            "mean": 0.007774,
+            "std": 5.8e-05,
+            "min": 0.0077,
+            "max": 0.0079,
+            "p3sigma_lo": 0.0076,
+            "p3sigma_hi": 0.007948,
+            "spread_pct": 2.6
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C604",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 41.0,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C909",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 35.9,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C704",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 23.1,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C910",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 0.0,
+            "metric": "z_min_ohms"
+          }
+        ]
+      },
+      "reference": "C909/C910/C704/C604"
+    },
+    {
+      "subcircuit_type": "decoupling",
+      "components": [
+        "C901",
+        "C902"
+      ],
+      "rail": "V24_D",
+      "cap_count": 2,
+      "expected": {},
+      "simulated": {
+        "z_min_ohms": 0.0089,
+        "z_at_1MHz_ohms": 0.0125,
+        "z_at_100kHz_ohms": 0.0791
+      },
+      "delta": {},
+      "model_note": "generic ESR + parasitic L from self-resonant frequency",
+      "status": "pass",
+      "note": "Z=0.012\u03a9 at 1MHz",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\decoupling_C901_C902.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\decoupling_C901_C902.log",
+      "elapsed_s": 0.17,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "C901",
+            "type": "capacitor",
+            "nominal": 9.999999999999999e-06,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C902",
+            "type": "capacitor",
+            "nominal": 9.999999999999999e-05,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "z_min_ohms": {
+            "nominal": 0.0089,
+            "mean": 0.0089,
+            "std": 0.0,
+            "min": 0.0089,
+            "max": 0.0089,
+            "p3sigma_lo": 0.0089,
+            "p3sigma_hi": 0.0089,
+            "spread_pct": 0.0
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C901",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 0.0,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C902",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 0.0,
+            "metric": "z_min_ohms"
+          }
+        ]
+      },
+      "reference": "C901/C902"
+    },
+    {
+      "subcircuit_type": "decoupling",
+      "components": [
+        "C903",
+        "C904"
+      ],
+      "rail": "+24V_F",
+      "cap_count": 2,
+      "expected": {},
+      "simulated": {
+        "z_min_ohms": 0.0089,
+        "z_at_1MHz_ohms": 0.0125,
+        "z_at_100kHz_ohms": 0.0824
+      },
+      "delta": {},
+      "model_note": "generic ESR + parasitic L from self-resonant frequency",
+      "status": "pass",
+      "note": "Z=0.012\u03a9 at 1MHz",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\decoupling_C903_C904.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\decoupling_C903_C904.log",
+      "elapsed_s": 0.162,
+      "tolerance_analysis": {
+        "n_samples": 100,
+        "n_converged": 100,
+        "distribution": "uniform",
+        "seed": 1,
+        "components": [
+          {
+            "ref": "C903",
+            "type": "capacitor",
+            "nominal": 9.999999999999999e-06,
+            "tolerance_pct": 10.0
+          },
+          {
+            "ref": "C904",
+            "type": "capacitor",
+            "nominal": 0.00033,
+            "tolerance_pct": 10.0
+          }
+        ],
+        "statistics": {
+          "z_min_ohms": {
+            "nominal": 0.0089,
+            "mean": 0.0089,
+            "std": 0.0,
+            "min": 0.0089,
+            "max": 0.0089,
+            "p3sigma_lo": 0.0089,
+            "p3sigma_hi": 0.0089,
+            "spread_pct": 0.0
+          }
+        },
+        "sensitivity": [
+          {
+            "ref": "C903",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 0.0,
+            "metric": "z_min_ohms"
+          },
+          {
+            "ref": "C904",
+            "tolerance_pct": 10.0,
+            "contribution_pct": 0.0,
+            "metric": "z_min_ohms"
+          }
+        ]
+      },
+      "reference": "C903/C904"
+    },
+    {
+      "subcircuit_type": "bridge_circuit",
+      "components": [
+        "Q1001",
+        "Q1002"
+      ],
+      "topology": "half_bridge",
+      "expected": {
+        "v_supply_V": 5.0
+      },
+      "simulated": {
+        "vth_low_side_V": 1.504,
+        "id_on_mA": 49.86
+      },
+      "delta": {},
+      "model_note": "generic FET model \u2014 real Vth/Rds depends on specific part",
+      "status": "info",
+      "note": "Low-side FET turns on, Vth\u22481.50V on the generic model; not compared against the part",
+      "cir_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\bridge-circuit_idx0.cir",
+      "log_file": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z\\bridge-circuit_idx0.log",
+      "elapsed_s": 0.139,
+      "reference": "Q1001/Q1002"
+    }
+  ],
+  "diagnostics": [],
+  "trust_summary": {
+    "total_findings": 1,
+    "trust_level": "high",
+    "by_confidence": {
+      "deterministic": 1,
+      "heuristic": 0,
+      "datasheet_backed": 0
+    },
+    "by_evidence_source": {
+      "datasheet": 0,
+      "topology": 0,
+      "heuristic_rule": 1,
+      "symbol_footprint": 0,
+      "bom": 0,
+      "geometry": 0,
+      "api_lookup": 0
+    },
+    "provenance_coverage_pct": 0.0
+  },
+  "monte_carlo_summary": {
+    "subcircuits_analyzed": 46,
+    "total_simulations": 4600,
+    "concerns": [
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R1014",
+          "C1008"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 28.3
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R1015",
+          "C1009"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 28.4
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R1016",
+          "C1010"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 25.9
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R1017",
+          "C1011"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 27.5
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R107",
+          "C102"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 26.5
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R108",
+          "C103"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 26.9
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R1207",
+          "C1211"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 26.4
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R1205",
+          "C1212"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 26.8
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R1206",
+          "C1212"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 28.5
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R1205",
+          "C1213"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 28.4
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R1206",
+          "C1214"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 25.9
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R207",
+          "C202"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 26.7
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R208",
+          "C203"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 26.2
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R307",
+          "C302"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 26.6
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R308",
+          "C303"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 26.6
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R407",
+          "C402"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 29.3
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R408",
+          "C403"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 26.3
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R501",
+          "C501"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 27.8
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R504",
+          "C502"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 27.9
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R504",
+          "C503"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 29.3
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R506",
+          "C504"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 27.5
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R506",
+          "C505"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 25.4
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R505",
+          "C506"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 29.3
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R507",
+          "C506"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 26.9
+      },
+      {
+        "subcircuit_type": "rc_filter",
+        "components": [
+          "R508",
+          "C506"
+        ],
+        "metric": "cutoff_hz",
+        "spread_pct": 28.9
+      }
+    ]
+  },
+  "workdir": "C:\\Users\\luisk\\Documents\\GitHub\\ProBoter\\hardware\\signal-multiplexer-v2\\hardware\\.tools\\layout-output\\review1\\mux-v2\\analysis\\ce-2026-12-23_222949\\spice_work\\spice_sim_hvnoxi0z",
+  "total_elapsed_s": 752.282,
+  "simulator": "C:\\Users\\luisk\\tools\\ngspice\\ngspice-46\\Spice64\\bin\\ngspice.exe",
+  "ngspice": "C:\\Users\\luisk\\tools\\ngspice\\ngspice-46\\Spice64\\bin\\ngspice.exe"
+}

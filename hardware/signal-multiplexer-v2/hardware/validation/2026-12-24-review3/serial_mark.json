@@ -1,0 +1,29 @@
+{
+  "check": "jlcpcb_serial_mark",
+  "board": "mux-v2.kicad_pcb",
+  "board_sha256": "fe37f3d4e2f2b19701149799cd11502fb0c530a8c1b074e4dc34bd384be79bec",
+  "verdict": "pass",
+  "placeholders": [
+    {
+      "size_mm": 8.0,
+      "side": "front",
+      "center_mm": [
+        230.0,
+        146.0
+      ]
+    }
+  ],
+  "errors": [],
+  "notes": [
+    "silkscreen square at 56.5, 34.2 plots 7.94 x 7.94 mm including line width, no JLCPCB size (5.0, 8.0, 10.0)",
+    "silkscreen square at 138.7, 34.2 plots 7.94 x 7.94 mm including line width, no JLCPCB size (5.0, 8.0, 10.0)",
+    "silkscreen square at 88.7, 34.2 plots 7.94 x 7.94 mm including line width, no JLCPCB size (5.0, 8.0, 10.0)",
+    "silkscreen square at 175.2, 34.2 plots 7.94 x 7.94 mm including line width, no JLCPCB size (5.0, 8.0, 10.0)",
+    "silkscreen square at 161.7, 34.2 plots 7.94 x 7.94 mm including line width, no JLCPCB size (5.0, 8.0, 10.0)",
+    "silkscreen square at 125.2, 34.2 plots 7.94 x 7.94 mm including line width, no JLCPCB size (5.0, 8.0, 10.0)",
+    "silkscreen square at 199.7, 34.2 plots 7.94 x 7.94 mm including line width, no JLCPCB size (5.0, 8.0, 10.0)",
+    "silkscreen square at 213.2, 34.2 plots 7.94 x 7.94 mm including line width, no JLCPCB size (5.0, 8.0, 10.0)",
+    "silkscreen square at 102.2, 34.2 plots 7.94 x 7.94 mm including line width, no JLCPCB size (5.0, 8.0, 10.0)"
+  ],
+  "limitation": "Checks the placeholder in the board file only. The order options and JLCPCB's production file (layer qrt/qrb) must be checked separately; without the option JLCPCB prints no mark."
+}

@@ -1,0 +1,9 @@
+footprint_muster,korrektur_grad,belegt_fuer,beleg
+^CP_Elec_,180,,"Tabellen JLCKicadTools und Fabrication-Toolkit übereinstimmend"
+^SOT-223,180,,"Tabellen JLCKicadTools und Fabrication-Toolkit übereinstimmend"
+^SOT-23(_Handsoldering)?$,180,C408389;C20917,"Padbild in der Bibliothek von EasyEDA/JLCPCB, siehe drehkorrekturen_beleg.md. Tabelle Fabrication-Toolkit gleich, JLCKicadTools nennt 270"
+^SOT-23-[568],180,,"Fabrication-Toolkit 180, JLCKicadTools 270. Bei SOT-23 hatte Fabrication-Toolkit recht"
+^SOIC-,270,,"Tabellen JLCKicadTools und Fabrication-Toolkit übereinstimmend"
+^TSSOP-,270,,"Tabellen JLCKicadTools und Fabrication-Toolkit übereinstimmend"
+^LQFP-,270,,"Tabellen JLCKicadTools und Fabrication-Toolkit übereinstimmend"
+Relay_DPDT_Omron_G6K-2F-Y,270,,"nur Tabelle JLCKicadTools"

@@ -1,0 +1,29 @@
+* DIG limiter worst case
+.param vt=-2.1 k=0.42 rs=100
+.model dm nmos(level=1 vto={vt} kp={k} lambda=0.002 rd=0.3 rs=0.3)
+Vp p 0 0
+M1 p g1 s1 s1 dm w=1u l=1u
+R1 s1 s2 {rs}
+M2 l g2 s2 s2 dm w=1u l=1u
+Rg1 g1 s2 100
+Rg2 g2 s1 100
+D1 s1 p db
+D2 s2 l db
+.model db d(is=1e-14 rs=0.2)
+Rsw l 0 7
+.control
+foreach v -2.1 -1.75 -1.4
+alterparam vt=$v
+reset
+dc Vp -30 30 1
+let i=-i(Vp)*1000
+let p1=(v(p)-v(s1))*i
+meas dc ipos find i at=30
+meas dc ineg find i at=-30
+meas dc ppos find p1 at=30
+dc Vp 0.1 0.26 0.01
+let r=v(p)/(-i(Vp))
+meas dc rlow find r at=0.2
+end
+.endc
+.end

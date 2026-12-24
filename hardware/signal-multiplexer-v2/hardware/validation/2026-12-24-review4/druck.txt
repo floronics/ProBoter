@@ -1,0 +1,3 @@
+Texte mit eigenem Zeilenabstand: 0
+F: 23826 Druckobjekte (1960.2 mm2), 1373 Oeffnungen (2759.1 mm2), auf Oeffnungen 0, kleinster Abstand 0.140 mm, 56 Objekte naeher als 0.15 mm
+B: 3189 Druckobjekte (191.4 mm2), 271 Oeffnungen (989.1 mm2), auf Oeffnungen 0, kleinster Abstand 0.140 mm, 86 Objekte naeher als 0.15 mm

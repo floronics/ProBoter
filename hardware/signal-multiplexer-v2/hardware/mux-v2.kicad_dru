@@ -1,0 +1,14 @@
+(version 1)
+# Isolierte 24-V-Seite: 3 mm zu allen anderen Netzen. Am Kondensator C905 ueber der Trennstelle gilt sein Padabstand von 1,8 mm.
+(rule "Trennstelle 24 V" (condition "A.NetClass == 'V24' && B.NetClass != 'V24'") (constraint clearance (min 3mm)))
+(rule "Trennstelle 24 V an C905" (condition "A.NetClass == 'V24' && B.NetClass != 'V24' && (A.memberOfFootprint('C905') || B.memberOfFootprint('C905'))") (constraint clearance (min 1.75mm)))
+# Leistungsmasse PGND: 3 mm zu GND. Ausnahmen: die gewollte Verbindung JP801/R802 und das Pad der Schraubbohrung H3 neben D601.
+(rule "PGND zu GND" (condition "A.NetName == 'PGND' && B.NetName == 'GND'") (constraint clearance (min 3mm)))
+(rule "PGND zu GND an JP801 und R802" (condition "A.NetName == 'PGND' && B.NetName == 'GND' && (A.memberOfFootprint('JP801') || B.memberOfFootprint('JP801') || A.memberOfFootprint('R802') || B.memberOfFootprint('R802'))") (constraint clearance (min 0.3mm)))
+(rule "PGND zu GND an JP801 und R802, Leitungen" (condition "A.NetName == 'PGND' && B.NetName == 'GND' && A.Type != 'Zone' && B.Type != 'Zone' && A.intersectsArea('PGND-Verbindung') && B.intersectsArea('PGND-Verbindung')") (constraint clearance (min 0.3mm)))
+(rule "PGND zu GND an H3" (condition "A.NetName == 'PGND' && B.NetName == 'GND' && (A.memberOfFootprint('H3') || B.memberOfFootprint('H3'))") (constraint clearance (min 1.75mm)))
+# Schirm der LAN-Buchse: 1,5 mm zu allen anderen Netzen, damit S7 nicht am Loetstopplack haengt. Ausnahme: das Leitungspaar zwischen den Stiften der Buchse.
+(rule "Schirm LAN" (condition "A.NetName == 'SHIELD_LAN' && B.NetName != 'SHIELD_LAN' && !B.memberOfFootprint('J1201')") (constraint clearance (min 1.5mm)))
+(rule "Schirm LAN am Leitungspaar" (condition "A.NetName == 'SHIELD_LAN' && B.NetClass == 'ETH100'") (constraint clearance (min 0.4mm)))
+# Drain-Kuehlflaechen der BSP149 halten Abstand zu den 50-Ohm-Leitungen, damit die Leitungsimpedanz gleich bleibt.
+(rule "Kuehlflaeche zu 50 Ohm" (condition "A.Type == 'Zone' && A.Name == 'KUEHL*' && B.NetClass == 'RF50'") (constraint clearance (min 0.8mm)))

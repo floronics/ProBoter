@@ -1,0 +1,18 @@
+B30V      CL=    1uF Rg= 1.5k Vth=3.0 tr=  27.2us Ipk=  28.5A Ppk=   188W E=   0.5mJ dauer=    4us dTj=  0.6K SOA100us=   7% SOA1ms=   72%
+B30V      CL=  100uF Rg= 1.5k Vth=3.0 tr=  56.8us Ipk= 149.4A Ppk=   249W E=   2.1mJ dauer=   21us dTj=  2.2K SOA100us=  21% SOA1ms=   87%
+B30V      CL=  470uF Rg= 1.5k Vth=3.0 tr=   nanus Ipk= 189.4A Ppk=   252W E=   4.6mJ dauer=   47us dTj=  3.8K SOA100us=  27% SOA1ms=   88%
+B30V      CL= 1000uF Rg= 1.5k Vth=3.0 tr=   nanus Ipk= 200.7A Ppk=   253W E=   6.4mJ dauer=   67us dTj=  4.7K SOA100us=  29% SOA1ms=   86%
+kurz30V   CL=    1uF Rg= 1.5k Vth=3.0 tr=   nanus Ipk= 214.8A Ppk=   256W E=  11.4mJ dauer=  123us dTj=  6.3K SOA100us=  31% SOA1ms=   82%
+A8V       CL=  470uF Rg= 1.5k Vth=3.0 tr=   nanus Ipk=  51.8A Ppk=    15W E=   0.4mJ dauer=   52us dTj=  0.3K SOA100us=   7% SOA1ms=   13%
+B30V      CL=    1uF Rg= 4.3k Vth=3.0 tr=  33.9us Ipk=  12.7A Ppk=   196W E=   0.9mJ dauer=    7us dTj=  1.1K SOA100us=   7% SOA1ms=  113%
+B30V      CL=  100uF Rg= 4.3k Vth=3.0 tr=  65.5us Ipk= 131.2A Ppk=   637W E=   7.5mJ dauer=   21us dTj=  8.1K SOA100us=  19% SOA1ms=  241%
+B30V      CL=  470uF Rg= 4.3k Vth=3.0 tr=   nanus Ipk= 179.6A Ppk=   671W E=  11.5mJ dauer=   37us dTj= 10.2K SOA100us=  26% SOA1ms=  246%
+B30V      CL= 1000uF Rg= 4.3k Vth=3.0 tr=   nanus Ipk= 193.1A Ppk=   677W E=  13.8mJ dauer=   48us dTj= 10.9K SOA100us=  28% SOA1ms=  249%
+kurz30V   CL=    1uF Rg= 4.3k Vth=3.0 tr=   nanus Ipk= 209.7A Ppk=   681W E=  19.3mJ dauer=   72us dTj= 11.9K SOA100us=  30% SOA1ms=  254%
+A8V       CL=  470uF Rg= 4.3k Vth=3.0 tr=   nanus Ipk=  50.4A Ppk=    42W E=   0.7mJ dauer=   38us dTj=  0.5K SOA100us=   7% SOA1ms=   13%
+B30V      CL=    1uF Rg=18.0k Vth=3.0 tr=  66.9us Ipk=   3.3A Ppk=    66W E=   1.3mJ dauer=   32us dTj=  1.2K SOA100us=   7% SOA1ms=   52%
+B30V      CL=  100uF Rg=18.0k Vth=3.0 tr= 108.0us Ipk=  70.8A Ppk=   845W E=  24.5mJ dauer=   49us dTj= 23.6K SOA100us=  28% SOA1ms=  489%
+B30V      CL=  470uF Rg=18.0k Vth=3.0 tr=   nanus Ipk= 128.8A Ppk=  1177W E=  45.4mJ dauer=   65us dTj= 39.2K SOA100us=  39% SOA1ms=  616%
+B30V      CL= 1000uF Rg=18.0k Vth=3.0 tr=   nanus Ipk= 148.1A Ppk=  1257W E=  53.6mJ dauer=   72us dTj= 44.0K SOA100us=  41% SOA1ms=  639%
+kurz30V   CL=    1uF Rg=18.0k Vth=3.0 tr=   nanus Ipk= 174.0A Ppk=  1342W E=  67.3mJ dauer=   88us dTj= 49.7K SOA100us=  44% SOA1ms=  665%
+A8V       CL=  470uF Rg=18.0k Vth=3.0 tr=   nanus Ipk=  39.6A Ppk=    86W E=   2.6mJ dauer=   50us dTj=  2.3K SOA100us=   6% SOA1ms=   10%

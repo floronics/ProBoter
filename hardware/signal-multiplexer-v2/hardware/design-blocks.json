@@ -1,0 +1,1435 @@
+{
+ "schema_version": 1,
+ "blocks": [
+  {
+   "id": "01-lan",
+   "description": "Ethernet W5500 mit Magjack",
+   "kind": "functional",
+   "sheet_paths": [
+    "lan.kicad_sch"
+   ],
+   "refs": [
+    "U1201",
+    "J1201",
+    "Y1201",
+    "C1201",
+    "C1202",
+    "C1203",
+    "C1204",
+    "C1205",
+    "C1206",
+    "C1207",
+    "C1208",
+    "C1209",
+    "C1210",
+    "C1211",
+    "C1212",
+    "C1213",
+    "C1214",
+    "C1215",
+    "C1216",
+    "C1217",
+    "R1201",
+    "R1202",
+    "R1203",
+    "R1204",
+    "R1205",
+    "R1206",
+    "R1207",
+    "R1208",
+    "R1209",
+    "R1210",
+    "FB1201"
+   ],
+   "members": [],
+   "nets": [],
+   "placement": {
+    "anchors": [
+     "U1201",
+     "J1201"
+    ],
+    "region": [
+     157.5,
+     81.5,
+     200,
+     101.5
+    ]
+   },
+   "interfaces": [
+    "+3V3",
+    "GND",
+    "LAN_CS_N",
+    "LAN_INT_N",
+    "LAN_MISO",
+    "LAN_MOSI",
+    "LAN_RST_N",
+    "LAN_SCK"
+   ],
+   "layout": {
+    "reference": {
+     "doc": "datasheets/W5500.pdf",
+     "revision": "v1.1.0",
+     "note": "Referenzschaltung, Abschnitt Layout: keine Vorgaben im Datenblatt"
+    },
+    "placement_rules": [
+     "Abblockkondensatoren direkt an jedem AVDD-Pin",
+     "Quarz und Lastkondensatoren direkt an XI/XO",
+     "Abschlusswiderstände der Leitungspaare am W5500",
+     "EXRES1-Widerstand direkt am Pin 10"
+    ],
+    "routing_rules": [
+     "TX und RX als Paare 100 Ohm auf L1 über durchgehender GND-Fläche",
+     "Quarzleitungen kurz, ohne Vias"
+    ],
+    "keepouts": [
+     "unter dem Übertrager der Buchse kein Kupfer auf L1 und L4, Schirm nur über C1215 an GND"
+    ],
+    "deviations": [
+     "Das Datenblatt des W5500 enthält keine Layoutzeichnung. Es gelten die allgemeinen Regeln für 100BASE-TX."
+    ]
+   }
+  },
+  {
+   "id": "02-versorgung",
+   "description": "24-V-Eingang, isolierter 5-V-Wandler, Not-Halt",
+   "kind": "functional",
+   "sheet_paths": [
+    "supply.kicad_sch"
+   ],
+   "refs": [
+    "J901",
+    "J902",
+    "F901",
+    "F902",
+    "D901",
+    "D902",
+    "D903",
+    "D904",
+    "D905",
+    "C901",
+    "C902",
+    "C903",
+    "C904",
+    "C905",
+    "C906",
+    "C907",
+    "C908",
+    "C909",
+    "C910",
+    "C911",
+    "L901",
+    "U901",
+    "R901",
+    "R902",
+    "R903"
+   ],
+   "members": [],
+   "nets": [],
+   "placement": {
+    "anchors": [
+     "U901",
+     "J901",
+     "J902"
+    ],
+    "region": [
+     126.5,
+     101.5,
+     199,
+     140
+    ]
+   },
+   "interfaces": [
+    "+5V",
+    "+5V_HEAD",
+    "GND",
+    "VCOIL",
+    "VCOIL_OK"
+   ],
+   "layout": {
+    "reference": {
+     "doc": "datasheets/URB2405YMD-20WR3_DEXU.pdf",
+     "revision": "",
+     "note": "Empfohlene Beschaltung mit EMV-Filter"
+    },
+    "placement_rules": [
+     "C903/C904 direkt an Vin",
+     "C906 bis C908 direkt an Vout",
+     "C905 überbrückt die Trennstelle auf kürzestem Weg",
+     "D902 vor dem Filter, nach dem Verpolschutz"
+    ],
+    "routing_rules": [
+     "Isolationsabstand GND24 zu GND mindestens 3 mm auf allen Lagen",
+     "24-V-Pfad mindestens 1,5 mm breit",
+     "5 V und VCOIL als Fläche auf L3"
+    ],
+    "keepouts": [
+     "unter U901 kein Kupfer über der Trennstelle"
+    ],
+    "deviations": []
+   }
+  },
+  {
+   "id": "03-pruefspitze-1",
+   "description": "Prüfspitze 1: Umschalter, Digitalschutz, Treiber",
+   "kind": "functional",
+   "sheet_paths": [
+    "driver.kicad_sch",
+    "instr.kicad_sch",
+    "probe1.kicad_sch"
+   ],
+   "refs": [
+    "J101",
+    "J102",
+    "J103",
+    "K101",
+    "K102",
+    "K103",
+    "K104",
+    "K105",
+    "K501",
+    "Q101",
+    "Q102",
+    "D101",
+    "D102",
+    "U101",
+    "R101",
+    "R102",
+    "R103",
+    "R104",
+    "R105",
+    "R106",
+    "R107",
+    "R108",
+    "C101",
+    "C102",
+    "C103",
+    "U1101",
+    "C1101"
+   ],
+   "members": [],
+   "nets": [],
+   "placement": {
+    "anchors": [
+     "J101",
+     "J102",
+     "J103",
+     "K101"
+    ],
+    "region": [
+     44.3,
+     0,
+     80.2,
+     56.5
+    ]
+   },
+   "interfaces": [
+    "+3V3",
+    "+5V",
+    "+5V_HEAD",
+    "DIG1_ADC",
+    "DIG1_SEL",
+    "DMM_HI_P",
+    "DMM_LO_P",
+    "GEN_BUS",
+    "GND",
+    "G_N",
+    "HEAD1_ADC",
+    "PRE_IN",
+    "PRE_OUT",
+    "RCK5",
+    "SER5",
+    "SER_1",
+    "SRCK5",
+    "VCOIL",
+    "VTEST"
+   ],
+   "layout": {
+    "reference": {
+     "doc": "datasheets/BSP149H6327.pdf",
+     "revision": "",
+     "note": "Rth nur mit 6 cm² Kupfer je Transistor"
+    },
+    "placement_rules": [
+     "Relaiskette in Signalrichtung: Buchse, K1, K2, K4, K5",
+     "Digitalschutz am Ende der Kette",
+     "Abblockung des Treibers direkt an Pin 2"
+    ],
+    "routing_rules": [
+     "PROBE, A, B, C und SC als 50-Ohm-Leitung auf L1 über GND, kein Wechsel über eine Lücke",
+     "DMM-Zweig ab K2 mindestens 1 mm breit"
+    ],
+    "keepouts": [
+     "Kupferfläche für beide BSP149 freihalten"
+    ],
+    "deviations": []
+   }
+  },
+  {
+   "id": "04-pruefspitze-2",
+   "description": "Prüfspitze 2: Umschalter, Digitalschutz, Treiber",
+   "kind": "functional",
+   "sheet_paths": [
+    "driver.kicad_sch",
+    "probe2.kicad_sch"
+   ],
+   "refs": [
+    "J201",
+    "J202",
+    "J203",
+    "K201",
+    "K202",
+    "K203",
+    "K204",
+    "K205",
+    "Q201",
+    "Q202",
+    "D201",
+    "D202",
+    "U201",
+    "R201",
+    "R202",
+    "R203",
+    "R204",
+    "R205",
+    "R206",
+    "R207",
+    "R208",
+    "C201",
+    "C202",
+    "C203",
+    "U1102",
+    "C1102"
+   ],
+   "members": [],
+   "nets": [],
+   "placement": {
+    "anchors": [
+     "J201",
+     "J202",
+     "J203",
+     "K201"
+    ],
+    "region": [
+     80.8,
+     0,
+     116.7,
+     56.5
+    ]
+   },
+   "interfaces": [
+    "+3V3",
+    "+5V",
+    "+5V_HEAD",
+    "DIG2_ADC",
+    "DIG2_SEL",
+    "DMM_HI_P",
+    "DMM_LO_P",
+    "DRV_K504",
+    "DRV_K505",
+    "GEN_BUS",
+    "GND",
+    "G_N",
+    "HEAD2_ADC",
+    "RCK5",
+    "SER_1",
+    "SER_2",
+    "SRCK5",
+    "VCOIL",
+    "VTEST"
+   ],
+   "layout": {
+    "reference": {
+     "doc": "datasheets/BSP149H6327.pdf",
+     "revision": "",
+     "note": "Rth nur mit 6 cm² Kupfer je Transistor"
+    },
+    "placement_rules": [
+     "Relaiskette in Signalrichtung: Buchse, K1, K2, K4, K5",
+     "Digitalschutz am Ende der Kette",
+     "Abblockung des Treibers direkt an Pin 2"
+    ],
+    "routing_rules": [
+     "PROBE, A, B, C und SC als 50-Ohm-Leitung auf L1 über GND, kein Wechsel über eine Lücke",
+     "DMM-Zweig ab K2 mindestens 1 mm breit"
+    ],
+    "keepouts": [
+     "Kupferfläche für beide BSP149 freihalten"
+    ],
+    "deviations": []
+   }
+  },
+  {
+   "id": "05-pruefspitze-3",
+   "description": "Prüfspitze 3: Umschalter, Digitalschutz, Treiber",
+   "kind": "functional",
+   "sheet_paths": [
+    "driver.kicad_sch",
+    "instr.kicad_sch",
+    "probe3.kicad_sch"
+   ],
+   "refs": [
+    "J301",
+    "J302",
+    "J303",
+    "K301",
+    "K302",
+    "K303",
+    "K304",
+    "K305",
+    "K306",
+    "K503",
+    "Q301",
+    "Q302",
+    "D301",
+    "D302",
+    "U301",
+    "R301",
+    "R302",
+    "R303",
+    "R304",
+    "R305",
+    "R306",
+    "R307",
+    "R308",
+    "C301",
+    "C302",
+    "C303",
+    "U1103",
+    "C1103"
+   ],
+   "members": [],
+   "nets": [],
+   "placement": {
+    "anchors": [
+     "J301",
+     "J302",
+     "J303",
+     "K301"
+    ],
+    "region": [
+     117.3,
+     0,
+     154.7,
+     56.5
+    ]
+   },
+   "interfaces": [
+    "+3V3",
+    "+5V",
+    "+5V_HEAD",
+    "DIG3_ADC",
+    "DIG3_SEL",
+    "DMM_HI_P",
+    "DMM_LO_P",
+    "GEN_BUS",
+    "GND",
+    "G_N",
+    "HEAD3_ADC",
+    "ISENSE_B",
+    "RCK5",
+    "SENSE_HI",
+    "SER_2",
+    "SER_3",
+    "SRCK5",
+    "VCOIL",
+    "VTEST"
+   ],
+   "layout": {
+    "reference": {
+     "doc": "datasheets/BSP149H6327.pdf",
+     "revision": "",
+     "note": "Rth nur mit 6 cm² Kupfer je Transistor"
+    },
+    "placement_rules": [
+     "Relaiskette in Signalrichtung: Buchse, K1, K2, K4, K5",
+     "Digitalschutz am Ende der Kette",
+     "Abblockung des Treibers direkt an Pin 2"
+    ],
+    "routing_rules": [
+     "PROBE, A, B, C und SC als 50-Ohm-Leitung auf L1 über GND, kein Wechsel über eine Lücke",
+     "DMM-Zweig ab K2 mindestens 1 mm breit"
+    ],
+    "keepouts": [
+     "Kupferfläche für beide BSP149 freihalten"
+    ],
+    "deviations": []
+   }
+  },
+  {
+   "id": "06-pruefspitze-4",
+   "description": "Prüfspitze 4: Umschalter, Digitalschutz, Treiber",
+   "kind": "functional",
+   "sheet_paths": [
+    "driver.kicad_sch",
+    "instr.kicad_sch",
+    "probe4.kicad_sch"
+   ],
+   "refs": [
+    "J401",
+    "J402",
+    "J403",
+    "K401",
+    "K402",
+    "K403",
+    "K404",
+    "K405",
+    "K406",
+    "K502",
+    "Q401",
+    "Q402",
+    "D401",
+    "D402",
+    "U401",
+    "R401",
+    "R402",
+    "R403",
+    "R404",
+    "R405",
+    "R406",
+    "R407",
+    "R408",
+    "C401",
+    "C402",
+    "C403",
+    "U1104",
+    "C1104"
+   ],
+   "members": [],
+   "nets": [],
+   "placement": {
+    "anchors": [
+     "J401",
+     "J402",
+     "J403",
+     "K401"
+    ],
+    "region": [
+     155.3,
+     0,
+     198.7,
+     56.5
+    ]
+   },
+   "interfaces": [
+    "+3V3",
+    "+5V",
+    "+5V_HEAD",
+    "DIG4_ADC",
+    "DIG4_SEL",
+    "DMM_HI_P",
+    "DMM_LO_P",
+    "GEN_BUS",
+    "GND",
+    "G_N",
+    "HEAD4_ADC",
+    "ISENSE_A",
+    "RCK5",
+    "SENSE_LO",
+    "SER_3",
+    "SER_4",
+    "SRCK5",
+    "VCOIL",
+    "VTEST"
+   ],
+   "layout": {
+    "reference": {
+     "doc": "datasheets/BSP149H6327.pdf",
+     "revision": "",
+     "note": "Rth nur mit 6 cm² Kupfer je Transistor"
+    },
+    "placement_rules": [
+     "Relaiskette in Signalrichtung: Buchse, K1, K2, K4, K5",
+     "Digitalschutz am Ende der Kette",
+     "Abblockung des Treibers direkt an Pin 2"
+    ],
+    "routing_rules": [
+     "PROBE, A, B, C und SC als 50-Ohm-Leitung auf L1 über GND, kein Wechsel über eine Lücke",
+     "DMM-Zweig ab K2 mindestens 1 mm breit"
+    ],
+    "keepouts": [
+     "Kupferfläche für beide BSP149 freihalten"
+    ],
+    "deviations": []
+   }
+  },
+  {
+   "id": "07-vorverstaerker",
+   "description": "Vorverstärker 40 dB",
+   "kind": "functional",
+   "sheet_paths": [
+    "instr.kicad_sch"
+   ],
+   "refs": [
+    "U501",
+    "D506",
+    "C501",
+    "C502",
+    "C503",
+    "C504",
+    "C505",
+    "C506",
+    "C507",
+    "C508",
+    "C509",
+    "C510",
+    "R501",
+    "R502",
+    "R503",
+    "R504",
+    "R505",
+    "R506",
+    "R507",
+    "R508",
+    "R509",
+    "R510",
+    "FB501"
+   ],
+   "members": [],
+   "nets": [],
+   "placement": {
+    "anchors": [
+     "U501"
+    ],
+    "region": [
+     21,
+     9,
+     44,
+     32
+    ]
+   },
+   "interfaces": [
+    "+5V",
+    "GND",
+    "PRE_IN",
+    "PRE_OUT"
+   ],
+   "layout": {
+    "reference": {
+     "doc": "datasheets/OPA2365AIDR.pdf",
+     "revision": "SBOS365",
+     "note": "Abschnitt Layout Guidelines"
+    },
+    "placement_rules": [
+     "C509/C510 direkt an Pin 8",
+     "Rückkoppelnetz direkt an den invertierenden Eingängen",
+     "Eingang nahe am Relais K501"
+    ],
+    "routing_rules": [
+     "Eingang von Ausgang und Spulenleitungen trennen",
+     "GND-Fläche auf L2 durchgehend"
+    ],
+    "keepouts": [],
+    "deviations": []
+   }
+  },
+  {
+   "id": "08-messgeraete",
+   "description": "DMM-Umschaltung, Generatoreingang, Bezug",
+   "kind": "functional",
+   "sheet_paths": [
+    "instr.kicad_sch"
+   ],
+   "refs": [
+    "J501",
+    "J502",
+    "J503",
+    "K504",
+    "K505",
+    "K506",
+    "F501",
+    "F502",
+    "D501",
+    "D502",
+    "D503",
+    "D504",
+    "D505"
+   ],
+   "members": [],
+   "nets": [],
+   "placement": {
+    "anchors": [
+     "J501",
+     "J502",
+     "J503"
+    ],
+    "region": [
+     0,
+     0,
+     44,
+     56.5
+    ]
+   },
+   "interfaces": [
+    "DMM_HI_P",
+    "DMM_LO_P",
+    "DRV_K504",
+    "DRV_K505",
+    "DRV_K506",
+    "GEN_BUS",
+    "GND",
+    "IQA_HI",
+    "IQA_LO",
+    "IQB_HI",
+    "IQB_LO",
+    "SENSE_HI",
+    "SENSE_LO",
+    "VCOIL"
+   ],
+   "layout": {
+    "reference": {
+     "doc": "datasheets/G6K-2F-Y.pdf",
+     "revision": "",
+     "note": "Anschlussbild"
+    },
+    "placement_rules": [
+     "Klemmen an der linken Kante",
+     "Klemmung des Generatoreingangs direkt an der Buchse"
+    ],
+    "routing_rules": [
+     "Vierleiter-Führung bis zur Klemme",
+     "GEN_IN mindestens 0,5 mm breit"
+    ],
+    "keepouts": [],
+    "deviations": [
+     "Keine Referenz im Datenblatt vorhanden"
+    ]
+   }
+  },
+  {
+   "id": "09-leistung-a",
+   "description": "Leistungspfad A",
+   "kind": "functional",
+   "sheet_paths": [
+    "powerA.kicad_sch"
+   ],
+   "refs": [
+    "J601",
+    "J602",
+    "J603",
+    "F601",
+    "K601",
+    "K602",
+    "Q601",
+    "Q602",
+    "Q603",
+    "U601",
+    "U602",
+    "U603",
+    "JP601",
+    "JP602",
+    "C601",
+    "C602",
+    "C603",
+    "C604",
+    "C605",
+    "D601",
+    "D602",
+    "D603",
+    "D604",
+    "D605",
+    "D606",
+    "D607",
+    "D608",
+    "D609",
+    "D610",
+    "D611",
+    "D612",
+    "D613",
+    "R601",
+    "R602",
+    "R603",
+    "R604",
+    "R605",
+    "R606",
+    "R607",
+    "R608",
+    "R609",
+    "R610",
+    "R611",
+    "R612",
+    "R613",
+    "R614",
+    "R615",
+    "R616",
+    "R617",
+    "R618",
+    "R619"
+   ],
+   "members": [],
+   "nets": [],
+   "placement": {
+    "anchors": [
+     "J601",
+     "J602",
+     "J603",
+     "F601",
+     "K601",
+     "K602",
+     "Q601",
+     "C601",
+     "D601",
+     "R603"
+    ],
+    "region": [
+     2,
+     57.5,
+     48.5,
+     140
+    ]
+   },
+   "interfaces": [
+    "+5V",
+    "BYP_EN_A",
+    "DRV_K601",
+    "DRV_K602",
+    "DRV_SWA",
+    "GND",
+    "IQA_HI",
+    "IQA_LO",
+    "ISA_RAW",
+    "ISENSE_A",
+    "PGND",
+    "VCOIL"
+   ],
+   "layout": {
+    "reference": {
+     "doc": "datasheets/INA240.pdf",
+     "revision": "SBOS808",
+     "note": "Abschnitt Layout: Kelvin-Anschluss am Shunt, Bypass am Pin"
+    },
+    "placement_rules": [
+     "INA240 auf der GND-Seite oberhalb der Inselkante, Kelvin-Paar innen an den Shunt-Pads abgreifen und gebündelt führen (REVIEW-PLACE-01 B2)",
+     "Gate-Netzwerk direkt an Gate und Source von Q601/Q701",
+     "D601/D701 und C601/C701 direkt hinter der Sicherung"
+    ],
+    "routing_rules": [
+     "Strompfad L1 und L4 parallel mit Via-Feldern, Hauptstrom 5 A (A) und 2 A (B)",
+     "Messleitungen als Paar",
+     "Kreuzung der Lücke PGND/GND gebündelt"
+    ],
+    "keepouts": [
+     "PGND-Insel auf L2, 3 mm Abstand zu GND",
+     "INA240 auf der GND-Seite"
+    ],
+    "deviations": []
+   }
+  },
+  {
+   "id": "10-leistung-b",
+   "description": "Leistungspfad B",
+   "kind": "functional",
+   "sheet_paths": [
+    "powerB.kicad_sch"
+   ],
+   "refs": [
+    "J701",
+    "J702",
+    "J703",
+    "F701",
+    "K701",
+    "K702",
+    "Q701",
+    "Q702",
+    "Q703",
+    "U701",
+    "U702",
+    "U703",
+    "JP701",
+    "JP702",
+    "C701",
+    "C702",
+    "C703",
+    "C704",
+    "C705",
+    "D701",
+    "D702",
+    "D703",
+    "D704",
+    "D705",
+    "D706",
+    "D707",
+    "D708",
+    "D709",
+    "D710",
+    "D711",
+    "D712",
+    "D713",
+    "R701",
+    "R702",
+    "R703",
+    "R704",
+    "R705",
+    "R706",
+    "R707",
+    "R708",
+    "R709",
+    "R710",
+    "R711",
+    "R712",
+    "R713",
+    "R714",
+    "R715",
+    "R716",
+    "R717",
+    "R718",
+    "R719"
+   ],
+   "members": [],
+   "nets": [],
+   "placement": {
+    "anchors": [
+     "J701",
+     "J702",
+     "J703",
+     "F701",
+     "K701",
+     "K702",
+     "Q701",
+     "C701",
+     "D701",
+     "R703"
+    ],
+    "region": [
+     49,
+     57.5,
+     95.5,
+     140
+    ]
+   },
+   "interfaces": [
+    "+5V",
+    "BYP_EN_B",
+    "DRV_K701",
+    "DRV_K702",
+    "DRV_SWB",
+    "GND",
+    "IQB_HI",
+    "IQB_LO",
+    "ISB_RAW",
+    "ISENSE_B",
+    "PGND",
+    "VCOIL"
+   ],
+   "layout": {
+    "reference": {
+     "doc": "datasheets/INA240.pdf",
+     "revision": "SBOS808",
+     "note": "Abschnitt Layout: Kelvin-Anschluss am Shunt, Bypass am Pin"
+    },
+    "placement_rules": [
+     "INA240 auf der GND-Seite oberhalb der Inselkante, Kelvin-Paar innen an den Shunt-Pads abgreifen und gebündelt führen (REVIEW-PLACE-01 B2)",
+     "Gate-Netzwerk direkt an Gate und Source von Q601/Q701",
+     "D601/D701 und C601/C701 direkt hinter der Sicherung"
+    ],
+    "routing_rules": [
+     "Strompfad L1 und L4 parallel mit Via-Feldern, Hauptstrom 5 A (A) und 2 A (B)",
+     "Messleitungen als Paar",
+     "Kreuzung der Lücke PGND/GND gebündelt"
+    ],
+    "keepouts": [
+     "PGND-Insel auf L2, 3 mm Abstand zu GND",
+     "INA240 auf der GND-Seite"
+    ],
+    "deviations": []
+   }
+  },
+  {
+   "id": "11-last",
+   "description": "Lastpfad und Massebrücke",
+   "kind": "functional",
+   "sheet_paths": [
+    "load.kicad_sch"
+   ],
+   "refs": [
+    "J801",
+    "J802",
+    "F801",
+    "D801",
+    "D802",
+    "D803",
+    "K801",
+    "R801",
+    "R802",
+    "JP801"
+   ],
+   "members": [],
+   "nets": [],
+   "placement": {
+    "anchors": [
+     "J801",
+     "J802",
+     "K801"
+    ],
+    "region": [
+     96,
+     74,
+     124.5,
+     140
+    ]
+   },
+   "interfaces": [
+    "DRV_K801",
+    "GND",
+    "PGND",
+    "VCOIL"
+   ],
+   "layout": {
+    "reference": {
+     "doc": "datasheets/IRFS7537.pdf",
+     "revision": "",
+     "note": "keine Vorgabe"
+    },
+    "placement_rules": [
+     "Strompfad J801, F801, K801, J802 ohne Umweg"
+    ],
+    "routing_rules": [
+     "8 A: L1 und L4 parallel, Breite mindestens 4 mm je Lage"
+    ],
+    "keepouts": [
+     "PGND-Insel auf L2"
+    ],
+    "deviations": []
+   }
+  },
+  {
+   "id": "12-steuerung",
+   "description": "Raspberry Pi Pico 2",
+   "kind": "functional",
+   "sheet_paths": [
+    "control.kicad_sch"
+   ],
+   "refs": [
+    "J1001",
+    "J1002",
+    "D1001",
+    "C1001",
+    "C1002",
+    "SW1001",
+    "D1002",
+    "R1001"
+   ],
+   "members": [],
+   "nets": [],
+   "placement": {
+    "anchors": [
+     "J1001",
+     "J1002"
+    ],
+    "region": [
+     148,
+     62.9,
+     199.5,
+     95
+    ]
+   },
+   "interfaces": [
+    "+3V3",
+    "+5V",
+    "ADC_CS_N",
+    "ADC_MISO",
+    "ADC_MOSI",
+    "ADC_SCK",
+    "BYP_EN_A",
+    "BYP_EN_B",
+    "BYP_RST",
+    "DIG1_SEL",
+    "DIG2_SEL",
+    "DIG3_SEL",
+    "DIG4_SEL",
+    "GND",
+    "LAN_CS_N",
+    "LAN_INT_N",
+    "LAN_MISO",
+    "LAN_MOSI",
+    "LAN_RST_N",
+    "LAN_SCK",
+    "OUT_EN",
+    "RCK",
+    "SER",
+    "SER_RB",
+    "SRCK",
+    "VCOIL_OK",
+    "VTEST_SEL"
+   ],
+   "layout": {
+    "reference": {
+     "doc": "Raspberry Pi Pico 2 Datasheet",
+     "revision": "",
+     "note": "Mechanische Zeichnung: Pinreihen 17,78 mm, USB an der Kante"
+    },
+    "placement_rules": [
+     "USB-Buchse zeigt zur rechten Plattenkante",
+     "Teile unter dem Modul höchstens 3 mm hoch"
+    ],
+    "routing_rules": [],
+    "keepouts": [],
+    "deviations": []
+   }
+  },
+  {
+   "id": "13-adc-vtest",
+   "description": "ADC und Prüfspannung VTEST",
+   "kind": "functional",
+   "sheet_paths": [
+    "control.kicad_sch",
+    "instr.kicad_sch"
+   ],
+   "refs": [
+    "U1003",
+    "C1004",
+    "R1020",
+    "U502",
+    "U503",
+    "R511",
+    "R512",
+    "R513",
+    "R514",
+    "R515",
+    "C511",
+    "C512",
+    "C513",
+    "C514",
+    "C515"
+   ],
+   "members": [],
+   "nets": [],
+   "placement": {
+    "anchors": [
+     "U1003"
+    ],
+    "region": [
+     147.6,
+     62.9,
+     171,
+     76.9
+    ]
+   },
+   "interfaces": [
+    "+3V3",
+    "+5V",
+    "ADC_CS_N",
+    "ADC_MISO",
+    "ADC_MOSI",
+    "ADC_SCK",
+    "DIG1_ADC",
+    "DIG2_ADC",
+    "DIG3_ADC",
+    "DIG4_ADC",
+    "GND",
+    "HEAD1_ADC",
+    "HEAD2_ADC",
+    "HEAD3_ADC",
+    "HEAD4_ADC",
+    "VTEST",
+    "VTEST_SEL"
+   ],
+   "layout": {
+    "reference": {
+     "doc": "datasheets/MCP3208.pdf",
+     "revision": "DS21298",
+     "note": "Abschnitt 6.4 Layout Considerations"
+    },
+    "placement_rules": [
+     "1 µF oder 100 nF direkt an VREF und VDD",
+     "Quellwiderstand 1 k mit 10 nF am Eingang"
+    ],
+    "routing_rules": [
+     "Analogeingänge fern von SRCK und Spulenleitungen",
+     "GND-Fläche durchgehend"
+    ],
+    "keepouts": [],
+    "deviations": [
+     "Die RC-Glieder R107/C102 bis R407/C402 und R108/C103 bis R408/C403 stehen an den Prüfspitzen statt am ADC, unter dem Pico ist kein Platz (REVIEW-PLACE-01 K2)"
+    ]
+   }
+  },
+  {
+   "id": "14-treiberbus",
+   "description": "Pegelwandler und Ausgangsfreigabe",
+   "kind": "functional",
+   "sheet_paths": [
+    "control.kicad_sch"
+   ],
+   "refs": [
+    "U1002",
+    "R1002",
+    "R1003",
+    "R1004",
+    "R1005",
+    "R1006",
+    "R1007",
+    "R1008",
+    "R1009",
+    "C1003",
+    "U1006",
+    "Q1001",
+    "Q1002",
+    "C1012",
+    "R1010",
+    "R1011"
+   ],
+   "members": [],
+   "nets": [],
+   "placement": {
+    "anchors": [
+     "U1002"
+    ],
+    "region": [
+     166,
+     62.9,
+     199.5,
+     76.9
+    ]
+   },
+   "interfaces": [
+    "+3V3",
+    "+5V",
+    "GND",
+    "G_N",
+    "OUT_EN",
+    "RCK",
+    "RCK5",
+    "SER",
+    "SER5",
+    "SER_OUT",
+    "SER_RB",
+    "SRCK",
+    "SRCK5",
+    "VCOIL_OK"
+   ],
+   "layout": {
+    "reference": {
+     "doc": "datasheets/74AHCT125.pdf",
+     "revision": "",
+     "note": "allgemeine Regel"
+    },
+    "placement_rules": [
+     "Serienwiderstände direkt an den Ausgängen",
+     "Abblockung direkt an Pin 14"
+    ],
+    "routing_rules": [
+     "SRCK5, RCK5 mit GND-Bezug führen"
+    ],
+    "keepouts": [],
+    "deviations": []
+   }
+  },
+  {
+   "id": "15-ueberstrom",
+   "description": "Überstromspeicher für K_BYP",
+   "kind": "functional",
+   "sheet_paths": [
+    "control.kicad_sch"
+   ],
+   "refs": [
+    "U1004",
+    "U1005",
+    "R1012",
+    "R1013",
+    "R1014",
+    "R1015",
+    "R1016",
+    "R1017",
+    "R1019",
+    "R1021",
+    "R1022",
+    "C1005",
+    "C1006",
+    "C1007",
+    "C1008",
+    "C1009",
+    "C1010",
+    "C1011"
+   ],
+   "members": [],
+   "nets": [],
+   "placement": {
+    "anchors": [
+     "U1004",
+     "U1005"
+    ],
+    "region": [
+     126,
+     59,
+     147.5,
+     95
+    ]
+   },
+   "interfaces": [
+    "+3V3",
+    "+5V",
+    "BYP_EN_A",
+    "BYP_EN_B",
+    "BYP_RST",
+    "GND",
+    "ISA_RAW",
+    "ISB_RAW"
+   ],
+   "layout": {
+    "reference": {
+     "doc": "datasheets/LM393DR2G.pdf",
+     "revision": "",
+     "note": "allgemeine Regel"
+    },
+    "placement_rules": [
+     "RC-Filter direkt an den Komparatoreingängen",
+     "C1010/C1011 direkt am Rücksetzeingang"
+    ],
+    "routing_rules": [],
+    "keepouts": [
+     "steht auf der GND-Seite, nicht auf der PGND-Insel"
+    ],
+    "deviations": []
+   }
+  },
+  {
+   "id": "16-treiber-leistung",
+   "description": "Treiber für Leistungsrelais",
+   "kind": "functional",
+   "sheet_paths": [
+    "driver.kicad_sch"
+   ],
+   "refs": [
+    "U1105",
+    "U1106",
+    "C1105",
+    "C1106",
+    "C1107"
+   ],
+   "members": [],
+   "nets": [],
+   "placement": {
+    "anchors": [
+     "U1105",
+     "U1106"
+    ],
+    "region": [
+     96,
+     57.5,
+     124.5,
+     74
+    ]
+   },
+   "interfaces": [
+    "+5V",
+    "DRV_K506",
+    "DRV_K601",
+    "DRV_K602",
+    "DRV_K701",
+    "DRV_K702",
+    "DRV_K801",
+    "DRV_SWA",
+    "DRV_SWB",
+    "GND",
+    "G_N",
+    "RCK5",
+    "SER_4",
+    "SER_OUT",
+    "SRCK5"
+   ],
+   "layout": {
+    "reference": {
+     "doc": "datasheets/TPIC6B595.pdf",
+     "revision": "SLIS032",
+     "note": "allgemeine Regel"
+    },
+    "placement_rules": [
+     "C1105/C1106 direkt an VCC"
+    ],
+    "routing_rules": [
+     "Spulenströme über breite GND-Anbindung an Pin 10, 11, 19"
+    ],
+    "keepouts": [],
+    "deviations": []
+   }
+  },
+  {
+   "id": "17-mechanik",
+   "description": "Befestigungsbohrungen M3 auf GND",
+   "kind": "mechanical",
+   "sheet_paths": [
+    "supply.kicad_sch"
+   ],
+   "refs": [
+    "H1",
+    "H2",
+    "H3",
+    "H4"
+   ],
+   "members": [],
+   "nets": [],
+   "placement": {
+    "anchors": [
+     "H1",
+     "H2",
+     "H3",
+     "H4"
+    ],
+    "region": null
+   },
+   "interfaces": [
+    "GND"
+   ],
+   "layout": {}
+  },
+  {
+   "id": "18-testpunkte",
+   "description": "Testpunkte auf der Unterseite, Platzierung in Routing-Stufe 4",
+   "kind": "testpoints",
+   "sheet_paths": [],
+   "refs": [
+    "TP101",
+    "TP201",
+    "TP301",
+    "TP401",
+    "TP502",
+    "TP503",
+    "TP501",
+    "TP504",
+    "TP505",
+    "TP601",
+    "TP602",
+    "TP603",
+    "TP604",
+    "TP605",
+    "TP606",
+    "TP701",
+    "TP702",
+    "TP703",
+    "TP704",
+    "TP705",
+    "TP706",
+    "TP801",
+    "TP802",
+    "TP901",
+    "TP902",
+    "TP903",
+    "TP904",
+    "TP905",
+    "TP1010",
+    "TP1001",
+    "TP1002",
+    "TP1003",
+    "TP1004",
+    "TP1005",
+    "TP1006",
+    "TP1007",
+    "TP1008",
+    "TP1009",
+    "TP1011",
+    "TP1012",
+    "TP506",
+    "TP1201",
+    "TP1202"
+   ],
+   "members": [],
+   "nets": [],
+   "placement": {
+    "anchors": [],
+    "region": null
+   },
+   "interfaces": [],
+   "layout": {}
+  }
+ ]
+}

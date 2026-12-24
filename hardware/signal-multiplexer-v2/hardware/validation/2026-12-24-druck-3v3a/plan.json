@@ -1,0 +1,10 @@
+{
+ "source_sha256": "fe37f3d4e2f2b19701149799cd11502fb0c530a8c1b074e4dc34bd384be79bec",
+ "step": "review",
+ "nets": [],
+ "pose_changes": [],
+ "adjustments": [],
+ "zones": [],
+ "refilled_foreign_zones": [],
+ "note": "Nur Bestueckungsdruck und Schriftfeld: F-30 Netzname +3V3A ueber TP504, F-36 fuenf Referenzen C202, C203, R107, R801, R1208 um 0,2 bis 0,5 mm versetzt, F-35 Revision A im Schriftfeld. Kupferfuellung unveraendert uebernommen."
+}

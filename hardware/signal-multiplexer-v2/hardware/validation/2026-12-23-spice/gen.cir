@@ -1,0 +1,22 @@
+* generator clamp, +-30 V from a stiff DUT through PTC (cold 1.5R) 
+.model es d(is=5e-9 n=1.8 rs=0.05 cjo=15p vj=0.6 m=0.4 bv=600)
+.model tv d(is=1e-14 rs=0.05 bv=14.0 ibv=1m cjo=1500p)
+Vd dut 0 pulse(0 30 1u 1u 1u 5m 10m)
+Rs dut a 2
+Rp a j 1.5
+D1 j p es
+D2 n j es
+D3 0 p es
+D4 n 0 es
+Dt n p tv
+Rg j 0 50
+Vac ac 0 dc 0 ac 1
+.control
+tran 1u 3m
+let ip=(v(dut)-v(j))/3.5
+meas tran vj max v(j)
+meas tran imax max ip
+let pt=(v(p)-v(n))*ip
+meas tran ptvs max pt
+.endc
+.end
