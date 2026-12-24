@@ -1,6 +1,6 @@
 # Offene Fragen
 
-Sammelstelle für Fragen an SCHUTZWERK, die Werkstatt und andere Ansprechpartner.
+Sammelstelle für Fragen an SCHUTZWERK und andere Ansprechpartner.
 Beantwortete Fragen mit Antwort und Datum unten unter **Erledigt** ablegen.
 
 Status: `offen` · `gefragt` (wartet auf Antwort) · `erledigt`
@@ -11,16 +11,6 @@ Status: `offen` · `gefragt` (wartet auf Antwort) · `erledigt`
 |---|-------|---------|--------|-------|
 |   |       |         |        |       |
 
-## Werkstatt (Hochschule)
-
-| # | Frage | Kontext | Status | Datum |
-|---|-------|---------|--------|-------|
-| W3 | Ist Silberstahl Ø4 mm für 4 Stäbe mit 70 mm vorrätig, und kann die Werkstatt an 1 Ende ein Gewinde M3 schneiden (12 mm lang)? | ABWEICHUNG: Das CAD zeigt 8 Stäbe mit M4. Die 4 Stäbe lösen die Y-Endschalter aus. Ersatz: RS 682-810. | offen | 2026-12-23 |
-| W4 | Sind Lötzinn, Schrumpfschlauch, Kabelbinder und Schraubensicherung vorrätig? | Verbrauchsmaterial für den Aufbau. | offen | 2026-12-23 |
-| W6 | Passt die Zeichnung für die 12 Messing-Zylinder der Kalibrierplatte, und bis wann sind die Zylinder fertig? | Zeichnung: `CAD_Messingzylinder_Kalibrierplatte_Entwurf_2026-12-23.pdf`. Die Werkstatt besorgt das Messing. | offen | 2026-12-23 |
-| W7 | Kann die Werkstatt die Kontaktscheibe aus Messing 0,8 mm fertigen? | ABWEICHUNG. Sie erdet den Netzschalter. Zeichnung: `CAD_Kontaktscheibe_PE_Entwurf_2026-12-23.pdf`. Erst nach der Messung der Schaltermutter fertigen. | offen | 2026-12-23 |
-| W8 | Kann die Werkstatt die Gewinde in den Profilenden schneiden? | 28 × M6 im Rahmen, 16 × M6 in den Trägern der X-Schlitten. Bei den 4 Profilen 80x16S den Kern zuerst von Ø4,2 auf Ø5,0 mm aufbohren. Liste: Blatt „zu fertigen“. | offen | 2026-12-23 |
-
 ## Sonstige
 
 | # | Frage | Ansprechpartner | Status | Datum |
@@ -28,6 +18,9 @@ Status: `offen` · `gefragt` (wartet auf Antwort) · `erledigt`
 | O1 | Fertigt der Shop Bohrungen von Ø2,5 bis Ø4,5 mm in Aluminium mit 5 mm Dicke? Es sind 104 Bohrungen je Motorplatte und 24 je Seitenplatte. | laserteile4you.de | offen | 2026-12-23 |
 | O2 | Ist der 230-V-Teil des Verdrahtungsplans korrekt? | Elektrofachkraft (vorhanden) | offen | 2026-12-23 |
 | O3 | Hat die Crimpzange 19053 ein Sechskant mit 2,67 mm für den Schirm? Der BNC-Stecker Telegärtner J01000B0018 braucht dieses Maß für RG-178. | WiMo, vor der Bestellung klären | offen | 2026-12-23 |
+| O4 | Bestätigt der Fertiger den Preis für die 12 Messing-Zylinder nach der Prüfung der Zeichnung (Toleranz ±0,05 mm, Gewinde M3 3,5 mm tief)? | JLCCNC | offen | 2026-12-24 |
+| O5 | Hat die Mutter des Netzschalters höchstens 24 mm Außendurchmesser? Erst danach die Kontaktscheibe bestellen. | Selbst messen nach der Lieferung | offen | 2026-12-24 |
+| O6 | Was kosten die 10 Laserplatten und die Kontaktscheibe, und lasert der Shop Löcher ab 2,5 mm in 5 mm Aluminium? Der Online-Rechner bricht am 24.12.2026 ab. | laserteile4you.de, ab 04.01.2027 | offen | 2026-12-24 |
 
 ## Erledigt
 
@@ -41,8 +34,9 @@ Status: `offen` · `gefragt` (wartet auf Antwort) · `erledigt`
 | S6 | Gibt es Fertigungsdaten für das Probe-PCB, und welches Kabel verbindet MMCX und SMA? | Keine Gerber-/Schaltplandaten vorhanden – es ist keine funktionale Leiterplatte, sondern nur eine kleine Platine mit Aufnahmehülse (https://de.aliexpress.com/item/1005002266917025.html), die vorn ins Plastikteil eingeklebt ist und hinten per MMCX weitergeht. Das Kabel ist vermutlich RG316-Koaxkabel. | 2026-10-28 |
 | S7 | Wo habt ihr die Stahlplatten lasern lassen? | Siebdruckplatte: expresszuschnitt.de. Stahlteile: laserteile4you.de. | 2026-10-28 |
 | S8 | Welches Material wurde für die gedruckten Teile verwendet? | Teile mit mechanischer Belastung: PETG. ABS wurde nicht verwendet. Die Kalibrierplatte (und evtl. einzelne Halter) sind in PLA gedruckt. | 2026-10-28 |
-| W1 | Können die Motorplatten in der Werkstatt gefertigt werden? | Nicht mehr nötig: Motorplatten X/X2 und Seitenplatten werden extern bei laserteile4you.de gelasert (Stahl oder Alu, 5 mm). Die Werkstatt schneidet nur Schubladenplatte und Rückwand zu. | 2026-10-28 |
+| W1 | Können die Motorplatten in der Werkstatt gefertigt werden? | Nicht mehr nötig: Motorplatten X/X2 und Seitenplatten werden extern bei laserteile4you.de gelasert (Stahl oder Alu, 5 mm). Seit dem 2026-12-24 kommen auch Schubladenplatte und Rückwand von einem Shop (DOLD), siehe W10. | 2026-10-28 |
 | W2 | Welche Schrauben und Muttern der Liste sind in der Werkstatt vorrätig? | Keine. Alle 9 Sorten kommen von DOLD. Artikelnummern und Links stehen in `bom/Bauteilliste.xlsx`. | 2026-12-23 |
 | W5 | Gibt es eine Crimpzange für BNC-Stecker an Koaxkabel RG-178? | Nein. Die Crimpzange WiMo 19053 steht in `bom/Bauteilliste.xlsx`. Die Backenmaße sind noch offen, siehe O3. | 2026-12-23 |
 | W8 | Gibt es eine Crimpzange für JST XH? | Nein. Die Crimpzange SN-01BM steht in `bom/Bauteilliste.xlsx`. | 2026-12-23 |
-| W9 | Kann die Werkstatt die Abdeckungen aus Acrylglas bohren und aussägen? | Ja, die Werkstatt kann bohren. Nötig sind 8 Löcher Ø6 mm und 4 ausgesägte Aussparungen 4 × 19 mm (ABWEICHUNG). Zeichnung: `CAD_Acrylglas_Abdeckungen_Entwurf_2026-12-23_ABWEICHUNG.pdf`. | 2026-12-23 |
+| W9 | Kann die Werkstatt die Abdeckungen aus Acrylglas bohren und aussägen? | Nicht mehr nötig: DOLD bohrt und fräst die Platten. Nötig sind 8 Löcher Ø6 mm und 4 ausgesägte Aussparungen 4 × 19 mm (ABWEICHUNG). Zeichnung: `CAD_DOLD_Bearbeitung_2026-12-24_ABWEICHUNG.pdf`, Blatt 3 und 4. | 2026-12-23 |
+| W10 | Welche Teile fertigt die Werkstatt? | Keine. Shops fertigen alle Teile. DOLD: Gewinde in den Profilen, Schubladenplatte, Rückwand und Acrylglas. laserteile4you.de: 10 Laserplatten und die Kontaktscheibe. Die 4 Stäbe an den Y-Endschaltern ersetzen Schrauben M4x70 (ABWEICHUNG). Verbrauchsmaterial kommt von Reichelt. Die offenen Fragen W3, W4, W6, W7 und W8 entfallen. | 2026-12-24 |
